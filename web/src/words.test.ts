@@ -4,7 +4,7 @@ import { test } from "node:test";
 
 const LIMIT = 2;
 const PROPER = [
-  "Mendocino National Forest", "Old Standard Regular", "Old Standard Italic", "Old Standard Bold",
+  "Mendocino National Forest", "CC BY-SA 4.0", "Old Standard Regular", "Old Standard Italic", "Old Standard Bold",
   "© OpenStreetMap contributors, USDA Forest Service, USGS 3DEP, NLCD, BLM, CAL FIRE, MTBS",
 ];
 const folder = new URL("./", import.meta.url);

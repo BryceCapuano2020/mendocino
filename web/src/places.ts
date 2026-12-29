@@ -105,3 +105,22 @@ export function season(dates: string | undefined): string {
 export function vehicles(veh: string | undefined): string {
   return { all: "All vehicles", highway_legal: "Highway legal", closed: "Closed" }[veh ?? ""] ?? "";
 }
+
+const VAGUE = new Set(["other", "landmark", "conflict", "botanical", "valley"]);
+const SAME: Record<string, string[]> = {
+  peak: ["mountain", "mount"], reservation: ["rancheria"], memorial: ["grave", "fatality", "crosses", "overlook"], campground: ["camp", "camping"],
+  mill: ["smelter"], river: ["creek"], mine: ["prospect", "manganese"], dam: ["reservoir"], lake: ["ponds"], railroad: ["railway"],
+  homestead: ["ranch"], road: ["highway"], "guard-station": ["center", "camp"], "ranger-station": ["headquarters"], cemetery: ["graveyard"], wilderness: ["primitive"],
+};
+const GENERIC = new Set(["trail", "camp", "springs", "spring", "creek", "mountain", "mount", "river", "lake", "valley", "station", "ranger", "fire", "forest", "national", "reservation", "dam", "farm", "road", "saint", "and", "the", "of"]);
+
+export function subheading(name: string, kind: string, label: string): string {
+  const said = plain(name).split(" ");
+  const repeats = [...plain(label).split(" "), ...(SAME[kind] ?? [])].some((word) => said.some((s) => s.startsWith(word)));
+  return VAGUE.has(kind) || repeats ? "" : label;
+}
+
+export function otherNames(name: string, altNames: string[]): string[] {
+  const telling = plain(name).split(" ").filter((word) => word.length > 2 && !GENERIC.has(word));
+  return altNames.filter((alt) => plain(alt) !== plain(name) && !telling.some((word) => plain(alt).replaceAll(" ", "").includes(word)));
+}
