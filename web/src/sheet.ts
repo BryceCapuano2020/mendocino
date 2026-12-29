@@ -1,33 +1,32 @@
 import { ownerOf, rules, verdict, type Ground } from "./camping.ts";
 import { h, symbol } from "./dom.ts";
 import { shapeOf } from "./icons.ts";
-import { credit, nearest, span, type Place, type Quote } from "./places.ts";
+import { credit, nearest, otherNames, span, subheading, type Place, type Quote } from "./places.ts";
 import { inkOf, kindLabel, SUBJECTS } from "./subjects.ts";
 
 export type Row = [string, string | number | null | undefined];
-
-const RIGHTS = { "public-domain": "Public domain", open: "Open license", copyright: "" };
 
 const rows = (list: Row[]) =>
   h("dl", {}, ...list.filter(([, v]) => v !== null && v !== undefined && v !== "").map(([k, v]) => h("div", {}, h("dt", {}, k), h("dd", {}, String(v)))));
 
 function quote(q: Quote): HTMLElement {
-  const notes = [q.type === "forum" && "Personal account", RIGHTS[q.rights]].filter(Boolean).join(", ");
+  const notes = { forum: "Personal account", wikipedia: "CC BY-SA 4.0" }[q.type];
   return h("figure", { data: { type: q.type } },
     h("blockquote", {}, `“${q.text}”`),
     h("figcaption", {}, h("a", { href: q.url, target: "_blank", rel: "noopener" }, q.source), h("span", {}, credit(q)), notes && h("small", {}, notes)));
 }
 
 const shell = (title: string, over: string, close: () => void, ...body: (Node | null)[]) => [
-  h("header", {}, h("p", {}, over), h("h2", {}, title), h("button", { type: "button", title: "Close", ariaLabel: "Close", onclick: close }, "×")),
+  h("header", {}, over ? h("p", {}, over) : null, h("h2", {}, title), h("button", { type: "button", title: "Close", ariaLabel: "Close", onclick: close }, "×")),
   ...body,
 ];
 
 export function placeSheet(place: Place, all: Place[], choose: (p: Place) => void, close: () => void): Node[] {
   const ink = inkOf(place.subjects[0]);
+  const names = otherNames(place.name, place.altNames);
   const quotes = [...place.quotes].sort((a, b) => (a.year ?? 9999) - (b.year ?? 9999));
-  return shell(place.name, kindLabel(place.kind), close,
-    place.altNames.length ? h("p", { className: "alt" }, place.altNames.join(", ")) : null,
+  return shell(place.name, subheading(place.name, place.kind, kindLabel(place.kind)), close,
+    names.length ? h("p", { className: "alt" }, names.join(", ")) : null,
     rows([
       ["Years", span(place)],
       ["Altitude", place.ft && `${place.ft.toLocaleString("en-US")} ft`],
@@ -42,7 +41,7 @@ export function placeSheet(place: Place, all: Place[], choose: (p: Place) => voi
 }
 
 export function listSheet(places: Place[], choose: (p: Place) => void, close: () => void): Node[] {
-  return shell(`${places.length} places`, "Nearby", close,
+  return shell(`${places.length} places`, "", close,
     h("ul", { className: "list" }, ...places.map((p) => h("li", {}, placeButton(p, choose, span(p)))))).filter((n): n is Node => n !== null);
 }
 

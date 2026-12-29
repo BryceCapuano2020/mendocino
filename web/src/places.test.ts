@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { ALL_YEARS, mapFor, miles, plain, search, season, span, standing, type Place, vehicles } from "./places.ts";
+import { ALL_YEARS, mapFor, miles, otherNames, plain, search, season, span, standing, subheading, type Place, vehicles } from "./places.ts";
 
 const place = (over: Partial<Place>): Place => ({
   id: "a", name: "Hull Mountain", altNames: [], kind: "peak", lon: -122.93, lat: 39.52, precision: "exact",
@@ -63,4 +63,16 @@ test("open seasons read as dates", () => {
 
 test("a closed road never reads as open", () => {
   assert.deepEqual([vehicles("closed"), vehicles("all"), vehicles(undefined)], ["Closed", "All vehicles", ""]);
+});
+
+test("a subheading that repeats the name or says nothing is left out", () => {
+  assert.equal(subheading("Atchison Campground", "campground", "Campground"), "");
+  assert.equal(subheading("Nome Cult Trail", "trail-of-removal", "Forced removal"), "Forced removal");
+  assert.equal(subheading("Tule elk", "other", "Other"), "");
+  assert.equal(subheading("Black Butte", "peak", "Peak"), "Peak");
+});
+
+test("another name shows only when it is really different", () => {
+  assert.deepEqual(otherNames("Black Butte", ["Black Buttes"]), []);
+  assert.deepEqual(otherNames("Wilbur Springs", ["Simmons Hot Springs"]), ["Simmons Hot Springs"]);
 });
