@@ -1,3 +1,4 @@
+import { ownerOf, rules, verdict, type Ground } from "./camping.ts";
 import { h, symbol } from "./dom.ts";
 import { shapeOf } from "./icons.ts";
 import { credit, nearest, span, type Place, type Quote } from "./places.ts";
@@ -46,6 +47,14 @@ export function listSheet(places: Place[], choose: (p: Place) => void, close: ()
 
 export function featureSheet(title: string, over: string, list: Row[], close: () => void): Node[] {
   return shell(title, over, close, rows(list)).filter((n): n is Node => n !== null);
+}
+
+export function groundSheet(ground: Ground, at: string, close: () => void): Node[] {
+  const { rows: list, links } = rules(ground);
+  return shell(verdict(ground), ownerOf(ground), close,
+    rows([...list, ["Position", at]]),
+    ...links.map(([label, url]) => h("p", { className: "official" }, h("a", { href: url, target: "_blank", rel: "noopener" }, label))),
+  ).filter((n): n is Node => n !== null);
 }
 
 export function placeButton(place: Place, choose: (p: Place) => void, note: string): HTMLElement {

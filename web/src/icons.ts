@@ -67,8 +67,23 @@ function draw(kind: string, subject: string, precision: string): ImageData {
   return c.getImageData(0, 0, SIZE * SCALE, SIZE * SCALE);
 }
 
+function hatch(): ImageData {
+  const size = 16;
+  const c = new OffscreenCanvas(size, size).getContext("2d")!;
+  c.strokeStyle = "rgb(163 34 26 / 0.75)";
+  c.lineWidth = 2;
+  for (const shift of [-size, 0, size]) {
+    c.beginPath();
+    c.moveTo(shift - 2, size + 2);
+    c.lineTo(shift + size + 2, -2);
+    c.stroke();
+  }
+  return c.getImageData(0, 0, size, size);
+}
+
 export function drawPlaceIcons(map: Map): void {
   map.setMissingStyleImageResolver((id) => {
+    if (id === "hatch" && !map.hasImage(id)) return void map.addImage(id, hatch(), { pixelRatio: 2 });
     const [prefix, kind, subject, precision] = id.split("|");
     if (prefix === "place" && !map.hasImage(id)) map.addImage(id, draw(kind, subject, precision), { pixelRatio: SCALE });
   });
