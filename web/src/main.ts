@@ -9,12 +9,13 @@ import * as maplibre from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import type { GeoJSONSource, MapGeoJSONFeature } from "maplibre-gl";
 import { Protocol } from "pmtiles";
+import { altitudeAt } from "./altitude.ts";
 import { burnTitle, LAND, ownerOf, SEVERITY, verdict, type Burn, type Ground } from "./camping.ts";
 import { h } from "./dom.ts";
 import { drawPlaceIcons, iconId } from "./icons.ts";
 import { drawNeatline } from "./neatline.ts";
 import { ALL_YEARS, mapFor, search, season, span, standing, type Place, vehicles } from "./places.ts";
-import { featureSheet, groundSheet, listSheet, placeButton, placeSheet, type Row } from "./sheet.ts";
+import { addAltitude, featureSheet, groundSheet, listSheet, placeButton, placeSheet, type Row } from "./sheet.ts";
 import { LAND_LAYERS, mapStyle, TOGGLES } from "./style.ts";
 import { inkOf, SUBJECTS } from "./subjects.ts";
 import { tileUrl } from "./tiles.ts";
@@ -98,8 +99,11 @@ function refreshIndex(): void {
     h("ul", { className: "list" }, ...found.slice(0, 400).map((p) => h("li", {}, placeButton(p, choose, span(p))))));
 }
 
-function openSheet(nodes: Node[]): void {
+function openSheet(nodes: Node[], at?: { lon: number; lat: number }): void {
   el("sheet").replaceChildren(...nodes);
+  if (at) altitudeAt(tileUrl("dem", document.baseURI, __RELEASE__), at.lon, at.lat).then((value) => {
+    if (value && nodes[0].isConnected) addAltitude(el("sheet"), value);
+  });
   el("sheet").hidden = false;
   el("sheet").scrollTop = 0;
   map.resize();
@@ -115,7 +119,7 @@ function close(): void {
 
 function choose(place: Place): void {
   chosen = place;
-  openSheet(placeSheet(place, places, choose, close));
+  openSheet(placeSheet(place, places, choose, close), place.precision === "area" || place.ft ? undefined : place);
   source("chosen").setData({ type: "FeatureCollection", features: [point(place, {})] });
   if (!map.getBounds().contains([place.lon, place.lat]) || map.getZoom() < 10.5) map.easeTo({ center: [place.lon, place.lat], zoom: Math.max(map.getZoom(), 11.5) });
   remember("place", place.id);
@@ -124,10 +128,10 @@ function choose(place: Place): void {
 const ROAD_CLASS: Record<string, string> = { highway: "Highway", paved: "Paved road", gravel: "Gravel road", dirt: "Dirt road", track: "Track" };
 const ORIGIN: Record<string, string> = { osm: "OSM", usfs: "USFS", blm: "BLM", both: "OSM, USFS" };
 
-function describe(f: MapGeoJSONFeature, ground: Ground | null): Node[] {
+function describe(f: MapGeoJSONFeature, ground: Ground | null, at: string): Node[] {
   const p = f.properties;
   const title = p.name ?? p.ref ?? "Unnamed";
-  const shared: Row[] = [["Land", ground && ownerOf(ground)], ["Camping", ground && verdict(ground)], ["Source", ORIGIN[p.src] ?? p.src]];
+  const shared: Row[] = [["Land", ground && ownerOf(ground)], ["Camping", ground && verdict(ground)], ["Position", at], ["Source", ORIGIN[p.src] ?? p.src]];
   if (f.sourceLayer === "road") return featureSheet(title, ROAD_CLASS[p.cls] ?? "Road", [["Number", p.ref], ["Surface", String(p.surface ?? "").replaceAll("_", " ").replace(/native|ground|earth/, "dirt")], ["Vehicles", vehicles(p.veh)], ["Open", p.veh === "closed" ? "" : season(p.season)], ...shared], close);
   if (f.sourceLayer === "trail") return featureSheet(title, "Trail", [["Number", p.ref], ["Use", p.use?.replaceAll(",", ", ")], ...shared], close);
   return featureSheet(title, "Fire", [["Year", p.year], ["Acres", p.acres && Number(p.acres).toLocaleString("en-US")], ["Cause", p.cause]], close);
@@ -145,7 +149,7 @@ function openGround(x: number, y: number): void {
   chosen = null;
   remember("place", null);
   source("chosen").setData({ type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: { type: "Point", coordinates: [lng, lat] } }] });
-  openSheet(groundSheet(ground, `${lat.toFixed(4)}, ${lng.toFixed(4)}`, close));
+  openSheet(groundSheet(ground, `${lat.toFixed(4)}, ${lng.toFixed(4)}`, close), { lon: lng, lat });
 }
 
 const CLICKABLE = ["road-paved", "road-gravel", "road-dirt", "road-track", "road-closed", "trail", "fire-line"];
@@ -231,7 +235,8 @@ map.once("style.load", async () => {
     chosen = null;
     remember("place", null);
     source("chosen").setData({ type: "FeatureCollection", features: [] });
-    openSheet(describe(feature, groundAt(x, y)));
+    const { lng, lat } = map.unproject([x, y]);
+    openSheet(describe(feature, groundAt(x, y), `${lat.toFixed(4)}, ${lng.toFixed(4)}`), { lon: lng, lat });
   });
 });
 

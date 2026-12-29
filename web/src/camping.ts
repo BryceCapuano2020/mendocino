@@ -27,7 +27,7 @@ const BLM = "https://www.blm.gov/programs/recreation/recreation-activities/calif
 export function rules(ground: Ground): Rules {
   if (isMendocino(ground)) {
     return {
-      rows: [["Site buffer", "1 mile"], ["Stay", "14/30 days"], ["Yearly", "28 days"], ["Order", "08-25-16"], ["Expires", "Oct 8, 2027"], ["Phone", "(530) 934-3316"], ["Checked", "Dec 29, 2026"]],
+      rows: [["Site buffer", "1 mile"], ["Stay", "14/30 days"], ["Yearly", "28 days"], ["Phone", "(530) 934-3316"], ["Checked", "Dec 29, 2026"]],
       quotes: [],
       links: [["Dispersed Camping", "https://www.fs.usda.gov/r05/mendocino/recreation/dispersed-camping"], ["Alerts", "https://www.fs.usda.gov/r05/mendocino/alerts"]],
     };

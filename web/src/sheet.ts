@@ -30,6 +30,7 @@ export function placeSheet(place: Place, all: Place[], choose: (p: Place) => voi
     place.altNames.length ? h("p", { className: "alt" }, place.altNames.join(", ")) : null,
     rows([
       ["Years", span(place)],
+      ["Altitude", place.ft && `${place.ft.toLocaleString("en-US")} ft`],
       ["Position", `${place.lat.toFixed(4)}, ${place.lon.toFixed(4)}`],
       [place.precision === "exact" ? "Exact" : place.precision === "area" ? "General area" : "Approximate", place.locationBasis],
       ["Subject", place.subjects.map((s) => SUBJECTS.find((x) => x.id === s)?.label ?? s).join(", ")],
@@ -58,6 +59,11 @@ export function groundSheet(ground: Ground, at: string, close: () => void): Node
     quotes.length ? h("div", { className: "quotes", style: "--subject:#2a5c38" }, ...quotes.map((q) => h("figure", {}, h("blockquote", {}, `“${q.text}”`), h("figcaption", {}, h("a", { href: q.url, target: "_blank", rel: "noopener" }, q.source))))) : null,
     ...links.map(([label, url]) => h("p", { className: "official" }, h("a", { href: url, target: "_blank", rel: "noopener" }, label))),
   ).filter((n): n is Node => n !== null);
+}
+
+export function addAltitude(sheet: HTMLElement, value: string): void {
+  const position = [...sheet.querySelectorAll("dt")].find((dt) => dt.textContent === "Position")?.parentElement;
+  position?.before(h("div", {}, h("dt", {}, "Altitude"), h("dd", {}, value)));
 }
 
 export function placeButton(place: Place, choose: (p: Place) => void, note: string): HTMLElement {

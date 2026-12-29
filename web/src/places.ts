@@ -22,6 +22,7 @@ export type Place = {
   from: number | null;
   to: number | null;
   fromIs?: "first-mention";
+  ft?: number;
   subjects: string[];
   quotes: Quote[];
 };
