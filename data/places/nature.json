@@ -6482,9 +6482,9 @@
   "lat": 40.109,
   "precision": "area",
   "locationBasis": "source gives coordinates (Wikipedia South Fire)",
-  "from": null,
-  "to": null,
-  "dateBasis": null,
+  "from": 2019,
+  "to": 2019,
+  "dateBasis": "CAL FIRE perimeter, South, 2019",
   "quotes": [
    {
     "text": "The South Fire was a wildfire that burned on the southeast side of Tomhead Mountain in Shasta-Trinity National Forest in Tehama County, California in the United States.",

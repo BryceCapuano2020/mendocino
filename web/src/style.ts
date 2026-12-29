@@ -1,4 +1,5 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from "maplibre-gl";
+import { LAND } from "./camping.ts";
 import { INK, PAPER } from "./subjects.ts";
 
 const REGULAR = ["Old Standard Regular"];
@@ -19,15 +20,10 @@ const raster = (file: string) => ({ type: "raster" as const, tileSize: 256, url:
 const OPEN: ExpressionSpecification = ["!=", ["get", "veh"], "closed"];
 const MAIN_PAVED: ExpressionSpecification = ["all", is("cls", "paved", "highway"), ["any", ["has", "ref"], [">=", ["zoom"], 11]]];
 
-export const OWNERS = [
-  { id: "nfs", label: "Forest Service", color: "#7fa66f" },
-  { id: "blm", label: "BLM", color: "#e3b84f" },
-  { id: "state", label: "State", color: "#7f9fc4" },
-  { id: "tribal", label: "Tribal", color: "#c58a72" },
-  { id: "private", label: "Private", color: "#ffffff" },
-];
-
 export type Toggle = { id: string; label: string; on: boolean; layers: string[] };
+
+const LAND_COLOR = ["match", ["get", "kind"], ...LAND.flatMap((o) => [o.id, o.color]), "#ffffff"] as unknown as string;
+export const LAND_LAYERS = ["land", "land-line", "nocamp", "nocamp-line"];
 
 export const TOGGLES: Toggle[] = [
   { id: "roads", label: "Roads", on: true, layers: ["road-case", "road-paved", "road-gravel", "road-dirt", "road-track", "road-label"] },
@@ -38,7 +34,6 @@ export const TOGGLES: Toggle[] = [
   { id: "relief", label: "Relief", on: true, layers: ["relief"] },
   { id: "cover", label: "Tree cover, 2021", on: true, layers: ["cover"] },
   { id: "wilderness", label: "Wilderness", on: true, layers: ["wilderness", "wilderness-line", "wilderness-label"] },
-  { id: "ownership", label: "Land ownership", on: false, layers: ["ownership"] },
   { id: "plss", label: "Townships", on: false, layers: ["plss", "plss-label"] },
   { id: "sites", label: "Gates and fords", on: true, layers: ["site"] },
   { id: "fires", label: "Fire perimeters", on: false, layers: ["fire-fill", "fire-line", "fire-label"] },
@@ -69,6 +64,7 @@ export function mapStyle(): StyleSpecification {
     sources: {
       base: vector("base"),
       fires: vector("fires"),
+      land: vector("land"),
       contours: vector("contours"),
       forest: vector("forest"),
       relief: raster("relief"),
@@ -80,9 +76,11 @@ export function mapStyle(): StyleSpecification {
     layers: [
       { id: "paper", type: "background", paint: { "background-color": PAPER } },
       { id: "cover", type: "fill", source: "forest", "source-layer": "cover", paint: { "fill-antialias": false, "fill-color": ["match", ["get", "kind"], "conifer", "#b9cc9f", "hardwood", "#cfd9a8", "chaparral", "#e2dcae", PAPER], "fill-opacity": 0.6 } },
-      { id: "ownership", type: "fill", source: "base", "source-layer": "ownership", paint: { "fill-color": ["match", ["get", "kind"], ...OWNERS.flatMap((o) => [o.id, o.color]), "#ffffff"] as unknown as string, "fill-opacity": 0.5 } },
+      { id: "land", type: "fill", source: "land", "source-layer": "land", layout: { visibility: "none" }, paint: { "fill-antialias": false, "fill-color": LAND_COLOR, "fill-opacity": 0.55 } },
       { id: "relief", type: "raster", source: "relief", paint: { "raster-opacity": 0.85, "raster-fade-duration": 0 } },
       { id: "wilderness", type: "fill", source: "base", "source-layer": "wilderness", paint: { "fill-color": "#5f8f63", "fill-opacity": 0.13 } },
+      { id: "land-over", type: "fill", source: "land", "source-layer": "land", filter: ["!", is("kind", "nfs", "blm")], layout: { visibility: "none" }, paint: { "fill-antialias": false, "fill-color": LAND_COLOR, "fill-opacity": 0.82 } },
+      { id: "burn-slot", type: "background", layout: { visibility: "none" }, paint: { "background-opacity": 0 } },
       line("contour", "contours", "contour", CONTOUR, zoom(10, 0.35, 14, 0.7), { "line-opacity": 0.6 }, ["!=", ["get", "idx"], 1], 10),
       line("contour-index", "contours", "contour", CONTOUR, zoom(10, 0.6, 14, 1.3), { "line-opacity": 0.75 }, ["==", ["get", "idx"], 1], 10),
       { id: "fire-fill", type: "fill", source: "fires", "source-layer": "fire", paint: { "fill-color": "#e08a2e", "fill-opacity": 0.12 } },
@@ -91,6 +89,9 @@ export function mapStyle(): StyleSpecification {
       { id: "water", type: "fill", source: "base", "source-layer": "water", paint: { "fill-color": "#c3dbe3", "fill-outline-color": WATER } },
       line("plss", "base", "plss", "#8b4a3a", 0.6, { "line-opacity": 0.6 }, undefined, 10),
       line("wilderness-line", "base", "wilderness", "#4c7a50", zoom(8, 0.8, 13, 2), { "line-dasharray": [5, 2, 1, 2] }),
+      { id: "nocamp", type: "fill", source: "land", "source-layer": "nocamp", layout: { visibility: "none" }, paint: { "fill-pattern": "hatch" } },
+      { id: "nocamp-line", type: "line", source: "land", "source-layer": "nocamp", layout: { visibility: "none" }, paint: { "line-color": "#a3221a", "line-width": 1.2 } },
+      { id: "land-line", type: "line", source: "land", "source-layer": "land", layout: { visibility: "none" }, paint: { "line-color": "#5b4a35", "line-width": zoom(8, 0.3, 13, 1.3), "line-opacity": 0.8 } },
       line("boundary-county", "base", "boundary", INK, 1, { "line-dasharray": [8, 3, 2, 3], "line-opacity": 0.6 }, ["==", ["get", "kind"], "county"]),
       line("boundary-band", "base", "boundary", "#4b7f4c", zoom(7, 4, 12, 11), { "line-opacity": 0.25 }, ["==", ["get", "kind"], "forest"]),
       line("boundary-forest", "base", "boundary", "#2f5e35", zoom(7, 1, 12, 2), { "line-dasharray": [7, 2, 1, 2, 1, 2] }, ["==", ["get", "kind"], "forest"]),

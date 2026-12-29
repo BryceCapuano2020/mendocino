@@ -9,12 +9,13 @@ import * as maplibre from "maplibre-gl";
 import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import type { GeoJSONSource, MapGeoJSONFeature } from "maplibre-gl";
 import { Protocol } from "pmtiles";
+import { burnTitle, LAND, ownerOf, SEVERITY, verdict, type Burn, type Ground } from "./camping.ts";
 import { h } from "./dom.ts";
 import { drawPlaceIcons, iconId } from "./icons.ts";
 import { drawNeatline } from "./neatline.ts";
 import { ALL_YEARS, mapFor, search, season, span, standing, type Place, vehicles } from "./places.ts";
-import { featureSheet, listSheet, placeButton, placeSheet, type Row } from "./sheet.ts";
-import { mapStyle, OWNERS, TOGGLES } from "./style.ts";
+import { featureSheet, groundSheet, listSheet, placeButton, placeSheet, type Row } from "./sheet.ts";
+import { LAND_LAYERS, mapStyle, TOGGLES } from "./style.ts";
 import { inkOf, SUBJECTS } from "./subjects.ts";
 import { Timeline, type OldMap } from "./timeline.ts";
 
@@ -39,6 +40,8 @@ let oldMaps: OldMap[] = [];
 let chosen: Place | null = null;
 let shownMap: OldMap | null = null;
 let fade = 0;
+let landOn = false;
+let burns: Burn[] = [];
 const offSubjects = new Set<string>();
 
 const timeline = new Timeline(el("timeline"), () => refresh(), (strength) => { fade = strength; refreshOldMap(); });
@@ -120,13 +123,28 @@ function choose(place: Place): void {
 const ROAD_CLASS: Record<string, string> = { highway: "Highway", paved: "Paved road", gravel: "Gravel road", dirt: "Dirt road", track: "Track" };
 const ORIGIN: Record<string, string> = { osm: "OpenStreetMap", usfs: "Forest Service", blm: "BLM", both: "OpenStreetMap and Forest Service" };
 
-function describe(f: MapGeoJSONFeature): Node[] {
+function describe(f: MapGeoJSONFeature, ground: Ground | null): Node[] {
   const p = f.properties;
   const title = p.name ?? p.ref ?? "Unnamed";
-  const shared: Row[] = [["Source", ORIGIN[p.src] ?? p.src]];
+  const shared: Row[] = [["Land", ground && ownerOf(ground)], ["Camping", ground && verdict(ground)], ["Source", ORIGIN[p.src] ?? p.src]];
   if (f.sourceLayer === "road") return featureSheet(title, ROAD_CLASS[p.cls] ?? "Road", [["Number", p.ref], ["Surface", String(p.surface ?? "").replaceAll("_", " ").replace(/native|ground|earth/, "dirt")], ["Motor vehicle map", vehicles(p.veh)], ["Open", p.veh === "closed" ? "" : season(p.season)], ...shared], close);
   if (f.sourceLayer === "trail") return featureSheet(title, "Trail", [["Number", p.ref], ["Use", p.use?.replaceAll(",", ", ")], ...shared], close);
   return featureSheet(title, "Fire", [["Year", p.year], ["Acres", p.acres && Number(p.acres).toLocaleString("en-US")], ["Cause", p.cause]], close);
+}
+
+function groundAt(x: number, y: number): Ground | null {
+  const [land] = landOn ? map.queryRenderedFeatures([x, y], { layers: ["land"] }) : [];
+  return land ? { kind: land.properties.kind, name: land.properties.name, nearSite: map.queryRenderedFeatures([x, y], { layers: ["nocamp"] }).length > 0 } : null;
+}
+
+function openGround(x: number, y: number): void {
+  const ground = groundAt(x, y);
+  if (!ground) return close();
+  const { lng, lat } = map.unproject([x, y]);
+  chosen = null;
+  remember("place", null);
+  source("chosen").setData({ type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: { type: "Point", coordinates: [lng, lat] } }] });
+  openSheet(groundSheet(ground, `${lat.toFixed(4)}, ${lng.toFixed(4)}`, close));
 }
 
 const CLICKABLE = ["road-paved", "road-gravel", "road-dirt", "road-track", "road-closed", "trail", "fire-line"];
@@ -139,12 +157,49 @@ function buildLegend(): void {
     return h("label", { style: `--ink:${s.ink}` }, box, h("span", {}, s.label), h("small", {}, String(count)));
   }));
   el("layers").replaceChildren(...TOGGLES.map((t) => {
-    const box = h("input", { type: "checkbox", checked: t.on, onchange: () => { showLayers(t.layers, box.checked); if (t.id === "ownership") el("owners").hidden = !box.checked; } });
+    const box = h("input", { type: "checkbox", checked: t.on, onchange: () => showLayers(t.layers, box.checked) });
     return h("label", {}, box, h("span", {}, t.label));
   }), (() => {
     const box = h("input", { type: "checkbox", onchange: () => { map.setTerrain(box.checked ? { source: "dem", exaggeration: 1.3 } : null); map.easeTo({ pitch: box.checked ? 58 : 0, bearing: 0 }); } });
     return h("label", {}, box, h("span", {}, "Tilted view"));
-  })(), h("p", { id: "owners", hidden: true }, ...OWNERS.map((o) => h("span", { style: `--swatch:${o.color}` }, o.label))));
+  })());
+  buildGround();
+}
+
+const key = (items: { label: string; color: string }[]) => h("p", { className: "key" }, ...items.map((i) => h("span", { style: `--swatch:${i.color}` }, i.label)));
+
+function buildGround(): void {
+  const land = h("input", { type: "checkbox", checked: hash.has("land"), onchange: () => showLand(land.checked) });
+  const landKey = key(LAND);
+  landKey.append(h("span", { className: "hatch" }, "No dispersed camping, within 1 mile of a developed site"));
+  const showLand = (on: boolean) => {
+    landOn = on;
+    landKey.hidden = !on;
+    showLayers(LAND_LAYERS, on);
+    showLayers(["land-over"], on && burn.value !== "");
+    remember("land", on ? "1" : null);
+  };
+  const burn = h("select", { ariaLabel: "Burn severity", onchange: () => showBurn(burn.value) },
+    h("option", { value: "" }, "Off"), h("option", { value: "latest" }, "Latest burn, 1984 to 2024"),
+    ...[...burns].reverse().map((b) => h("option", { value: String(b.year) }, burnTitle(b))));
+  const burnKey = h("div", {});
+  const showBurn = (which: string) => {
+    if (map.getLayer("burn")) { map.removeLayer("burn"); map.removeSource("burn"); }
+    if (which) {
+      map.addSource("burn", { type: "raster", tileSize: 256, url: `pmtiles://${new URL(`tiles/burn-${which}.pmtiles`, document.baseURI).href}` });
+      map.addLayer({ id: "burn", type: "raster", source: "burn", paint: { "raster-opacity": 0.8, "raster-resampling": "nearest", "raster-fade-duration": 0 } }, "land-over");
+    }
+    const acres = burns.find((b) => String(b.year) === which)?.acres;
+    burnKey.replaceChildren(...(which ? [key(SEVERITY.map((s, i) => ({ ...s, label: acres ? `${s.label}, ${acres[i].toLocaleString("en-US")} acres` : s.label })))] : []));
+    showLayers(["land-over"], landOn && which !== "");
+    remember("burn", which || null);
+  };
+  el("ground").replaceChildren(
+    h("label", {}, land, h("span", {}, "Land ownership and camping")), landKey,
+    h("label", {}, h("span", {}, "Burn severity"), burn), burnKey);
+  burn.value = hash.get("burn") ?? "";
+  showLand(land.checked);
+  showBurn(burn.value);
 }
 
 const showLayers = (layers: string[], on: boolean) => layers.forEach((id) => map.setLayoutProperty(id, "visibility", on ? "visible" : "none"));
@@ -152,7 +207,7 @@ const showLayers = (layers: string[], on: boolean) => layers.forEach((id) => map
 const load = <T,>(file: string): Promise<T> => fetch(new URL(file, document.baseURI)).then((r) => r.json());
 
 map.once("style.load", async () => {
-  [places, oldMaps] = await Promise.all([load<Place[]>("places.json"), load<OldMap[]>("oldmaps.json")]);
+  [places, oldMaps, burns] = await Promise.all([load<Place[]>("places.json"), load<OldMap[]>("oldmaps.json"), load<Burn[]>("burns.json")]);
   buildLegend();
   timeline.load(places, oldMaps);
   TOGGLES.filter((t) => !t.on).forEach((t) => showLayers(t.layers, false));
@@ -170,11 +225,12 @@ map.once("style.load", async () => {
     if (hits.length === 1) return choose(hits[0]);
     if (hits.length) return openSheet(listSheet(hits, choose, close));
     const feature = [1, 3, 6].map((r) => map.queryRenderedFeatures(near(x, y, r), { layers: CLICKABLE })[0]).find(Boolean);
+    if (!feature && landOn) return openGround(x, y);
     if (!feature) return chosen || !el("sheet").hidden ? close() : undefined;
     chosen = null;
     remember("place", null);
     source("chosen").setData({ type: "FeatureCollection", features: [] });
-    openSheet(describe(feature));
+    openSheet(describe(feature, groundAt(x, y)));
   });
 });
 
