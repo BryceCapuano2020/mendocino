@@ -17,6 +17,7 @@ import { ALL_YEARS, mapFor, search, season, span, standing, type Place, vehicles
 import { featureSheet, groundSheet, listSheet, placeButton, placeSheet, type Row } from "./sheet.ts";
 import { LAND_LAYERS, mapStyle, TOGGLES } from "./style.ts";
 import { inkOf, SUBJECTS } from "./subjects.ts";
+import { tileUrl } from "./tiles.ts";
 import { Timeline, type OldMap } from "./timeline.ts";
 
 const el = <T extends Element = HTMLElement>(id: string) => document.getElementById(id) as unknown as T;
@@ -81,7 +82,7 @@ function refreshOldMap(): void {
   timeline.showMap(next, fade > 0);
   if (!next) return;
   if (!map.getSource("old-map")) {
-    map.addSource("old-map", { type: "raster", tileSize: 256, url: `pmtiles://${new URL(`tiles/${next.file.split("/").at(-1)}`, document.baseURI).href}` });
+    map.addSource("old-map", { type: "raster", tileSize: 256, url: tileUrl(next.id, document.baseURI, __RELEASE__) });
     map.addLayer({ id: "old-map", type: "raster", source: "old-map", paint: { "raster-fade-duration": 0 } }, "edge");
   }
   map.setLayoutProperty("old-map", "visibility", fade > 0 ? "visible" : "none");
@@ -186,7 +187,7 @@ function buildGround(): void {
   const showBurn = (which: string) => {
     if (map.getLayer("burn")) { map.removeLayer("burn"); map.removeSource("burn"); }
     if (which) {
-      map.addSource("burn", { type: "raster", tileSize: 256, url: `pmtiles://${new URL(`tiles/burn-${which}.pmtiles`, document.baseURI).href}` });
+      map.addSource("burn", { type: "raster", tileSize: 256, url: tileUrl(`burn-${which}`, document.baseURI, __RELEASE__) });
       map.addLayer({ id: "burn", type: "raster", source: "burn", paint: { "raster-opacity": 0.8, "raster-resampling": "nearest", "raster-fade-duration": 0 } }, "land-over");
     }
     const acres = burns.find((b) => String(b.year) === which)?.acres;

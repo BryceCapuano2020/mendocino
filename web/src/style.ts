@@ -1,6 +1,7 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from "maplibre-gl";
 import { LAND } from "./camping.ts";
 import { INK, PAPER } from "./subjects.ts";
+import { tileUrl } from "./tiles.ts";
 
 const REGULAR = ["Old Standard Regular"];
 const ITALIC = ["Old Standard Italic"];
@@ -14,7 +15,7 @@ const zoom = (...stops: (number | ExpressionSpecification)[]): ExpressionSpecifi
 const is = (field: string, ...values: string[]): ExpressionSpecification => ["in", ["get", field], ["literal", values]];
 const halo = { "text-halo-color": PAPER, "text-halo-width": 1.6 };
 
-const vector = (file: string) => ({ type: "vector" as const, url: `pmtiles://${new URL(`tiles/${file}.pmtiles`, document.baseURI).href}` });
+const vector = (file: string) => ({ type: "vector" as const, url: tileUrl(file, document.baseURI, __RELEASE__) });
 const raster = (file: string) => ({ type: "raster" as const, tileSize: 256, url: vector(file).url });
 
 const OPEN: ExpressionSpecification = ["!=", ["get", "veh"], "closed"];
