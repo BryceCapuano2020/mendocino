@@ -1,0 +1,2501 @@
+[
+ {
+  "id": "settlers-covelo",
+  "name": "Covelo",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -123.24807,
+  "lat": 39.79293,
+  "precision": "exact",
+  "locationBasis": "GNIS 277603",
+  "from": 1860,
+  "to": null,
+  "dateBasis": "The first store was by Lieut. B. S. Coffman in 1860",
+  "quotes": [
+   {
+    "text": "Covelo was so named by C. H. Eberle, after a Swiss village of that name. The beginning of the town was the Lawson and Arthur house. Dorman & Hornbrook erected a saloon next and Jacob Updegraff a blacksmith shop.",
+    "page": 95,
+    "capture": "settlers-carpenter-p95-image",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "The first store was by Lieut. B. S. Coffman in 1860, succeeded by Riley & Bransford, and a hotel by Thomas White.",
+    "page": null,
+    "capture": "settlers-carpenter",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "The first store in the valley was opened by Messrs. Storms & Brown, near where Dr. Malinda now resides ; but the first in the town of Covelo was opened by Messrs. Riley & Bransford, and the first hotel was opened by Thomas White; the first meat market by Charles H. Eberle, in 1873, and the first livery stable was built by Ira Hoxie.",
+    "page": 461,
+    "capture": "settlers-palmer",
+    "source": "History of Mendocino County, California",
+    "author": "Lyman L. Palmer",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "url": "https://archive.org/details/historyofmendoci00palm",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "In 1870, the small community was named Covelo.",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   },
+   {
+    "text": "That is the town of Covelo. It is the headquarters of the rough riders of these mountains, but the people who live there are not all bad",
+    "page": null,
+    "capture": "settlers-ava1895",
+    "source": "The Horrible History of Round Valley",
+    "author": null,
+    "publisher": "San Francisco Call, reprinted by Anderson Valley Advertiser",
+    "year": 1895,
+    "url": "https://www.theava.com/archives/63973",
+    "rights": "public-domain",
+    "type": "newspaper"
+   }
+  ]
+ },
+ {
+  "id": "settlers-round-valley-settlers",
+  "name": "Round Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -123.22779,
+  "lat": 39.7796,
+  "precision": "area",
+  "locationBasis": "GNIS 234591",
+  "from": 1854,
+  "to": null,
+  "dateBasis": "May 15, 1854, Frank saw the valley",
+  "quotes": [
+   {
+    "text": "It is conceded that Frank Asbill named both Round and Eden valleys, which is honor enough for one man. … Frank saw the valley, reported to his comrades that it was large and nearly round, and then and there christened it Round valley",
+    "page": null,
+    "capture": "settlers-carpenter",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "The first land located in the valley was by George E. White, in 1856, and he left Charles Brown in charge of it, who thus, in point of fact, became the pioneer settler of the place.",
+    "page": null,
+    "capture": "settlers-palmer",
+    "source": "History of Mendocino County, California",
+    "author": "Lyman L. Palmer",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "url": "https://archive.org/details/historyofmendoci00palm",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-george-white",
+  "name": "George E. White, \"King of Round Valley\"",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -123.22779,
+  "lat": 39.7796,
+  "precision": "area",
+  "locationBasis": "GNIS 234591 (Round Valley); headquarters described only as Round Valley",
+  "from": 1856,
+  "to": null,
+  "dateBasis": "White preempted 1,000 acres at the southern end of the valley in 1856",
+  "quotes": [
+   {
+    "text": "White was known as the \"King of Round Valley\"",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   },
+   {
+    "text": "George E. White located a claim, built a cabin and left it in charge of Charles Brown.",
+    "page": null,
+    "capture": "settlers-carpenter",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "Among those trees sits the palace of George E. White, the king of Round Valley.",
+    "page": null,
+    "capture": "settlers-ava1895",
+    "source": "The Horrible History of Round Valley",
+    "author": null,
+    "publisher": "San Francisco Call, reprinted by Anderson Valley Advertiser",
+    "year": 1895,
+    "url": "https://www.theava.com/archives/63973",
+    "rights": "public-domain",
+    "type": "newspaper"
+   }
+  ]
+ },
+ {
+  "id": "settlers-stonyford",
+  "name": "Stonyford",
+  "altNames": [
+   "Stony Ford"
+  ],
+  "kind": "settlement",
+  "lon": -122.54416,
+  "lat": 39.37516,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659881",
+  "from": 1890,
+  "to": null,
+  "dateBasis": "summer of 1890 ... renamed it Stonyford",
+  "quotes": [
+   {
+    "text": "Stonyford is the only important mountain town in the county. It was started by a man with the good old American name, John Smith, and was called Smithville — an equally standard name. In the summer of 1890 the Stony Creek Improvement Company bought the town, moved it half a mile to higher ground, and renamed it Stonyford.",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "The new town laid out by this company is called Stony Ford, and to this place the mill at Smithville has been removed.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-smithville",
+  "name": "Smithville",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.54416,
+  "lat": 39.37516,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1659881 (Stonyford); moved half a mile to Stonyford; original site not mapped",
+  "from": 1863,
+  "to": 1890,
+  "dateBasis": "In 1863 ... laid out a town; summer of 1890 moved and renamed",
+  "quotes": [
+   {
+    "text": "In 1863 John L. Smith settled near the junction of Big Stony Creek with Little Stony Creek, and laid out a town which he called Smithville. Evidently Mr. Smith came to share the general belief that every town needs a pay roll, for in 1878, fifteen years after his town was born, he built a flour mill, which was run by water from the Big Stony.",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "Stonyford is the only important mountain town in the county. It was started by a man with the good old American name, John Smith, and was called Smithville — an equally standard name. In the summer of 1890 the Stony Creek Improvement Company bought the town, moved it half a mile to higher ground, and renamed it Stonyford.",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-elk-creek",
+  "name": "Elk Creek",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.53916,
+  "lat": 39.60516,
+  "precision": "exact",
+  "locationBasis": "GNIS 1655993",
+  "from": 1872,
+  "to": null,
+  "dateBasis": "first post office at Elk Creek opened in 1872",
+  "quotes": [
+   {
+    "text": "The first post office at Elk Creek opened in 1872.",
+    "page": null,
+    "capture": "settlers-wiki-Elk_Creek_California",
+    "source": "Elk Creek (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Elk_Creek,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   },
+   {
+    "text": "Post-offices were established at Spring Valley, David Harris postmaster; Leesville, E. C. Peart postmaster; and at Elk Creek, Thomas McGettrick postmaster.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-newville",
+  "name": "Newville",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.52833,
+  "lat": 39.79099,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659225",
+  "from": 1854,
+  "to": null,
+  "dateBasis": "Newville was settled by J. M. Kendrick in 1854",
+  "quotes": [
+   {
+    "text": "A post office operated at Newville from 1868 to 1918. Newville was settled by J. M. Kendrick in 1854, and at one time had a service station, hotel, and several businesses. Most of the town was destroyed by fire on July 22, 1929. The last of Newville's original buildings was demolished in 1932.",
+    "page": null,
+    "capture": "settlers-wiki-Newville_California",
+    "source": "Newville (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Newville,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   },
+   {
+    "text": "As early as 1853 James M. Kendrick, a pioneer of 1849, settled near Newville and engaged in the stock business.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "The Masonic building of Newville is on the ranch, in which is held both church services and school.",
+    "page": 154,
+    "capture": "settlers-green1880-p154-image",
+    "source": "Colusa County, California: Illustrations ... with Historical Sketch",
+    "author": null,
+    "publisher": "Elliott & Moore",
+    "year": 1880,
+    "url": "https://archive.org/details/colusacountycali00gree",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "October 10, Albert Mayfield shot and almost instantly killed by Rufus Fellows, at Newville. Fellows escaped.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-newville-cemetery",
+  "name": "Newville Cemetery",
+  "altNames": [],
+  "kind": "cemetery",
+  "lon": -122.48583,
+  "lat": 39.78816,
+  "precision": "exact",
+  "locationBasis": "OSM way 44389407",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "By 1936, Newville was being described as a \"ghost town\", but the name still appears on road signs in the area, and the Newville Cemetery remains active as of 2023.",
+    "page": null,
+    "capture": "settlers-wiki-Newville_California",
+    "source": "Newville (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Newville,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   },
+   {
+    "text": "He was a Master Mason, and was buried at the Newville cemetery with Masonic honors.",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-lowrey",
+  "name": "Lowrey",
+  "altNames": [
+   "Lowrey's"
+  ],
+  "kind": "settlement",
+  "lon": -122.55334,
+  "lat": 40.01377,
+  "precision": "exact",
+  "locationBasis": "GNIS 252729",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Lowrey's was a settlement in Tehama County, California, United States that was named for George M. Lowrey and located on Elder Creek. All that remains of it today are a ranch and a road named Lowrey Road.",
+    "page": null,
+    "capture": "settlers-wiki-Lowrey_California",
+    "source": "Lowrey (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Lowrey,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "settlers-cold-fork",
+  "name": "Cold Fork",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.67334,
+  "lat": 40.17182,
+  "precision": "exact",
+  "locationBasis": "GNIS 1655910",
+  "from": 1876,
+  "to": null,
+  "dateBasis": "In 1876 it bordered on C. Petty John's Farm",
+  "quotes": [
+   {
+    "text": "According to local residents at Hunters (see later) it was known as Cold Fork simply because the water was cold.",
+    "page": null,
+    "capture": "settlers-wiki-Cold_Fork_California",
+    "source": "Cold Fork (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Cold_Fork,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   },
+   {
+    "text": "In 1876 it bordered on C. Petty John's Farm. Pettyjohn, as it later became known, was a stopping place.",
+    "page": null,
+    "capture": "settlers-wiki-Cold_Fork_California",
+    "source": "Cold Fork (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Cold_Fork,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-chrome",
+  "name": "Chrome",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.54944,
+  "lat": 39.72905,
+  "precision": "exact",
+  "locationBasis": "GNIS 1656302",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Chrome is named for the chromium that was mined in the area. The local chromium mill closed in the 1940s when the major mines were exhausted. Chrome had a school until the 1950s. In 1978, the old Chrome schoolhouse, built in 1891, was moved to the Glenn County Fairgrounds in Orland.",
+    "page": null,
+    "capture": "settlers-wiki-Chrome_California",
+    "source": "Chrome (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Chrome,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   },
+   {
+    "text": "In 1853, Joseph Millsaps settled near the present site of the village of Chrome. Beginning with a three-hundred-twenty-acre ranch, he prospered in the stock-raising industry and finally became the owner of over three thousand acres of land.",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-fruto",
+  "name": "Fruto",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.44999,
+  "lat": 39.58988,
+  "precision": "exact",
+  "locationBasis": "GNIS 1656038",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The town site of Fruto, at the terminus of the Willows and Mendocino Railroad, is laid out.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-leesville",
+  "name": "Leesville",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.42359,
+  "lat": 39.18933,
+  "precision": "exact",
+  "locationBasis": "GNIS 252723",
+  "from": 1874,
+  "to": null,
+  "dateBasis": "post office account of 1874",
+  "quotes": [
+   {
+    "text": "Post-offices were established at Spring Valley, David Harris postmaster; Leesville, E. C. Peart postmaster; and at Elk Creek, Thomas McGettrick postmaster.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "July 8, J. F. Fouts puts on a line of stages from Leesville",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-gravelly-valley",
+  "name": "Gravelly Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -122.95639,
+  "lat": 39.44988,
+  "precision": "area",
+  "locationBasis": "GNIS 224499",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Gravelly Valley. — This lies in the very north-west corner of Lake County, on the head waters of Eel River. It is four miles long and about one mile wide. It is well named, as the winter's rains overflow it almost entirely and leaves it entirely strewn with gravel and debris. It is a great place for salmon during the spawning season.",
+    "page": null,
+    "capture": "settlers-napalake",
+    "source": "History of Napa and Lake Counties, California",
+    "author": null,
+    "publisher": "Slocum, Bowen & Co.",
+    "year": 1881,
+    "url": "https://archive.org/details/historyofnapalak00palm",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "This enterprise has its head in Gravelly valley, fifteen miles easterly in Lake county. There a dam 140 feet high and 600 feet long is proposed",
+    "page": 86,
+    "capture": "settlers-carpenter-p86-image",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-hulls-grave",
+  "name": "Hull's Grave",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -122.94306,
+  "lat": 39.52766,
+  "precision": "exact",
+  "locationBasis": "OSM node 358798216",
+  "from": 1856,
+  "to": null,
+  "dateBasis": "a grizzly bear killed him in 1856",
+  "quotes": [
+   {
+    "text": "Hull— the man that was killed on Hull's mountain by a grizzly, and after whom it takes its name",
+    "page": 40,
+    "capture": "settlers-green1880",
+    "source": "Colusa County, California: Illustrations ... with Historical Sketch",
+    "author": "Godfrey C. Ingrim (Colusa Sun, 1877)",
+    "publisher": "Elliott & Moore",
+    "year": 1880,
+    "url": "https://archive.org/details/colusacountycali00gree",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "James Hull was an early settler before a grizzly bear killed him in 1856.",
+    "page": null,
+    "capture": "settlers-ava",
+    "source": "What’s Under The Lake?",
+    "author": "Katy Tahja",
+    "publisher": "Anderson Valley Advertiser",
+    "year": 2014,
+    "url": "https://www.theava.com/archives/33897",
+    "rights": "copyright",
+    "type": "newspaper"
+   }
+  ]
+ },
+ {
+  "id": "settlers-hull-mountain",
+  "name": "Hull Mountain",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.93681,
+  "lat": 39.52192,
+  "precision": "exact",
+  "locationBasis": "GNIS 261604",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "J. M. Blanchard, old man Beers, and Hull— the man that was killed on Hull's mountain by a grizzly, and after whom it takes its name",
+    "page": 40,
+    "capture": "settlers-green1880",
+    "source": "Colusa County, California: Illustrations ... with Historical Sketch",
+    "author": "Godfrey C. Ingrim (Colusa Sun, 1877)",
+    "publisher": "Elliott & Moore",
+    "year": 1880,
+    "url": "https://archive.org/details/colusacountycali00gree",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "with the snows of Sanhedrim, Mount Hood, Hull Mountain, Yola Bola, and the Trinity range to feed it, its waters are cold, clear and rapid, flowing freely all summer.",
+    "page": null,
+    "capture": "settlers-palmer",
+    "source": "History of Mendocino County, California",
+    "author": "Lyman L. Palmer",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "url": "https://archive.org/details/historyofmendoci00palm",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-snow-mountain",
+  "name": "Snow Mountain",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.75203,
+  "lat": 39.38332,
+  "precision": "exact",
+  "locationBasis": "GNIS 267322",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Only Snow Mountain is dowered with a mantle of eternal white towards its summit, standing out in spotless relief among its brown-clad sister peaks, crowned with its \"convexity of silent snows,\" an ever-present suggestion of the sublime.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "In 1864, J. W. Brim, J. K. Weast and others found quartz containing both metals on Trout Creek, at the foot of Snow Mountain",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Julius Weyand",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-sheetiron-mountain",
+  "name": "Sheetiron Mountain",
+  "altNames": [
+   "Sheet Iron"
+  ],
+  "kind": "peak",
+  "lon": -122.73415,
+  "lat": 39.49126,
+  "precision": "exact",
+  "locationBasis": "GNIS 232923",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Of the Coast Range the highest mountains, which loom up above the foot-hills and plains, are the Snow, Sheetiron, South, and St. Johns. The three first named have an average altitude of six thousand eight hundred feet, while the more pretentious St. Johns looms up but four thousand five hundred feet.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "James Mason, lookout man at Sheet Iron",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-sanhedrin",
+  "name": "Sanhedrin Mountain",
+  "altNames": [
+   "Sanhedrim"
+  ],
+  "kind": "peak",
+  "lon": -123.09608,
+  "lat": 39.51595,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659593",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Far away to the north-east the noble proportions of old Sanhedrim are reared far toward the zenith, standing head and shoulders above the surrounding brotherhood of peaks.",
+    "page": null,
+    "capture": "settlers-palmer",
+    "source": "History of Mendocino County, California",
+    "author": "Lyman L. Palmer",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "url": "https://archive.org/details/historyofmendoci00palm",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "L. B. Frazier built a steam mill about ten miles out on Sanhedrin, in the yellow and sugar pine timber, and moved it nearer as the timber was exhausted. The sugar pine was mostly shipped to San Francisco, and the yellow pine used in the box factory in Ukiah.",
+    "page": null,
+    "capture": "settlers-carpenter",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-indian-valley",
+  "name": "Indian Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -122.53893,
+  "lat": 39.40862,
+  "precision": "area",
+  "locationBasis": "GNIS 234072",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Indian Valley, so named from the multitude of Indians who inhabited it in an early day, is in the western central part, among the beautiful foot-hills.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-little-stony",
+  "name": "Ashton",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.51554,
+  "lat": 39.4246,
+  "precision": "approximate",
+  "locationBasis": "GNIS 227380 (Little Stony Creek); \"on Little Stony creek\"; site not given",
+  "from": 1863,
+  "to": null,
+  "dateBasis": "copper discovery of fall 1863 and laying out of Ashton",
+  "quotes": [
+   {
+    "text": "The same paper gave an account of the laying out of the city of Ashton on Little Stony creek.",
+    "page": null,
+    "capture": "settlers-green1880",
+    "source": "Colusa County, California: Illustrations ... with Historical Sketch",
+    "author": null,
+    "publisher": "Elliott & Moore",
+    "year": 1880,
+    "url": "https://archive.org/details/colusacountycali00gree",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "All that is left of Ashton is one house. The mines are still there if there ever were any.",
+    "page": 40,
+    "capture": "settlers-green1880",
+    "source": "Colusa County, California: Illustrations ... with Historical Sketch",
+    "author": "Godfrey C. Ingrim (Colusa Sun, 1877)",
+    "publisher": "Elliott & Moore",
+    "year": 1880,
+    "url": "https://archive.org/details/colusacountycali00gree",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-fouts",
+  "name": "Fouts Springs",
+  "altNames": [
+   "Fouts' Spring"
+  ],
+  "kind": "resort",
+  "lon": -122.66499,
+  "lat": 39.35322,
+  "precision": "exact",
+  "locationBasis": "GNIS 1656032",
+  "from": 1874,
+  "to": null,
+  "dateBasis": "opened up on March 17, 1874",
+  "quotes": [
+   {
+    "text": "March 17, John F. Fouts proceeds to open up the springs discovered by him, since so justly celebrated for their curative properties, and known as Fouts' Springs.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "Fouts Springs have been resorted to during the summer for 40 years or more. … In 1910 about 30 cottages, a dozen tents and a building containing an office and a dining hall, furnished accommodations for 150 guests.",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   },
+   {
+    "text": "The post office was established in 1882, closed in 1913, reopened in 1945, closed again in 1947, reopened in 1950 and closed for good in 1956. The place is named for John F. Fouts who discovered the springs here in 1873.",
+    "page": null,
+    "capture": "settlers-wiki-Fouts_Springs_California",
+    "source": "Fouts Springs (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Fouts_Springs,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   },
+   {
+    "text": "Fouts Springs was opened up on March 17, 1874, by John F. Fouts. The resort has been owned for many years by Charles H. Glenn, of Willows",
+    "page": 165,
+    "capture": "settlers-mccomish-p165-image",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-cooks",
+  "name": "Cooks Springs",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.52849,
+  "lat": 39.25536,
+  "precision": "exact",
+  "locationBasis": "GNIS 258672",
+  "from": 1899,
+  "to": null,
+  "dateBasis": "bought in 1899",
+  "quotes": [
+   {
+    "text": "have been a well-known summer resort for a number of years, and the water has long been marketed for table use. In 1910 accommodations were provided for 150 people by a well-appointed hotel and a number of cottages.",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   },
+   {
+    "text": "Cooks Springs resort was bought in 1899 by the Cooks Springs Company, the present owners, who created a wide market for the bottled water.",
+    "page": 165,
+    "capture": "settlers-mccomish-p165-image",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-wilbur",
+  "name": "Wilbur Springs",
+  "altNames": [
+   "Simmons Hot Springs"
+  ],
+  "kind": "resort",
+  "lon": -122.4197,
+  "lat": 39.03934,
+  "precision": "exact",
+  "locationBasis": "GNIS 252833",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "It was originally known as Simmons Hot Springs, and the resort to which the name Wilbur Hot Springs was applied was 4 miles to the northwest, near the Elgin quicksilver mine",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   },
+   {
+    "text": "Joshua Cantrall was the man who took those springs up, and lived there until he died. Gill Roberts then bought them. They passed into the hands of Simmons, and went by his name until he died. Then Wilbur came into possession",
+    "page": 40,
+    "capture": "settlers-green1880",
+    "source": "Colusa County, California: Illustrations ... with Historical Sketch",
+    "author": "Godfrey C. Ingrim (Colusa Sun, 1877)",
+    "publisher": "Elliott & Moore",
+    "year": 1880,
+    "url": "https://archive.org/details/colusacountycali00gree",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-jones-springs",
+  "name": "Jones Hot Springs",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.4197,
+  "lat": 39.03934,
+  "precision": "approximate",
+  "locationBasis": "GNIS 252833 (Wilbur Springs); \"three-fourths mile west of Wilbur Hot Springs\"",
+  "from": 1915,
+  "to": null,
+  "dateBasis": "account of 1915",
+  "quotes": [
+   {
+    "text": "Jones Hot Springs are near Sulphur Creek and about three-fourths mile west of Wilbur Hot Springs (Colusa 9, p. 99). The resort that has been built up at the place in recent years is patronized during the summer by many people who use the water.",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-bartlett",
+  "name": "Bartlett Springs",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.70443,
+  "lat": 39.18378,
+  "precision": "exact",
+  "locationBasis": "GNIS 256529",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "In 1870 Mr. Greene Bartlett ... came upon the spring",
+  "quotes": [
+   {
+    "text": "In 1870 Mr. Greene Bartlett, an old hunter, in passing up this fork of Cache Creek, came upon the spring, and was attracted to it by its volume, and some characteristics of the taste of the water. He was suffering from a severe and prolonged attack of rheumatism, and he concluded to stop awhile and see if there were any virtues in the water. At the end of a couple of weeks he found that he had made rapid improvement. He then went out to the settlements, and got a party of fourteen, all afflicted one way or another, but mostly with rheumatism, and piloted them to his newly-found Bethesda.",
+    "page": 206,
+    "capture": "settlers-napalake-p206-image",
+    "source": "History of Napa and Lake Counties, California",
+    "author": null,
+    "publisher": "Slocum, Bowen & Co.",
+    "year": 1881,
+    "url": "https://archive.org/details/historyofnapalak00palm",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "On February 12, 1873, B. C. Epperson succeeded in having his Bartlett Springs & Bear Valley Toll Road Company organized ; and the same year a stage line was put on between Colusa and Bartlett and Allen Springs. This line carried six hundred passengers that first season.",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-allen",
+  "name": "Allen Springs",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.66469,
+  "lat": 39.15967,
+  "precision": "exact",
+  "locationBasis": "GNIS 256188",
+  "from": 1871,
+  "to": null,
+  "dateBasis": "located in 1871 by George Allen",
+  "quotes": [
+   {
+    "text": "Allen Springs.— These springs are situated on the south fork of Cache Creek. They were located in 1871 by George Allen, and are owned at present by James D. Bailey, who purchased them in January, 1881. These health-giving fountains are situated about fifty miles west of Colusa, and three east of Bartlett Springs. They are accessible from the east by way of Williams",
+    "page": null,
+    "capture": "settlers-napalake",
+    "source": "History of Napa and Lake Counties, California",
+    "author": null,
+    "publisher": "Slocum, Bowen & Co.",
+    "year": 1881,
+    "url": "https://archive.org/details/historyofnapalak00palm",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "The property was early improved as a resort, but high water a number of winters ago washed away some of the cottages, and for several years the place was closed.",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-hough",
+  "name": "Hough Springs",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.61221,
+  "lat": 39.16239,
+  "precision": "exact",
+  "locationBasis": "GNIS 261564",
+  "from": 1915,
+  "to": null,
+  "dateBasis": "account of 1915",
+  "quotes": [
+   {
+    "text": "are situated in the canyon of North Fork of Cache Creek, on the stage road from Williams to Bartlett Springs … The property has long been improved as a summer resort. In 1910 a hotel and about a dozen cottages, situated in a recess at the base of the hill slopes, furnished accommodations for 100 people, while camp grounds and a supply store allowed provision for many more.",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-newman",
+  "name": "Newman Springs",
+  "altNames": [
+   "Soap Creek Springs"
+  ],
+  "kind": "resort",
+  "lon": -122.71582,
+  "lat": 39.19628,
+  "precision": "exact",
+  "locationBasis": "GNIS 264076",
+  "from": 1915,
+  "to": null,
+  "dateBasis": "account of 1915",
+  "quotes": [
+   {
+    "text": "issue along the channel of Soap Creek; hence they are sometimes referred to as the Soap Creek Springs.",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-crabtree",
+  "name": "Crabtree Springs",
+  "altNames": [],
+  "kind": "spring",
+  "lon": -122.82223,
+  "lat": 39.28986,
+  "precision": "exact",
+  "locationBasis": "GNIS 258851",
+  "from": 1875,
+  "to": null,
+  "dateBasis": "filed on by Mr. Crabtree about 1875",
+  "quotes": [
+   {
+    "text": "Crabtree Springs are situated in a narrow part of the canyon of Rices Fork of Eel River, 14 miles by road northwest of Bartlett Springs (Lake 9, p. 200). The springs were filed on by Mr. Crabtree about 1875 and a road was built to the property, but high water soon washed out the greater part of this road, and for many years the springs have been accessible only by trail.",
+    "page": 106,
+    "capture": "settlers-waring-p106-image",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-saratoga",
+  "name": "Saratoga Springs",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.98083,
+  "lat": 39.17517,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659793",
+  "from": 1915,
+  "to": null,
+  "dateBasis": "account of 1915",
+  "quotes": [
+   {
+    "text": "The property has been a resort since the seventies, and in 1910, accommodations for 250 people were provided by a hotel, annex, and 16 cottages, in an oak grove in a small flat along the creek.",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-witter",
+  "name": "Witter Medical Springs",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.99361,
+  "lat": 39.191,
+  "precision": "exact",
+  "locationBasis": "GNIS 1666666",
+  "from": 1874,
+  "to": null,
+  "dateBasis": "located by J. W. Pearson in 1874",
+  "quotes": [
+   {
+    "text": "a medical resort was gradually built up at the place. … a four-story hotel was opened in May, 1906.",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   },
+   {
+    "text": "Witter Springs. These springs were located by J. W. Pearson in 1874, and the present proprietor, Mr. J. J. Kebert, purchased them in May, 1878.",
+    "page": null,
+    "capture": "settlers-napalake",
+    "source": "History of Napa and Lake Counties, California",
+    "author": null,
+    "publisher": "Slocum, Bowen & Co.",
+    "year": 1881,
+    "url": "https://archive.org/details/historyofnapalak00palm",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-mitchell",
+  "name": "Mitchell Springs",
+  "altNames": [],
+  "kind": "spring",
+  "lon": -122.99361,
+  "lat": 39.191,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1666666 (Witter Springs (historical)); \"north-west of Witter Springs about six miles\"",
+  "from": 1881,
+  "to": null,
+  "dateBasis": "account of 1881",
+  "quotes": [
+   {
+    "text": "Mitchell Springs. — These springs lie north-west of Witter Springs about six miles, and at the head of the north arm of Bachelor Valley. They have never been really opened to the public, though they have many attractions naturally, and the water is excellent. They are visited yearly by parties of hunters, who wish to push further away from civilization than the ordinary places of resort.",
+    "page": null,
+    "capture": "settlers-napalake",
+    "source": "History of Napa and Lake Counties, California",
+    "author": null,
+    "publisher": "Slocum, Bowen & Co.",
+    "year": 1881,
+    "url": "https://archive.org/details/historyofnapalak00palm",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-orrs",
+  "name": "Orrs Hot Springs",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -123.36473,
+  "lat": 39.22934,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659317",
+  "from": 1915,
+  "to": null,
+  "dateBasis": "account of 1915",
+  "quotes": [
+   {
+    "text": "A hotel and two or three cottages furnish accommodations for about 50 guests, and tents are erected during the summer when needed.",
+    "page": null,
+    "capture": "settlers-waring",
+    "source": "Springs of California, Water-Supply Paper 338",
+    "author": "Gerald A. Waring",
+    "publisher": "U.S. Geological Survey",
+    "year": 1915,
+    "url": "https://archive.org/details/springsofcalifor00wari",
+    "rights": "public-domain",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-eden-valley",
+  "name": "Eden Valley",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -123.19069,
+  "lat": 39.63978,
+  "precision": "area",
+  "locationBasis": "GNIS 266684",
+  "from": 1880,
+  "to": null,
+  "dateBasis": "account of 1880",
+  "quotes": [
+   {
+    "text": "lies about ten miles south of Round valley. … The valley is about a mile in length and half a mile wide",
+    "page": null,
+    "capture": "settlers-palmer",
+    "source": "History of Mendocino County, California",
+    "author": "Lyman L. Palmer",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "url": "https://archive.org/details/historyofmendoci00palm",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "It is conceded that Frank Asbill named both Round and Eden valleys, which is honor enough for one man.",
+    "page": null,
+    "capture": "settlers-carpenter",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-potter-valley",
+  "name": "Potter Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -123.10024,
+  "lat": 39.27189,
+  "precision": "area",
+  "locationBasis": "GNIS 265006",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Elizabeth Potter, came to California in 1845 with her parents, John and Nancy Potter, who became the first settlers of Potter valley.",
+    "page": null,
+    "capture": "settlers-carpenter",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-kettenpom",
+  "name": "Kettenpom Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -123.38889,
+  "lat": 40.13872,
+  "precision": "area",
+  "locationBasis": "GNIS 226544",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "the first area to be homesteaded-- perhaps as early as … 1860 to 1862",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-long-ridge",
+  "name": "Long Ridge",
+  "altNames": [],
+  "kind": "homestead",
+  "lon": -123.33257,
+  "lat": 40.06751,
+  "precision": "area",
+  "locationBasis": "GNIS 262879",
+  "from": 1879,
+  "to": null,
+  "dateBasis": "During the 1870s a few homesteaders began to settle",
+  "quotes": [
+   {
+    "text": "During the 1870s a few homesteaders began to settle in Long Ridge country.",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-long-ridge-school",
+  "name": "Long Ridge School",
+  "altNames": [],
+  "kind": "school",
+  "lon": -123.33257,
+  "lat": 40.06751,
+  "precision": "approximate",
+  "locationBasis": "GNIS 262879 (Long Ridge); Schoolhouse Springs, Long Ridge; section only",
+  "from": 1879,
+  "to": null,
+  "dateBasis": "Around 1879 local homesteaders built the first school",
+  "quotes": [
+   {
+    "text": "Around 1879 local homesteaders built the first school in the North Fork basin",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-hoaglin",
+  "name": "Hoaglin Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -123.37869,
+  "lat": 40.10721,
+  "precision": "approximate",
+  "locationBasis": "GNIS 225372",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "first permanently settled in about 1870",
+  "quotes": [
+   {
+    "text": "Hoaglin Valley was first permanently settled in about 1870 … (some sources say 1875)",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-mendocino-pass-cattle",
+  "name": "Mendocino Pass",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.935,
+  "lat": 39.79432,
+  "precision": "exact",
+  "locationBasis": "GNIS 263454",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "cattle drive of 1857",
+  "quotes": [
+   {
+    "text": "Bourne drove five hundred head of cattle over Mendocino Pass",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   },
+   {
+    "text": "To the east, Mendocino Pass Road (becoming Alder Springs Road) leads 66 miles (106 km) over the mountains of Mendocino National Forest to Elk Creek, for much of its length a gravel road.",
+    "page": null,
+    "capture": "settlers-wiki-Covelo_California",
+    "source": "Covelo (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Covelo,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-julian-ranch",
+  "name": "Julian Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.44999,
+  "lat": 39.58988,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1656038 (Fruto); \"on Stony Creek, north-west of the present town of Fruto\"",
+  "from": 1858,
+  "to": null,
+  "dateBasis": "In 1858, H. B. Julian settled",
+  "quotes": [
+   {
+    "text": "In 1858, H. B. Julian settled on the ranch known as the Julian Ranch, on Stony Creek, northwest of the present town of Fruto. Here he increased his holdings until his ranch included over nine thousand acres, on which he raised thousands of head of stock and also farmed a large acreage to grain.",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-paskenta",
+  "name": "Paskenta",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.54583,
+  "lat": 39.8846,
+  "precision": "exact",
+  "locationBasis": "GNIS 230388",
+  "from": 1860,
+  "to": null,
+  "dateBasis": "founded by Americans of European origin ca. 1860",
+  "quotes": [
+   {
+    "text": "The modern settlement was founded by Americans of European origin ca. 1860. A post office has been in operation there since 1872.",
+    "page": null,
+    "capture": "settlers-wiki-Paskenta_California",
+    "source": "Paskenta (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Paskenta,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "settlers-st-john-mountain",
+  "name": "Saint John Mountain",
+  "altNames": [
+   "St. Johns",
+   "Mt. St. John"
+  ],
+  "kind": "peak",
+  "lon": -122.6934,
+  "lat": 39.4345,
+  "precision": "exact",
+  "locationBasis": "GNIS 232174",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Of the Coast Range the highest mountains, which loom up above the foot-hills and plains, are the Snow, Sheetiron, South, and St. Johns. The three first named have an average altitude of six thousand eight hundred feet, while the more pretentious St. Johns looms up but four thousand five hundred feet.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "Is abundant on the slopes of Mt. St. John and Snow Mountain.",
+    "page": null,
+    "capture": "settlers-green1880",
+    "source": "Colusa County, California: Illustrations ... with Historical Sketch",
+    "author": null,
+    "publisher": "Elliott & Moore",
+    "year": 1880,
+    "url": "https://archive.org/details/colusacountycali00gree",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-hullville",
+  "name": "Hullville",
+  "altNames": [
+   "Gravelly Valley"
+  ],
+  "kind": "settlement",
+  "lon": -122.945,
+  "lat": 39.42,
+  "precision": "approximate",
+  "locationBasis": "California National Forest map, 1915; site now under Lake Pillsbury",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "featured Hunter’s Hotel, a blacksmith, a carpenter’s shop, school, post office and a store",
+    "page": null,
+    "capture": "settlers-ava",
+    "source": "What’s Under The Lake?",
+    "author": "Katy Tahja",
+    "publisher": "Anderson Valley Advertiser",
+    "year": 2014,
+    "url": "https://www.theava.com/archives/33897",
+    "rights": "copyright",
+    "type": "newspaper"
+   }
+  ]
+ },
+ {
+  "id": "settlers-graveyard-point",
+  "name": "Graveyard Point",
+  "altNames": [],
+  "kind": "cemetery",
+  "lon": -122.94556,
+  "lat": 39.41988,
+  "precision": "approximate",
+  "locationBasis": "GNIS 224513",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "now called Graveyard Point speaks to where folks in Hullville buried their dead",
+    "page": null,
+    "capture": "settlers-ava",
+    "source": "What’s Under The Lake?",
+    "author": "Katy Tahja",
+    "publisher": "Anderson Valley Advertiser",
+    "year": 2014,
+    "url": "https://www.theava.com/archives/33897",
+    "rights": "copyright",
+    "type": "newspaper"
+   }
+  ]
+ },
+ {
+  "id": "settlers-millsaps-ranch",
+  "name": "Joseph Millsaps ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.54944,
+  "lat": 39.72905,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1656302 (Chrome); \"near the present site of the village of Chrome\"",
+  "from": 1853,
+  "to": null,
+  "dateBasis": "In 1853, Joseph Millsaps settled",
+  "quotes": [
+   {
+    "text": "In 1853, Joseph Millsaps settled near the present site of the village of Chrome. Beginning with a three-hundred-twenty-acre ranch, he prospered in the stock-raising industry and finally became the owner of over three thousand acres of land.",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ },
+ {
+  "id": "settlers-alder-springs-mill",
+  "name": "Sanhedrian Mill Company saw-mill",
+  "altNames": [],
+  "kind": "mill",
+  "lon": -122.72555,
+  "lat": 39.65099,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1657907 (Alder Springs); \"near Alder Springs\"",
+  "from": 1889,
+  "to": null,
+  "dateBasis": "Rogers chronology entry under 1889",
+  "quotes": [
+   {
+    "text": "foundation for a saw-mill near Alder Springs",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   },
+   {
+    "text": "The Sanhedrian Mill Company has one hundred men at work putting up the buildings for the saw-mill.",
+    "page": null,
+    "capture": "settlers-rogers",
+    "source": "Colusa County: Its History Traced from a State of Nature",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-frazier-mill",
+  "name": "L. B. Frazier steam mill",
+  "altNames": [],
+  "kind": "mill",
+  "lon": -123.09608,
+  "lat": 39.51595,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1659593 (Sanhedrin Mountain); \"about ten miles out on Sanhedrin\"",
+  "from": 1914,
+  "to": null,
+  "dateBasis": "account of 1914",
+  "quotes": [
+   {
+    "text": "L. B. Frazier built a steam mill about ten miles out on Sanhedrin, in the yellow and sugar pine timber, and moved it nearer as the timber was exhausted. The sugar pine was mostly shipped to San Francisco, and the yellow pine used in the box factory in Ukiah.",
+    "page": null,
+    "capture": "settlers-carpenter",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-asbill-ranch",
+  "name": "Asbill Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -123.30957,
+  "lat": 39.8972,
+  "precision": "approximate",
+  "locationBasis": "GNIS 235769 (Summit Valley); \"in the Summit Valley area\"",
+  "from": 1879,
+  "to": null,
+  "dateBasis": "by 1879",
+  "quotes": [
+   {
+    "text": "by 1879 it is estimated that the Asbills had 15,000 sheep",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-armstrong-ranch",
+  "name": "Doc Merritt or Armstrong Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -123.38889,
+  "lat": 40.13872,
+  "precision": "area",
+  "locationBasis": "GNIS 226544 (Kettenpom Valley); Merritt ranch holdings included Kettenpom Valley; house not placed",
+  "from": 1879,
+  "to": null,
+  "dateBasis": "settled in the latter part of the 1870s",
+  "quotes": [
+   {
+    "text": "This ranch was settled in the latter part of the 1870s by Doc Merritt",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-packwood-flat",
+  "name": "Packwood Flat",
+  "altNames": [],
+  "kind": "homestead",
+  "lon": -123.33391,
+  "lat": 40.14015,
+  "precision": "area",
+  "locationBasis": "GNIS 230226",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "it appears that the brothers had settled on Packwood Flat",
+    "page": null,
+    "capture": "settlers-ranching",
+    "source": "The Ranching Period in the North Fork Eel River Basin, 1865 to 1905",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 1994,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/The-Ranching-Period-in-the-North-Fork-Eel-River-Basin-1865-to-1905-updated-112017.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-mount-linn",
+  "name": "Mount Linn",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.85431,
+  "lat": 40.03641,
+  "precision": "exact",
+  "locationBasis": "GNIS 227166",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The mountain was named by John C. Frémont in honor of Lewis F. Linn, a senator from Missouri, who played an important role in the acquisition of the Oregon Territory.",
+    "page": null,
+    "capture": "settlers-wiki-Mount_Linn",
+    "source": "Mount Linn (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Mount_Linn",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "settlers-burrows-hollow",
+  "name": "Burrows' Hollow",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.52833,
+  "lat": 39.79099,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1659225 (Newville); \"five miles southeast of Newville\"",
+  "from": 1880,
+  "to": null,
+  "dateBasis": "account of 1880",
+  "quotes": [
+   {
+    "text": "lives in what is known as Burrows' Hollow, five miles southeast of Newville",
+    "page": null,
+    "capture": "settlers-green1880",
+    "source": "Colusa County, California: Illustrations ... with Historical Sketch",
+    "author": null,
+    "publisher": "Elliott & Moore",
+    "year": 1880,
+    "url": "https://archive.org/details/colusacountycali00gree",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-upper-lake",
+  "name": "Upper Lake",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.91055,
+  "lat": 39.16461,
+  "precision": "exact",
+  "locationBasis": "GNIS 236896",
+  "from": 1854,
+  "to": null,
+  "dateBasis": "party preceded the spring of 1855",
+  "quotes": [
+   {
+    "text": "They settled on Clover creek, a quarter-mile above the present town of Upper Lake, the Elliotts locating on the east side of the creek and Dewell on the west side.",
+    "page": null,
+    "capture": "settlers-carpenter",
+    "source": "History of Mendocino and Lake Counties, California",
+    "author": "Aurelius O. Carpenter and Percy H. Millberry",
+    "publisher": "Historic Record Company",
+    "year": 1914,
+    "url": "https://archive.org/details/historyofmendoci00carp",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-littlefield-lynching",
+  "name": "Jack Littlefield lynching, Red Mountain",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -123.23725,
+  "lat": 40.09144,
+  "precision": "approximate",
+  "locationBasis": "GNIS 265299 (Red Mountain); \"on Red Mountain, thirty miles north of Round Valley\"",
+  "from": 1895,
+  "to": 1895,
+  "dateBasis": "October 1895 Call: hanged a few days ago",
+  "quotes": [
+   {
+    "text": "Jack Littlefield, who was shot to death and hanged a few days ago on Red Mountain, thirty miles north of Round Valley, was Palmer's head vaquero.",
+    "page": null,
+    "capture": "settlers-ava1895",
+    "source": "The Horrible History of Round Valley",
+    "author": null,
+    "publisher": "San Francisco Call, reprinted by Anderson Valley Advertiser",
+    "year": 1895,
+    "url": "https://www.theava.com/archives/63973",
+    "rights": "public-domain",
+    "type": "newspaper"
+   },
+   {
+    "text": "The cowardly murder of brave Jack Littlefield, shot to death in a narrow mountain trail while unarmed and submitting to arrest for a crime it is almost certain he did not commit",
+    "page": null,
+    "capture": "settlers-ava1895",
+    "source": "The Horrible History of Round Valley",
+    "author": null,
+    "publisher": "San Francisco Call, reprinted by Anderson Valley Advertiser",
+    "year": 1895,
+    "url": "https://www.theava.com/archives/63973",
+    "rights": "public-domain",
+    "type": "newspaper"
+   }
+  ]
+ },
+ {
+  "id": "settlers-littlefield-grave",
+  "name": "Jack Littlefield grave",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -123.26335,
+  "lat": 40.07432,
+  "precision": "area",
+  "locationBasis": "GNIS 262753 (Littlefield Creek); trail drops into the creek headwaters; grave not placed finer",
+  "from": 1895,
+  "to": null,
+  "dateBasis": "grave of the 1895 lynching",
+  "quotes": [
+   {
+    "text": "Close beside a seldom used trail in a timbered canyon … lonely neglected grave",
+    "page": null,
+    "capture": "settlers-little",
+    "source": "Jack Littlefield Grave Site",
+    "author": "George Ward, 1962, quoted by Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": null,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/b07_jack_littlefield_grave_site.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-red-mountain-house",
+  "name": "Caution Post Office, Red Mountain House",
+  "altNames": [],
+  "kind": "post-office",
+  "lon": -123.24807,
+  "lat": 40.08404,
+  "precision": "approximate",
+  "locationBasis": "GNIS 265306 (Red Mountain Field); \"at Red Mountain House\"; house site near Red Mountain Field",
+  "from": 1901,
+  "to": null,
+  "dateBasis": "established August 31, 1901",
+  "quotes": [
+   {
+    "text": "The Caution post office was established at Red Mountain House August 31, 1901",
+    "page": null,
+    "capture": "settlers-people",
+    "source": "A Compendium of People and Places for the North Fork Eel River Region during the Homesteading Era",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/people_and_places_nferw_vol_1.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-hoaglin-post-office",
+  "name": "Hoaglin Post Office",
+  "altNames": [],
+  "kind": "post-office",
+  "lon": -123.37869,
+  "lat": 40.10721,
+  "precision": "approximate",
+  "locationBasis": "GNIS 225372 (Hoaglin Valley); \"south end of the valley\"",
+  "from": 1893,
+  "to": null,
+  "dateBasis": "established September 21, 1893",
+  "quotes": [
+   {
+    "text": "post office was established in the south end of the valley September 21, 1893",
+    "page": null,
+    "capture": "settlers-people",
+    "source": "A Compendium of People and Places for the North Fork Eel River Region during the Homesteading Era",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/people_and_places_nferw_vol_1.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-hoaglin-cemetery",
+  "name": "Hoaglin Cemetery",
+  "altNames": [],
+  "kind": "cemetery",
+  "lon": -123.37869,
+  "lat": 40.10721,
+  "precision": "approximate",
+  "locationBasis": "GNIS 225372 (Hoaglin Valley); \"on a peaceful knoll in the valley\"",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "a cemetery located on a peaceful knoll in the valley",
+    "page": null,
+    "capture": "settlers-people",
+    "source": "A Compendium of People and Places for the North Fork Eel River Region during the Homesteading Era",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/people_and_places_nferw_vol_1.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-hoaglin-school",
+  "name": "Hoaglin School",
+  "altNames": [],
+  "kind": "school",
+  "lon": -123.37869,
+  "lat": 40.10721,
+  "precision": "area",
+  "locationBasis": "GNIS 225372 (Hoaglin Valley); Hoaglin Valley; school moved between several sites",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Hoaglin School was located at several different places over the years.",
+    "page": null,
+    "capture": "settlers-people",
+    "source": "A Compendium of People and Places for the North Fork Eel River Region during the Homesteading Era",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/people_and_places_nferw_vol_1.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-clover-school",
+  "name": "Clover School",
+  "altNames": [],
+  "kind": "school",
+  "lon": -123.38889,
+  "lat": 40.13872,
+  "precision": "approximate",
+  "locationBasis": "GNIS 226544 (Kettenpom Valley); 1931 USGS map shows it in Kettenpom Valley, per source",
+  "from": 1931,
+  "to": null,
+  "dateBasis": "1931 USGS map",
+  "quotes": [
+   {
+    "text": "1931 USGS map showing the Clover School as being location in Kettenpom Valley",
+    "page": null,
+    "capture": "settlers-people",
+    "source": "A Compendium of People and Places for the North Fork Eel River Region during the Homesteading Era",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/people_and_places_nferw_vol_1.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-long-ridge-trail-pigs",
+  "name": "Asbill brothers hog drive camp",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -123.33257,
+  "lat": 40.06751,
+  "precision": "approximate",
+  "locationBasis": "GNIS 262879 (Long Ridge); \"on Long Ridge\"",
+  "from": 1860,
+  "to": 1860,
+  "dateBasis": "in 1860",
+  "quotes": [
+   {
+    "text": "Asbill brothers were driving a herd of pigs north from Round Valley to Weaverville",
+    "page": null,
+    "capture": "settlers-trails",
+    "source": "Prehistoric and Historic Trails of the North Fork Eel River Watershed",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/prehistoric_and_historic_trails.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-ben-arthur-trail",
+  "name": "Ben Arthur sheep trail, Soldier Basin",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -123.37391,
+  "lat": 40.2032,
+  "precision": "approximate",
+  "locationBasis": "GNIS 234857",
+  "from": 1879,
+  "to": null,
+  "dateBasis": "sheep ranching era of the 1870s",
+  "quotes": [
+   {
+    "text": "to drive his herds of sheep to summer range",
+    "page": null,
+    "capture": "settlers-trails",
+    "source": "Prehistoric and Historic Trails of the North Fork Eel River Watershed",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/prehistoric_and_historic_trails.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-humboldt-trail",
+  "name": "Humboldt Trail",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -123.18537,
+  "lat": 40.08865,
+  "precision": "approximate",
+  "locationBasis": "GNIS 262009 (Jones Ridge); trail section from Red Mountain House to Jones Ridge",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "east through the Yolla Bolly high country to Red Bluff",
+    "page": null,
+    "capture": "settlers-trails",
+    "source": "Prehistoric and Historic Trails of the North Fork Eel River Watershed",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/prehistoric_and_historic_trails.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-weaverville-trail",
+  "name": "Round Valley to Weaverville Trail",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -123.27307,
+  "lat": 40.00404,
+  "precision": "approximate",
+  "locationBasis": "GNIS 271685 (Hulls Creek); crossing of the North Fork Eel at Hulls Creek",
+  "from": 1855,
+  "to": null,
+  "dateBasis": "Dating to the mid-1850s",
+  "quotes": [
+   {
+    "text": "Dating to the mid-1850s, this trail is one of the oldest",
+    "page": null,
+    "capture": "settlers-trails",
+    "source": "Prehistoric and Historic Trails of the North Fork Eel River Watershed",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/prehistoric_and_historic_trails.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-haman-ranch",
+  "name": "Haman Ranch",
+  "altNames": [],
+  "kind": "homestead",
+  "lon": -123.37307,
+  "lat": 40.02414,
+  "precision": "approximate",
+  "locationBasis": "GNIS 261036 (Haman Ridge); \"near a spring just to the west of Haman Ridge\"",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Haman appears to have been one of the earliest settlers in the area",
+    "page": null,
+    "capture": "settlers-people",
+    "source": "A Compendium of People and Places for the North Fork Eel River Region during the Homesteading Era",
+    "author": "Thomas S. Keter",
+    "publisher": "SolArch",
+    "year": 2017,
+    "url": "https://solararch.org/wp-content/uploads/2021/02/people_and_places_nferw_vol_1.pdf",
+    "rights": "copyright",
+    "type": "survey"
+   }
+  ]
+ },
+ {
+  "id": "settlers-pettyjohn",
+  "name": "Pettyjohn Place",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.67584,
+  "lat": 40.17349,
+  "precision": "exact",
+  "locationBasis": "GNIS 264674",
+  "from": 1876,
+  "to": null,
+  "dateBasis": "In 1876 it bordered on C. Petty John's Farm",
+  "quotes": [
+   {
+    "text": "Pettyjohn, as it later became known, was a stopping place. It was on the wagon road to Hay Fork.",
+    "page": null,
+    "capture": "settlers-wiki-Cold_Fork_California",
+    "source": "Cold Fork (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Cold_Fork,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   },
+   {
+    "text": "The Humboldt Trail, also known as the Red Bluff to Humboldt Trail, between the inland valleys and the coast, also used to pass by Pettyjohn in the 19th century",
+    "page": null,
+    "capture": "settlers-wiki-Cold_Fork_California",
+    "source": "Cold Fork (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Cold_Fork,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-cold-fork-po",
+  "name": "Cold Fork Post Office",
+  "altNames": [],
+  "kind": "post-office",
+  "lon": -122.67334,
+  "lat": 40.17182,
+  "precision": "exact",
+  "locationBasis": "GNIS 1655910",
+  "from": 1915,
+  "to": 1920,
+  "dateBasis": "established 1915, until 1920",
+  "quotes": [
+   {
+    "text": "A post office was established at Cold Fork in 1915, 15 miles (24 km) southwest of Hunters, and remained in operation until 1920 when it moved to Hunters.",
+    "page": null,
+    "capture": "settlers-wiki-Cold_Fork_California",
+    "source": "Cold Fork (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Cold_Fork,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "settlers-flournoy",
+  "name": "Flournoy",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.43611,
+  "lat": 39.92043,
+  "precision": "exact",
+  "locationBasis": "GNIS 1656020",
+  "from": 1908,
+  "to": null,
+  "dateBasis": "post office established 1908",
+  "quotes": [
+   {
+    "text": "A post office was established at Flournoy in 1908, and remained in operation until 1966. The community has the name of George H. Flournoy, a local rancher and Civil War veteran.",
+    "page": null,
+    "capture": "settlers-wiki-Flournoy_California",
+    "source": "Flournoy (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Flournoy,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-lodoga",
+  "name": "Lodoga",
+  "altNames": [
+   "Ladoga"
+  ],
+  "kind": "settlement",
+  "lon": -122.48915,
+  "lat": 39.30183,
+  "precision": "exact",
+  "locationBasis": "GNIS 234181",
+  "from": 1898,
+  "to": null,
+  "dateBasis": "post office established 1898",
+  "quotes": [
+   {
+    "text": "The postal authorities established a post office at Lodoga in 1898, closed it in 1913, reopened it later in 1913, closed it again in 1917, reopened it again in 1924, and closed it permanently in 1954.",
+    "page": null,
+    "capture": "settlers-wiki-Lodoga_California",
+    "source": "Lodoga (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Lodoga,_California",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "settlers-anthony-peak",
+  "name": "Anthony Peak",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.96457,
+  "lat": 39.84615,
+  "precision": "exact",
+  "locationBasis": "GNIS 218302",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The peak was probably named for James Anthony, who owned a farm in the Round Valley district in 1874.",
+    "page": null,
+    "capture": "settlers-wiki-Anthony_Peak",
+    "source": "Anthony Peak (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "url": "https://en.wikipedia.org/wiki/Anthony_Peak",
+    "rights": "open",
+    "type": "wikipedia"
+   }
+  ]
+ },
+ {
+  "id": "settlers-upper-lake-cemetery",
+  "name": "Upper Lake Cemetery",
+  "altNames": [],
+  "kind": "cemetery",
+  "lon": -122.89873,
+  "lat": 39.16884,
+  "precision": "exact",
+  "locationBasis": "OSM way 44421549",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The coffins were moved to the Upper Lake Cemetery to plots purchased",
+    "page": null,
+    "capture": "settlers-ava",
+    "source": "What’s Under The Lake?",
+    "author": "Katy Tahja",
+    "publisher": "Anderson Valley Advertiser",
+    "year": 2014,
+    "url": "https://www.theava.com/archives/33897",
+    "rights": "copyright",
+    "type": "newspaper"
+   }
+  ]
+ },
+ {
+  "id": "settlers-leesville-school",
+  "name": "Leesville school",
+  "altNames": [],
+  "kind": "school",
+  "lon": -122.42359,
+  "lat": 39.18933,
+  "precision": "exact",
+  "locationBasis": "GNIS 252723",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "today there are hardly children enough in the entire valley to maintain the Leesville school.",
+    "page": null,
+    "capture": "settlers-mccomish",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book"
+   }
+  ]
+ }
+]

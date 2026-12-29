@@ -1,0 +1,449 @@
+[
+ {
+  "id": "old-1885",
+  "file": "tiles/old-1885.pmtiles",
+  "year": 1885,
+  "yearTo": 1892,
+  "title": "Official map of the County of Tehama / Official map of Colusa County / Official map of Lake County",
+  "maker": "H. B. Shackelford & F. J. Nugent; De Jarnatt & Crane; S. H. Rice",
+  "scale": "1:79,200 (Colusa)",
+  "url": "https://www.loc.gov/item/2012590107/",
+  "rights": "public-domain",
+  "bounds": [
+   -123.0870437,
+   38.8225909,
+   -122.2998046,
+   40.3800284
+  ],
+  "minzoom": 7,
+  "maxzoom": 13,
+  "errorMeters": 340,
+  "sheets": [
+   {
+    "name": "Official map of the County of Tehama, California",
+    "year": 1878,
+    "url": "https://www.loc.gov/item/2012592106/"
+   },
+   {
+    "name": "Official map of Colusa County, California",
+    "year": 1885,
+    "url": "https://www.loc.gov/item/2012590107/"
+   },
+   {
+    "name": "Official map of Lake County, California",
+    "year": 1892,
+    "url": "https://www.loc.gov/item/2004629222/"
+   }
+  ]
+ },
+ {
+  "id": "old-1915",
+  "file": "tiles/old-1915.pmtiles",
+  "year": 1915,
+  "yearTo": 1915,
+  "title": "California National Forest, California : 1915 / Trinity National Forest, California : 1915",
+  "maker": "U.S. Forest Service",
+  "scale": null,
+  "url": "https://archive.org/details/CAT31437373",
+  "rights": "public-domain",
+  "bounds": [
+   -123.4863281,
+   38.8443872,
+   -122.2998046,
+   40.3427499
+  ],
+  "minzoom": 7,
+  "maxzoom": 13,
+  "errorMeters": 490,
+  "sheets": [
+   {
+    "name": "California National Forest, California : 1915",
+    "year": 1915,
+    "url": "https://archive.org/details/CAT31437373"
+   },
+   {
+    "name": "Trinity National Forest, California : 1915",
+    "year": 1915,
+    "url": "https://archive.org/details/CAT31437791"
+   }
+  ]
+ },
+ {
+  "id": "old-1920",
+  "file": "tiles/old-1920.pmtiles",
+  "year": 1920,
+  "yearTo": 1935,
+  "title": "USGS Topographic Quadrangles, California",
+  "maker": "U.S. Geological Survey",
+  "scale": "1:62,500 and 1:125,000",
+  "url": "https://ngmdb.usgs.gov/topoview/",
+  "rights": "public-domain",
+  "bounds": [
+   -123.4863281,
+   38.8225909,
+   -122.2998046,
+   40.3800284
+  ],
+  "minzoom": 7,
+  "maxzoom": 13,
+  "errorMeters": 80,
+  "sheets": [
+   {
+    "name": "Hoaglin",
+    "year": 1935,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Hoaglin_299368_1935_125000_geo.tif"
+   },
+   {
+    "name": "Anada",
+    "year": 1918,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Anada_465300_1918_62500_geo.tif"
+   },
+   {
+    "name": "Hoaglin",
+    "year": 1921,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Hoaglin_465745_1921_62500_geo.tif"
+   },
+   {
+    "name": "Covelo",
+    "year": 1920,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Covelo_465531_1920_62500_geo.tif"
+   },
+   {
+    "name": "Covelo",
+    "year": 1926,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Covelo_297208_1926_62500_geo.tif"
+   },
+   {
+    "name": "Eden Valley",
+    "year": 1929,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Eden%20Valley_297380_1929_62500_geo.tif"
+   },
+   {
+    "name": "Elk Creek",
+    "year": 1919,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Elk%20Creek_465595_1919_62500_geo.tif"
+   },
+   {
+    "name": "Fruto",
+    "year": 1919,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Fruto_465674_1919_62500_geo.tif"
+   },
+   {
+    "name": "Willits",
+    "year": 1922,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Willits_466595_1922_62500_geo.tif"
+   },
+   {
+    "name": "Hullville",
+    "year": 1922,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Hullville_465755_1922_62500_geo.tif"
+   },
+   {
+    "name": "Ukiah",
+    "year": 1920,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Ukiah_466504_1920_62500_geo.tif"
+   },
+   {
+    "name": "Bartlett Springs",
+    "year": 1924,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Bartlett%20Springs_465334_1924_62500_geo.tif"
+   },
+   {
+    "name": "Venado",
+    "year": 1920,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Venado_466517_1920_62500_geo.tif"
+   },
+   {
+    "name": "Kelseyville",
+    "year": 1921,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Kelseyville_466624_1921_62500_geo.tif"
+   }
+  ]
+ },
+ {
+  "id": "old-1951",
+  "file": "tiles/old-1951.pmtiles",
+  "year": 1951,
+  "yearTo": 1951,
+  "title": "Mendocino National Forest, California, 1951",
+  "maker": "U.S. Forest Service",
+  "scale": null,
+  "url": "https://archive.org/details/CAT31437457",
+  "rights": "public-domain",
+  "bounds": [
+   -123.4863281,
+   38.9145444,
+   -122.2998046,
+   40.2759896
+  ],
+  "minzoom": 7,
+  "maxzoom": 13,
+  "errorMeters": 350,
+  "sheets": [
+   {
+    "name": "Mendocino National Forest, California, 1951",
+    "year": 1951,
+    "url": "https://archive.org/details/CAT31437457"
+   }
+  ]
+ },
+ {
+  "id": "old-1952",
+  "file": "tiles/old-1952.pmtiles",
+  "year": 1952,
+  "yearTo": 1961,
+  "title": "USGS Topographic Quadrangles, California, 15 Minute Series",
+  "maker": "U.S. Geological Survey",
+  "scale": "1:62,500",
+  "url": "https://ngmdb.usgs.gov/topoview/",
+  "rights": "public-domain",
+  "bounds": [
+   -123.4863281,
+   38.8225909,
+   -122.2998046,
+   40.3800284
+  ],
+  "minzoom": 7,
+  "maxzoom": 13,
+  "errorMeters": 30,
+  "sheets": [
+   {
+    "name": "Pickett Peak",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Pickett%20Peak_298535_1954_62500_geo.tif"
+   },
+   {
+    "name": "Dubakella Mtn",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Dubakella%20Mtn_297349_1954_62500_geo.tif"
+   },
+   {
+    "name": "Chanchelulla Peak",
+    "year": 1951,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Chanchelulla%20Peak_297073_1951_62500_geo.tif"
+   },
+   {
+    "name": "Ono",
+    "year": 1952,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Ono_298395_1952_62500_geo.tif"
+   },
+   {
+    "name": "Anderson",
+    "year": 1948,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Anderson_296704_1948_62500_geo.tif"
+   },
+   {
+    "name": "Kettenpom",
+    "year": 1955,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Kettenpom_297888_1955_62500_geo.tif"
+   },
+   {
+    "name": "Blackrock Mtn",
+    "year": 1953,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Blackrock%20Mtn_296826_1953_62500_geo.tif"
+   },
+   {
+    "name": "Yolla Bolly",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Yolla%20Bolly_302022_1954_62500_geo.tif"
+   },
+   {
+    "name": "Colyear Springs",
+    "year": 1949,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Colyear%20Springs_297151_1949_62500_geo.tif"
+   },
+   {
+    "name": "Red Bank",
+    "year": 1952,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Red%20Bank_298728_1952_62500_geo.tif"
+   },
+   {
+    "name": "Spyrock",
+    "year": 1952,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Spyrock_301752_1952_62500_geo.tif"
+   },
+   {
+    "name": "Covelo",
+    "year": 1952,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Covelo_297210_1952_62500_geo.tif"
+   },
+   {
+    "name": "Anthony Peak",
+    "year": 1952,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Anthony%20Peak_296714_1952_62500_geo.tif"
+   },
+   {
+    "name": "Paskenta",
+    "year": 1952,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Paskenta_298505_1952_62500_geo.tif"
+   },
+   {
+    "name": "Flournoy",
+    "year": 1958,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Flournoy_297471_1958_62500_geo.tif"
+   },
+   {
+    "name": "Laytonville",
+    "year": 1951,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Laytonville_297990_1951_62500_geo.tif"
+   },
+   {
+    "name": "Eden Valley",
+    "year": 1952,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Eden%20Valley_297382_1952_62500_geo.tif"
+   },
+   {
+    "name": "Hull Mountain",
+    "year": 1952,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Hull%20Mountain_297751_1952_62500_geo.tif"
+   },
+   {
+    "name": "Elk Creek",
+    "year": 1948,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Elk%20Creek_297403_1948_62500_geo.tif"
+   },
+   {
+    "name": "Fruto",
+    "year": 1944,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Fruto_297518_1944_62500_geo.tif"
+   },
+   {
+    "name": "Willits",
+    "year": 1944,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Willits_466594_1944_62500_geo.tif"
+   },
+   {
+    "name": "Pomo",
+    "year": 1943,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Pomo_298630_1943_62500_geo.tif"
+   },
+   {
+    "name": "Lake Pillsbury",
+    "year": 1951,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Lake%20Pillsbury_297941_1951_62500_geo.tif"
+   },
+   {
+    "name": "Stonyford",
+    "year": 1951,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Stonyford_301765_1951_62500_geo.tif"
+   },
+   {
+    "name": "Lodoga",
+    "year": 1943,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Lodoga_298035_1943_62500_geo.tif"
+   },
+   {
+    "name": "Boonville",
+    "year": 1959,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Boonville_296867_1959_62500_geo.tif"
+   },
+   {
+    "name": "Ukiah",
+    "year": 1958,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Ukiah_301907_1958_62500_geo.tif"
+   },
+   {
+    "name": "Lakeport",
+    "year": 1951,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Lakeport_297946_1951_62500_geo.tif"
+   },
+   {
+    "name": "Bartlett Springs",
+    "year": 1944,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Bartlett%20Springs_296777_1944_62500_geo.tif"
+   },
+   {
+    "name": "Wilbur Springs",
+    "year": 1944,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Wilbur%20Springs_301991_1944_62500_geo.tif"
+   },
+   {
+    "name": "Ornbaun",
+    "year": 1944,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Ornbaun_466083_1944_62500_geo.tif"
+   },
+   {
+    "name": "Hopland",
+    "year": 1944,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Hopland_465759_1944_62500_geo.tif"
+   },
+   {
+    "name": "Kelseyville",
+    "year": 1959,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Kelseyville_297873_1959_62500_geo.tif"
+   },
+   {
+    "name": "Lower Lake",
+    "year": 1945,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Lower%20Lake_298070_1945_62500_geo.tif"
+   },
+   {
+    "name": "Morgan Valley",
+    "year": 1944,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Morgan%20Valley_298249_1944_62500_geo.tif"
+   }
+  ]
+ },
+ {
+  "id": "old-1981",
+  "file": "tiles/old-1981.pmtiles",
+  "year": 1981,
+  "yearTo": 1994,
+  "title": "USGS Topographic Maps, California, 30 x 60 Minute Series",
+  "maker": "U.S. Geological Survey",
+  "scale": "1:100,000",
+  "url": "https://ngmdb.usgs.gov/topoview/",
+  "rights": "public-domain",
+  "bounds": [
+   -123.4863281,
+   38.8225909,
+   -122.2998046,
+   40.3800284
+  ],
+  "minzoom": 7,
+  "maxzoom": 13,
+  "errorMeters": 40,
+  "sheets": [
+   {
+    "name": "Garberville",
+    "year": 1979,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Garberville_299089_1979_100000_geo.tif"
+   },
+   {
+    "name": "Red Bluff",
+    "year": 1979,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Red%20Bluff_466210_1979_100000_geo.tif"
+   },
+   {
+    "name": "Covelo",
+    "year": 1981,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Covelo_299066_1981_100000_geo.tif"
+   },
+   {
+    "name": "Willows",
+    "year": 1987,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Willows_466600_1987_100000_geo.tif"
+   },
+   {
+    "name": "Ukiah",
+    "year": 1981,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Ukiah_466501_1981_100000_geo.tif"
+   },
+   {
+    "name": "Lakeport",
+    "year": 1994,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Lakeport_299103_1994_100000_geo.tif"
+   },
+   {
+    "name": "Point Arena",
+    "year": 1981,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Point%20Arena_299143_1981_100000_geo.tif"
+   },
+   {
+    "name": "Healdsburg",
+    "year": 1972,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Healdsburg_299093_1972_100000_geo.tif"
+   }
+  ]
+ }
+]

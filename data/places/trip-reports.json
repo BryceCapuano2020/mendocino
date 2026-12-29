@@ -1,0 +1,1738 @@
+[
+ {
+  "id": "trip-reports-hammerhorn-mountain",
+  "name": "Hammerhorn Mountain",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.95063,
+  "lat": 40.00157,
+  "precision": "exact",
+  "locationBasis": "GNIS 1658704",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "There's a few remnants of the lookout, but not much.",
+    "source": "Last Camp: Hammerhorn Mountain",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/06/last-camp-hammerhorn-mountain.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-hammer"
+   },
+   {
+    "text": "the lookout has been gone for a bunch of decades.",
+    "source": "Last Camp: Getting There",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/06/last-camp-getting-there.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-getting"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-green-springs",
+  "name": "Green Springs Trailhead",
+  "altNames": [
+   "Green Springs"
+  ],
+  "kind": "campground",
+  "lon": -122.9328,
+  "lat": 39.9726,
+  "precision": "exact",
+  "locationBasis": "OSM way 1530938473",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "officially a free campground with vault toilet, tables, fire rings",
+    "source": "Last Camp: Getting There",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/06/last-camp-getting-there.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-getting"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-french-cove",
+  "name": "French Cove",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -122.96975,
+  "lat": 40.00821,
+  "precision": "approximate",
+  "locationBasis": "GNIS 223899",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "which was once a lush, enticing place, or so we hear.",
+    "source": "Last Camp: Getting There",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/06/last-camp-getting-there.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-getting"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-solomon-peak",
+  "name": "Solomon Peak",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.95548,
+  "lat": 40.02112,
+  "precision": "exact",
+  "locationBasis": "GNIS 234875",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Found this USDA station as well as two USC&GS reference marks",
+    "source": "Last Camp: Sugarloaf Mountain, Minnie Lake, and Solomon Peak",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/06/last-camp-sugarloaf-mountain-minnie.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-sugarloaf"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-minnie-lake",
+  "name": "Minnie Lake",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.95924,
+  "lat": 40.03065,
+  "precision": "exact",
+  "locationBasis": "GNIS 228808",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "\"The best spring in the Yolla Bollys,\" is just above that large log.",
+    "source": "Last Camp: Sugarloaf Mountain, Minnie Lake, and Solomon Peak",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/06/last-camp-sugarloaf-mountain-minnie.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-sugarloaf"
+   },
+   {
+    "text": "Minnie Lake is mini.",
+    "source": "Yolla Bolly Middle Eel Wilderness/ Yolla Bolly Lake",
+    "author": null,
+    "publisher": "Backpacking Light",
+    "year": 2013,
+    "page": null,
+    "url": "https://backpackinglight.com/forums/topic/76562",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-bpl76"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-minnie-lake-trail",
+  "name": "Minnie Lake Trail",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.9617,
+  "lat": 40.0297,
+  "precision": "approximate",
+  "locationBasis": "OSM way 1188563052",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "next to a collapsed cairn on one side",
+    "source": "Last Camp: Working Minnie Lake Trail and Solomon Peak Cutoff",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/06/last-camp-working-minnie-lake-trail-and.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-minnie"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-sugarloaf-mountain",
+  "name": "Sugarloaf Mountain",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.95366,
+  "lat": 40.04576,
+  "precision": "exact",
+  "locationBasis": "GNIS 235669",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "It flattens out beyond. There's good dry camping up here.",
+    "source": "Last Camp: Sugarloaf Mountain, Minnie Lake, and Solomon Peak",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/06/last-camp-sugarloaf-mountain-minnie.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-sugarloaf"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-summit-trail",
+  "name": "Summit Trail",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.9486,
+  "lat": 40.042,
+  "precision": "approximate",
+  "locationBasis": "OSM way 1530938471",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "a long section with plenty of ceanothus to fight against",
+    "source": "Last Camp: Working Summit Trail",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/06/last-camp-working-summit-trail.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-summit"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-square-lake",
+  "name": "Square Lake",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.84983,
+  "lat": 40.04196,
+  "precision": "exact",
+  "locationBasis": "GNIS 235298",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Square Lake isn't very big, but it's open.",
+    "source": "South Yolla Bolly: Square Lake and the Burnt Camp Connector",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/06/south-yolla-bolly-square-lake-and-burnt.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-square"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-long-lake",
+  "name": "Long Lake",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.86066,
+  "lat": 40.04492,
+  "precision": "exact",
+  "locationBasis": "GNIS 227581",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Apparently it's shallow and warmer, full of frogs but free of fish.",
+    "source": "South Yolla Bolly: Mount Linn",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/06/south-yolla-bolly-mount-linn.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-linn"
+   },
+   {
+    "text": "soon revealed a half dozen or so large brown trout.",
+    "source": "Yolla Bolly/Mendocino National Forest",
+    "author": null,
+    "publisher": "the unstandardized test",
+    "year": 2006,
+    "page": null,
+    "url": "https://theunstandardizedtest.blogspot.com/2006/07/yolla-bollymendocino-national-forest.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-unstd"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-mount-linn",
+  "name": "South Yolla Bolly (Mount Linn)",
+  "altNames": [
+   "South Yolla Bolly",
+   "Mt. Linn"
+  ],
+  "kind": "peak",
+  "lon": -122.85432,
+  "lat": 40.03642,
+  "precision": "exact",
+  "locationBasis": "GNIS 227166",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Also a pair of unnumbered reference marks from 1933",
+    "source": "South Yolla Bolly: Mount Linn",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/06/south-yolla-bolly-mount-linn.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-linn"
+   },
+   {
+    "text": "The Pacific Ocean may be visible on a perfect day",
+    "source": "East Ridge of South Yolla Bolly",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": null,
+    "page": null,
+    "url": "https://summitpost.org/east-ridge-south-yolla-bolly/166236",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-sp-linn"
+   },
+   {
+    "text": "Mt. Shasta, Mt. Lassen and what we believed to be the Trinity Alps",
+    "source": "Yolla Bolly/Mendocino National Forest",
+    "author": null,
+    "publisher": "the unstandardized test",
+    "year": 2006,
+    "page": null,
+    "url": "https://theunstandardizedtest.blogspot.com/2006/07/yolla-bollymendocino-national-forest.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-unstd"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-cedar-basin-south",
+  "name": "Cedar Basin Camp",
+  "altNames": [
+   "Cedar Basin"
+  ],
+  "kind": "campground",
+  "lon": -122.8755,
+  "lat": 40.0488,
+  "precision": "exact",
+  "locationBasis": "OSM node 7419822202",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "there didn't seem to be anything like a built trail to get there.",
+    "source": "South Yolla Bolly: Cedar Basin",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/06/south-yolla-bolly-cedar-basin.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-cedar"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-burnt-camp",
+  "name": "Burnt Camp",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.8574,
+  "lat": 40.0525,
+  "precision": "exact",
+  "locationBasis": "OSM node 7419822204",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "A burned sign just above the junction sign marks Burnt Camp.",
+    "source": "South Yolla Bolly: Square Lake and the Burnt Camp Connector",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/06/south-yolla-bolly-square-lake-and-burnt.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-square"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-ides-cove-trailhead",
+  "name": "Ides Cove Trailhead",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.8295,
+  "lat": 40.0381,
+  "precision": "exact",
+  "locationBasis": "OSM node 93489630",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "which even has an official camp site with a metal fire ring",
+    "source": "South Yolla Bolly: Square Lake and the Burnt Camp Connector",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/06/south-yolla-bolly-square-lake-and-burnt.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-square"
+   },
+   {
+    "text": "there was a 2WD car parked at the trailhead, so it isn't that bad.",
+    "source": "East Ridge of South Yolla Bolly",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": null,
+    "page": null,
+    "url": "https://summitpost.org/east-ridge-south-yolla-bolly/166236",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-sp-linn"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-black-rock-lookout",
+  "name": "Black Rock Mountain Lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -123.00978,
+  "lat": 40.20476,
+  "precision": "exact",
+  "locationBasis": "GNIS 219406",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The stairs were half buried in the snow",
+    "source": "Black Rock Mountain Lookout",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/05/black-rock-mountain-lookout.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-blackrock"
+   },
+   {
+    "text": "I could find a dilapidated lookout on it.",
+    "source": "South Yolla Bolly: Square Lake and the Burnt Camp Connector",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/06/south-yolla-bolly-square-lake-and-burnt.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-square"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-yolla-bolly-guard-station",
+  "name": "North Yolla Bolly Spring",
+  "altNames": [
+   "Yolla Bolly Guard Station"
+  ],
+  "kind": "guard-station",
+  "lon": -122.97642,
+  "lat": 40.17738,
+  "precision": "exact",
+  "locationBasis": "GNIS 252408",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "now feeds a trough instead of a ranger.",
+    "source": "Black Rock Mountain Lookout",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/05/black-rock-mountain-lookout.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-blackrock"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-humboldt-trail",
+  "name": "Humboldt Trail",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -123.0061,
+  "lat": 40.1867,
+  "precision": "approximate",
+  "locationBasis": "OSM way 10646339",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "one of the emigrant trails of the late 1800s",
+    "source": "Humboldt Trail",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/05/humboldt-trail.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-humboldt"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-west-low-gap",
+  "name": "West Low Gap Trailhead",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -123.0351,
+  "lat": 40.1863,
+  "precision": "exact",
+  "locationBasis": "OSM node 93816907",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The trailhead has a corral instead",
+    "source": "Humboldt Trail",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2025,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2025/05/humboldt-trail.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-humboldt"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-cherry-camp",
+  "name": "Cherry Camp",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -123.0739,
+  "lat": 40.1053,
+  "precision": "exact",
+  "locationBasis": "OSM node 7419814168",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Cherry Camp? There's a fire ring to the left in the open spot.",
+    "source": "Shell Mountain: Buck Ridge and Shell Mountain and Dead Puppy Ridge",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/03/shell-mountain-buck-ridge-and-shell.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-buck"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-shell-mountain",
+  "name": "Shell Mountain",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -123.07873,
+  "lat": 40.1121,
+  "precision": "exact",
+  "locationBasis": "GNIS 232935",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "From this high point, Mount Shasta rises above the ridges.",
+    "source": "Shell Mountain: Buck Ridge and Shell Mountain and Dead Puppy Ridge",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/03/shell-mountain-buck-ridge-and-shell.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-buck"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-buck-ridge",
+  "name": "Buck Ridge Trail telephone line",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -123.0768,
+  "lat": 40.0997,
+  "precision": "approximate",
+  "locationBasis": "OSM way 794217687 Buck Ridge Trail",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Telephone line still attached to a tree.",
+    "source": "Shell Mountain: Buck Ridge and Shell Mountain and Dead Puppy Ridge",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/03/shell-mountain-buck-ridge-and-shell.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-buck"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-horsehead-mountain",
+  "name": "Horsehead Mountain",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -123.12654,
+  "lat": 40.1379,
+  "precision": "exact",
+  "locationBasis": "GNIS 261518",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "it is a triple divide (between Mad River, Eel River, and Trinity River)",
+    "source": "Shell Mountain: Blue Slide and Horsehead Mountain",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/03/shell-mountain-blue-slide-and-horsehead.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-blueslide"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-little-doe-trailhead",
+  "name": "Little Doe Wilderness Trailhead",
+  "altNames": [
+   "Waterspout"
+  ],
+  "kind": "trail",
+  "lon": -123.1408,
+  "lat": 40.1261,
+  "precision": "exact",
+  "locationBasis": "OSM node 11036593263",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "It had everything the Four Corners one had and a register!",
+    "source": "Shell Mountain: Blue Slide and Horsehead Mountain",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/03/shell-mountain-blue-slide-and-horsehead.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-vh-blueslide"
+   },
+   {
+    "text": "perhaps better known as Waterspout, named for a spring",
+    "source": "Shell Mountain: North Fork Middle Eel and Yellowjacket Creek",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/03/shell-mountain-north-fork-middle-eel.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-shell"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-sulphur-camp",
+  "name": "Sulphur Camp",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -123.1173,
+  "lat": 40.0986,
+  "precision": "exact",
+  "locationBasis": "OSM node 7419814173",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "a large meadow area with a spring and a junction.",
+    "source": "Shell Mountain: North Fork Middle Eel and Yellowjacket Creek",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2026,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2026/03/shell-mountain-north-fork-middle-eel.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-shell"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-blue-jay-mine",
+  "name": "Blue Jay Mine",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -123.2459,
+  "lat": 40.1121,
+  "precision": "exact",
+  "locationBasis": "OSM node 369166141",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "There's not much there except digging and that road.",
+    "source": "Blue Jay Mine and Red Mountain",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2023,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2023/06/blue-jay-mine-and-red-mountain.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-bluejay"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-red-mountain-house",
+  "name": "Red Mountain House",
+  "altNames": [],
+  "kind": "other",
+  "lon": -123.2514,
+  "lat": 40.0874,
+  "precision": "approximate",
+  "locationBasis": "OSM node 10981755927",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "This was a small roadhouse from the late 1870s.",
+    "source": "Blue Jay Mine and Red Mountain",
+    "author": null,
+    "publisher": "valhikes.blogspot.com",
+    "year": 2023,
+    "page": null,
+    "url": "https://valhikes.blogspot.com/2023/06/blue-jay-mine-and-red-mountain.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-bluejay"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-hull-mountain",
+  "name": "Hull Mountain",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.93682,
+  "lat": 39.52192,
+  "precision": "exact",
+  "locationBasis": "GNIS 261604",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "only the foundation and a handrail remain.",
+    "source": "Hull Mountain P2K CC",
+    "author": null,
+    "publisher": "snwburd.com",
+    "year": 2014,
+    "page": null,
+    "url": "https://www.snwburd.com/bob/trip_reports/hull_1.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-hull1"
+   },
+   {
+    "text": "To the north snowed up Yolla Bolly peaks are visible.",
+    "source": "Hull Mountain",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": 2016,
+    "page": null,
+    "url": "https://www.summitpost.org/hull-mountain/929939",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-hullsp"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-m1-hull",
+  "name": "M1 over Hull Mountain",
+  "altNames": [
+   "Hull Mountain Road"
+  ],
+  "kind": "road",
+  "lon": -122.9401,
+  "lat": 39.5199,
+  "precision": "approximate",
+  "locationBasis": "OSM way 10311351",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "climbing some 5,000ft over perhaps 8mi - that's one steep road.",
+    "source": "Hull Mountain P2K CC",
+    "author": null,
+    "publisher": "snwburd.com",
+    "year": 2014,
+    "page": null,
+    "url": "https://www.snwburd.com/bob/trip_reports/hull_1.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-hull1"
+   },
+   {
+    "text": "Make sure you have a spare tire",
+    "source": "Hull Mountain",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": 2016,
+    "page": null,
+    "url": "https://www.summitpost.org/hull-mountain/929939",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-hullsp"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-monkey-rock",
+  "name": "Monkey Rock",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.95998,
+  "lat": 39.54826,
+  "precision": "exact",
+  "locationBasis": "GNIS 263742",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "might be formidable, is an easy class 3 scramble.",
+    "source": "Hull Mountain P2K CC",
+    "author": null,
+    "publisher": "snwburd.com",
+    "year": 2014,
+    "page": null,
+    "url": "https://www.snwburd.com/bob/trip_reports/hull_1.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-hull1"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-bald-mountain-m1",
+  "name": "Bald Mountain",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.9743,
+  "lat": 39.6205,
+  "precision": "exact",
+  "locationBasis": "GNIS 256465",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "the summit is mostly void of vegetation",
+    "source": "Hull Mountain P2K CC",
+    "author": null,
+    "publisher": "snwburd.com",
+    "year": 2014,
+    "page": null,
+    "url": "https://www.snwburd.com/bob/trip_reports/hull_1.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-hull1"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-swallow-rock",
+  "name": "Swallow Rock",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.99203,
+  "lat": 39.62114,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659933",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "a large outcrop that makes a fun class 3 scramble",
+    "source": "Hull Mountain P2K CC",
+    "author": null,
+    "publisher": "snwburd.com",
+    "year": 2014,
+    "page": null,
+    "url": "https://www.snwburd.com/bob/trip_reports/hull_1.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-hull1"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-leech-lake-mountain",
+  "name": "Leech Lake Mountain",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -123.08437,
+  "lat": 39.92368,
+  "precision": "approximate",
+  "locationBasis": "GNIS 226998",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "six memorial plaques for various members of the Moore family",
+    "source": "Hull Mountain P2K CC",
+    "author": null,
+    "publisher": "snwburd.com",
+    "year": 2014,
+    "page": null,
+    "url": "https://www.snwburd.com/bob/trip_reports/hull_1.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-hull1"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-mina-road",
+  "name": "Mina Road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -123.3123,
+  "lat": 39.9125,
+  "precision": "approximate",
+  "locationBasis": "OSM way 316218873",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Various homesteads are found along the roadway for many miles.",
+    "source": "Hull Mountain P2K CC",
+    "author": null,
+    "publisher": "snwburd.com",
+    "year": 2014,
+    "page": null,
+    "url": "https://www.snwburd.com/bob/trip_reports/hull_1.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-hull1"
+   },
+   {
+    "text": "signs ask folks to “use four-wheel-drive to protect the road from washboarding.”",
+    "source": "A Day Tour of Eel River Rim",
+    "author": null,
+    "publisher": "The Church of the Open Road",
+    "year": 2022,
+    "page": null,
+    "url": "https://thechurchoftheopenroad.blogspot.com/2022/04/a-day-tour-of-eel-river-rim.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-ch-rim"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-mina",
+  "name": "Mina",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -123.35837,
+  "lat": 39.96488,
+  "precision": "exact",
+  "locationBasis": "GNIS 252796",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "little more than a framed gatepost entry to a ranch.",
+    "source": "A Day Tour of Eel River Rim",
+    "author": null,
+    "publisher": "The Church of the Open Road",
+    "year": 2022,
+    "page": null,
+    "url": "https://thechurchoftheopenroad.blogspot.com/2022/04/a-day-tour-of-eel-river-rim.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-ch-rim"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-covelo",
+  "name": "Covelo",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -123.24808,
+  "lat": 39.79294,
+  "precision": "exact",
+  "locationBasis": "GNIS 277603",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "the old bank building stands as a burnt-out hulk.",
+    "source": "A Day Tour of Eel River Rim",
+    "author": null,
+    "publisher": "The Church of the Open Road",
+    "year": 2022,
+    "page": null,
+    "url": "https://thechurchoftheopenroad.blogspot.com/2022/04/a-day-tour-of-eel-river-rim.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-ch-rim"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-black-butte",
+  "name": "Black Butte",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.87246,
+  "lat": 39.72676,
+  "precision": "exact",
+  "locationBasis": "GNIS 257100",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "We found a register in red cans",
+    "source": "Anthony Peak P1K CC",
+    "author": null,
+    "publisher": "snwburd.com",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.snwburd.com/bob/trip_reports/anthony_1.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-anthony"
+   },
+   {
+    "text": "The turnoff used to be marked by sign",
+    "source": "Black Butte (CA) Glenn cohp",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": null,
+    "page": null,
+    "url": "https://www.summitpost.org/black-butte-ca-glenn-cohp/155387",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-sp-bbglenn"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-fh7",
+  "name": "Forest Highway 7 (Mendocino Pass Road)",
+  "altNames": [
+   "FH 7",
+   "Alder Springs Road"
+  ],
+  "kind": "road",
+  "lon": -122.93502,
+  "lat": 39.79433,
+  "precision": "approximate",
+  "locationBasis": "Mendocino Pass, GNIS 263454",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Glenn County Road Department. has closed Forest Highway 7 for the winter.",
+    "source": "Black Butte (CA) Glenn cohp",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": null,
+    "page": null,
+    "url": "https://www.summitpost.org/black-butte-ca-glenn-cohp/155387",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-sp-bbglenn"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-m2",
+  "name": "M2 along Yolla Bolly Wilderness",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.9157,
+  "lat": 39.8602,
+  "precision": "approximate",
+  "locationBasis": "M2 near Sugar Spring Campground (OSM way 1303313580)",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "due to a large downed tree across M2",
+    "source": "Adventure to Backcountry Treasure Kicks-Off Great Outdoors Month",
+    "author": null,
+    "publisher": "Official Quiet Warrior Racing Blog",
+    "year": 2017,
+    "page": null,
+    "url": "https://quietwarriorracing.blogspot.com/2017/05/adventure-to-backcountry-treasure-kicks.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-qwr2"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-log-springs",
+  "name": "Log Springs Summer Fire Camp",
+  "altNames": [],
+  "kind": "guard-station",
+  "lon": -122.7895,
+  "lat": 39.8253,
+  "precision": "exact",
+  "locationBasis": "OSM way 1190072678",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "This is a historic Forest Service fire station",
+    "source": "Adventure to Backcountry Treasure Kicks-Off Great Outdoors Month",
+    "author": null,
+    "publisher": "Official Quiet Warrior Racing Blog",
+    "year": 2017,
+    "page": null,
+    "url": "https://quietwarriorracing.blogspot.com/2017/05/adventure-to-backcountry-treasure-kicks.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-qwr2"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-valley-view-lookout",
+  "name": "Valley View Fire Lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.68427,
+  "lat": 39.77137,
+  "precision": "approximate",
+  "locationBasis": "GNIS 274699 Valley View Mountain",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Although the lookout is no longer there",
+    "source": "Adventure to Backcountry Treasure Kicks-Off Great Outdoors Month",
+    "author": null,
+    "publisher": "Official Quiet Warrior Racing Blog",
+    "year": 2017,
+    "page": null,
+    "url": "https://quietwarriorracing.blogspot.com/2017/05/adventure-to-backcountry-treasure-kicks.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-qwr2"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-paskenta-ides",
+  "name": "Paskenta to Ides Cove road (M2, M22)",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.7525,
+  "lat": 39.9584,
+  "precision": "approximate",
+  "locationBasis": "OSM way 10632420",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "19 miles are paved and then it is a high speed gravel road",
+    "source": "East Ridge of South Yolla Bolly",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": null,
+    "page": null,
+    "url": "https://summitpost.org/east-ridge-south-yolla-bolly/166236",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-sp-linn"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-lake-pillsbury",
+  "name": "Lake Pillsbury",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.94602,
+  "lat": 39.4223,
+  "precision": "exact",
+  "locationBasis": "GNIS 234468",
+  "from": 1921,
+  "to": null,
+  "dateBasis": "Scott Dam completed in 1921",
+  "quotes": [
+   {
+    "text": "we hike the dry lakebed seeking what might be left of the pool.",
+    "source": "The Bone-Dry Reaches of Lake Pillsbury",
+    "author": null,
+    "publisher": "The Church of the Open Road",
+    "year": 2015,
+    "page": null,
+    "url": "https://thechurchoftheopenroad.blogspot.com/2015/10/the-bone-dry-reaches-of-lake-pillsbury.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-ch-pillsbury"
+   },
+   {
+    "text": "we were pleasantly surprised to see the lake area did not burn.",
+    "source": "Lake Pillsbury",
+    "author": "Oakey Joe",
+    "publisher": "Anderson Valley Advertiser",
+    "year": 2020,
+    "page": null,
+    "url": "https://theava.com/archives/141891",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-unc"
+   },
+   {
+    "text": "There is no longer any fuel available in the Lake Pillsbury basin",
+    "source": "Mendocino Grand Circuit",
+    "author": null,
+    "publisher": "Overland Trail Guides",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.overlandtrailguides.com/post/mendocino-grand-circuit",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-otg"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-soda-creek-store",
+  "name": "Soda Creek Store",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.9783,
+  "lat": 39.4201,
+  "precision": "exact",
+  "locationBasis": "OSM node 4392565419",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "It is supposed to be a convenience store but it is way more",
+    "source": "Lake Pillsbury",
+    "author": "Oakey Joe",
+    "publisher": "Anderson Valley Advertiser",
+    "year": 2020,
+    "page": null,
+    "url": "https://theava.com/archives/141891",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-unc"
+   },
+   {
+    "text": "since the Soda Creek store closed.",
+    "source": "Mendocino Grand Circuit",
+    "author": null,
+    "publisher": "Overland Trail Guides",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.overlandtrailguides.com/post/mendocino-grand-circuit",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-otg"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-m1-elk-mountain",
+  "name": "Elk Mountain Road (M1)",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.9378,
+  "lat": 39.284,
+  "precision": "approximate",
+  "locationBasis": "OSM way 34576355",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "ten mile section of nicely graded dirt",
+    "source": "The Bone-Dry Reaches of Lake Pillsbury",
+    "author": null,
+    "publisher": "The Church of the Open Road",
+    "year": 2015,
+    "page": null,
+    "url": "https://thechurchoftheopenroad.blogspot.com/2015/10/the-bone-dry-reaches-of-lake-pillsbury.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-ch-pillsbury"
+   },
+   {
+    "text": "Elk Mountain is badly burned and looks very different now.",
+    "source": "Lake Pillsbury",
+    "author": "Oakey Joe",
+    "publisher": "Anderson Valley Advertiser",
+    "year": 2020,
+    "page": null,
+    "url": "https://theava.com/archives/141891",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-unc"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-m10-west",
+  "name": "M10 from M1 to Letts Lake",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.8531,
+  "lat": 39.3223,
+  "precision": "approximate",
+  "locationBasis": "OSM way 10262334",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "you're on dirt road for 2-3 hours",
+    "source": "Letts Lake vacation photo album",
+    "author": null,
+    "publisher": "TrishBeltrami.com",
+    "year": 2006,
+    "page": null,
+    "url": "http://www.trishbeltrami.com/letts2006.shtml",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-trish"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-snow-mountain",
+  "name": "Snow Mountain",
+  "altNames": [
+   "Snow Mountain East"
+  ],
+  "kind": "peak",
+  "lon": -122.75205,
+  "lat": 39.38333,
+  "precision": "exact",
+  "locationBasis": "GNIS 1656316",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "In the heat it was too hazy to see the ocean.",
+    "source": "Mendocino National Forest",
+    "author": null,
+    "publisher": "mdk10outside.blogspot.com",
+    "year": 2009,
+    "page": null,
+    "url": "https://mdk10outside.blogspot.com/2009/05/mendocino-national-forest.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-mdk10"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-summit-spring",
+  "name": "Summit Spring",
+  "altNames": [],
+  "kind": "spring",
+  "lon": -122.75434,
+  "lat": 39.34491,
+  "precision": "exact",
+  "locationBasis": "GNIS 267946",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "had the highest flow of any spring I've ever seen.",
+    "source": "Mendocino National Forest",
+    "author": null,
+    "publisher": "mdk10outside.blogspot.com",
+    "year": 2009,
+    "page": null,
+    "url": "https://mdk10outside.blogspot.com/2009/05/mendocino-national-forest.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-mdk10"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-deafy-glade",
+  "name": "Deafy Glade",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.72751,
+  "lat": 39.33822,
+  "precision": "approximate",
+  "locationBasis": "GNIS 259163",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "watch out for the huge potholes.",
+    "source": "Snow Mountain Wilderness",
+    "author": null,
+    "publisher": "Backpacking Light",
+    "year": 2010,
+    "page": null,
+    "url": "https://backpackinglight.com/forums/topic/33146",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-bpl33"
+   },
+   {
+    "text": "I happened to see a fox darting away on the Deafy Glade trail",
+    "source": "Snow Mountain",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": null,
+    "page": null,
+    "url": "https://www.summitpost.org/snow-mountain/151659",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-sp-snow2"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-dixie-glade",
+  "name": "Dixie Glade Campground",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.7037,
+  "lat": 39.3363,
+  "precision": "exact",
+  "locationBasis": "OSM way 1301032238",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "the Dixie Glade campground is free",
+    "source": "Snow Mountain",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": null,
+    "page": null,
+    "url": "https://www.summitpost.org/snow-mountain/151659",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-sp-snow2"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-m10-snow",
+  "name": "M10 to Snow Mountain",
+  "altNames": [
+   "Fouts Springs Road"
+  ],
+  "kind": "road",
+  "lon": -122.7501,
+  "lat": 39.3095,
+  "precision": "approximate",
+  "locationBasis": "OSM way 10314228",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "quality of this 'road' deteriorates with every mile",
+    "source": "Snow Mountain",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": null,
+    "page": null,
+    "url": "https://www.summitpost.org/snow-mountain/151659",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-sp-snow2"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-high-glade",
+  "name": "High Glade Lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.81398,
+  "lat": 39.21092,
+  "precision": "approximate",
+  "locationBasis": "GNIS 261318 High Glade Spring",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "A ranger told me the road to the Fire lookout is open sometimes.",
+    "source": "High Glade",
+    "author": null,
+    "publisher": "SummitPost",
+    "year": null,
+    "page": null,
+    "url": "https://www.summitpost.org/high-glade/928045",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-sp-highglade"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-bartlett-springs-road",
+  "name": "Bartlett Springs Road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.7701,
+  "lat": 39.1471,
+  "precision": "approximate",
+  "locationBasis": "OSM way 34576326",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Bartlett becomes a sort of shelf road for a while",
+    "source": "Mendocino Nat'l Forest, California",
+    "author": null,
+    "publisher": "Overland Bound",
+    "year": 2017,
+    "page": null,
+    "url": "https://www.overlandbound.com/forums/threads/mendocino-natl-forest-california.7414/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-obmnf"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-high-valley-road",
+  "name": "High Valley Road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.7043,
+  "lat": 39.0541,
+  "precision": "approximate",
+  "locationBasis": "OSM way 1429878592",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "all the washboarding and unavoidable potholes",
+    "source": "Mendocino Nat'l Forest, California",
+    "author": null,
+    "publisher": "Overland Bound",
+    "year": 2017,
+    "page": null,
+    "url": "https://www.overlandbound.com/forums/threads/mendocino-natl-forest-california.7414/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-obmnf"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-pinnacle-rock",
+  "name": "Pinnacle Rock",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.76503,
+  "lat": 39.14754,
+  "precision": "exact",
+  "locationBasis": "GNIS 264794",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The lookout is gone, but stone steps lead up to the rocky base.",
+    "source": "Mendocino Nat'l Forest, California",
+    "author": null,
+    "publisher": "Overland Bound",
+    "year": 2017,
+    "page": null,
+    "url": "https://www.overlandbound.com/forums/threads/mendocino-natl-forest-california.7414/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-obmnf"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-twin-valley-road",
+  "name": "Twin Valley Road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.75112,
+  "lat": 39.21656,
+  "precision": "approximate",
+  "locationBasis": "GNIS 268551 Twin Valley",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "several water crossings that, while not deep",
+    "source": "Mendocino Nat'l Forest, California",
+    "author": null,
+    "publisher": "Overland Bound",
+    "year": 2017,
+    "page": null,
+    "url": "https://www.overlandbound.com/forums/threads/mendocino-natl-forest-california.7414/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-obmnf"
+   }
+  ]
+ },
+ {
+  "id": "trip-reports-cow-mountain",
+  "name": "Cow Mountain",
+  "altNames": [],
+  "kind": "other",
+  "lon": -123.05064,
+  "lat": 39.1635,
+  "precision": "area",
+  "locationBasis": "GNIS 254787",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "most have been used as hunting camps since having been abandoned.",
+    "source": "Cow Mountain",
+    "author": "Maurice Tindall",
+    "publisher": "Anderson Valley Advertiser",
+    "year": 2013,
+    "page": null,
+    "url": "https://www.theava.com/archives/19626",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "trip-reports-keter-ava"
+   }
+  ]
+ }
+]

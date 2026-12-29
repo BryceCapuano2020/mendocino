@@ -1,0 +1,1605 @@
+[
+ {
+  "id": "forest-service-reserve",
+  "name": "Stony Creek Forest Reserve",
+  "altNames": [
+   "California National Forest",
+   "Mendocino National Forest"
+  ],
+  "kind": "other",
+  "lon": -122.8162,
+  "lat": 39.5997,
+  "precision": "area",
+  "locationBasis": "representative point of raw/boundary.geojson (forest-wide)",
+  "from": 1907,
+  "to": null,
+  "dateBasis": "February 6, 1907",
+  "quotes": [
+   {
+    "text": "Established February 6, 1907, as the \"Stony Creek Reserve\", the name was changed in 1908 to \"California National Forest\", and in 1932 to the present name of ''Mendocino National Forest\".",
+    "source": "Annual Report 1956, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1956.txt"
+   },
+   {
+    "text": "It was first named the Stony Creek Forest Reserve.",
+    "source": "Mendocino National Forest Celebrates Its 100th Birthday",
+    "author": null,
+    "publisher": "Lake County News",
+    "year": 2008,
+    "page": null,
+    "url": "https://lakeconews.com/en/?Itemid=197&catid=1%3Alatest&id=4007%3Amendocino-national-forest-celebrates-its-100th-birthday&option=com_content&view=article",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "forest-service-lakeco.txt"
+   },
+   {
+    "text": "The forage on the forest ranges is grazed under permit by 5,000 cattle and 15,000 sheep and goats from these ranches.",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   },
+   {
+    "text": "stations of the district rangers, is connected by a Forest Service telephone system so that when a fire is discovered the nearest forest officers can be sent",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   },
+   {
+    "text": "long overdue job of rehabilitating recreation improvements, the majority of which date back to the mid-thirties conservation program,",
+    "source": "Annual Report 1956, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1956.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-alder-springs-hq",
+  "name": "Forest Supervisor's summer headquarters, Alder Springs",
+  "altNames": [],
+  "kind": "ranger-station",
+  "lon": -122.7256,
+  "lat": 39.651,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1657907 (Alder Springs)",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested in the 1923 and 1936 forest brochures",
+  "quotes": [
+   {
+    "text": "forest supervisor who has his headquarters at Alder Springs, Glenn County, from June 1 to October 15, and in the Federal Building at Willows during the rest of the year.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   },
+   {
+    "text": "forest supervisor who has his headquarters at Alder Springs, Glenn County, from June 1 to October 15,",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-alder-springs-wc",
+  "name": "Alder Springs Work Center",
+  "altNames": [],
+  "kind": "guard-station",
+  "lon": -122.708,
+  "lat": 39.6663,
+  "precision": "exact",
+  "locationBasis": "USFS EDW FSOfficeLocations",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "original stations, such as Paskenta, Alder Springs, Soda Creek and Eel River,",
+    "source": "Mendocino National Forest Celebrates Its 100th Birthday",
+    "author": null,
+    "publisher": "Lake County News",
+    "year": 2008,
+    "page": null,
+    "url": "https://lakeconews.com/en/?Itemid=197&catid=1%3Alatest&id=4007%3Amendocino-national-forest-celebrates-its-100th-birthday&option=com_content&view=article",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "forest-service-lakeco.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-job-corps",
+  "name": "Alder Springs Job Corps Conservation Center",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.7256,
+  "lat": 39.651,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1657907 (Alder Springs)",
+  "from": 1965,
+  "to": null,
+  "dateBasis": "became operational in mid-1965",
+  "quotes": [
+   {
+    "text": "Notable accomplishments have been made by the Alder Springs Job Corps Conservation Center since it became operational in mid-1965. Approximately 140 corpsmen are progressing well in group living, education, and the world of work program.",
+    "source": "Reviewing 1965, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1965,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_172161",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1965.txt"
+   },
+   {
+    "text": "The new 200-man Job Corps Conservation Center at Alder Springs (in Glenn County) is a result of the Job Corps Program of the Equal Opportunity Act.",
+    "source": "Annual Accomplishment Report, Mendocino National Forest, 1964",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1964,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168335",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1964.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-paskenta-rs",
+  "name": "Paskenta Ranger Station",
+  "altNames": [
+   "Paskenta Work Center"
+  ],
+  "kind": "ranger-station",
+  "lon": -122.5433,
+  "lat": 39.8848,
+  "precision": "exact",
+  "locationBasis": "USFS EDW FSOfficeLocations (Paskenta Work Center)",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923; headquarters moved to Corning, reported 1962",
+  "quotes": [
+   {
+    "text": "The ranger headquarters was moved from Paskenta to Corning where office spaces were leased. The Paskenta headquarters is now used for a work center.",
+    "source": "Annual Accomplishment Report, Mendocino National Forest, 1962",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1962,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168715",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1962.txt"
+   },
+   {
+    "text": "charge of a district ranger stationed in or near the towns of Paskenta, Stonyford, Upper Lake, and Covelo, respectively.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-stonyford-rs",
+  "name": "Stonyford Ranger Station",
+  "altNames": [
+   "Stonyford Work Center"
+  ],
+  "kind": "ranger-station",
+  "lon": -122.5446,
+  "lat": 39.375,
+  "precision": "exact",
+  "locationBasis": "USFS EDW FSOfficeLocations (Stonyford Work Center)",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923",
+  "quotes": [
+   {
+    "text": "One new permanent dwelling has been completed at the Stonyford Ranger Station site. This marks a beginning in our program to get on top of the housing shortage existing on the forest.",
+    "source": "Annual Report 1956, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1956.txt"
+   },
+   {
+    "text": "charge of a district ranger stationed in or near the towns of Paskenta, Stonyford, Upper Lake, and Covelo, respectively.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-upper-lake-rs",
+  "name": "Upper Lake Ranger Station",
+  "altNames": [],
+  "kind": "ranger-station",
+  "lon": -122.9061,
+  "lat": 39.1722,
+  "precision": "exact",
+  "locationBasis": "USFS EDW FSOfficeLocations",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923",
+  "quotes": [
+   {
+    "text": "Upper Lake Ranger Station received a major face lifting with the rebuilding of the gas house and warehouse, paving of parking areas, installation of a sprinkler system, grading and new lawn.",
+    "source": "Annual Accomplishment Report, Mendocino National Forest, 1964",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1964,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168335",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1964.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-covelo-rs",
+  "name": "Covelo Ranger Station",
+  "altNames": [],
+  "kind": "ranger-station",
+  "lon": -123.2476,
+  "lat": 39.8156,
+  "precision": "exact",
+  "locationBasis": "OSM way 1008713322",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "district ranger at Covelo attested 1923; new station built 1963-64",
+  "quotes": [
+   {
+    "text": "Covelo Ranger Station is now a complex of five 3-bedroom dwellings, a 9-room office, warehouse and gas house.",
+    "source": "Annual Accomplishment Report, Mendocino National Forest, 1964",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1964,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168335",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1964.txt"
+   },
+   {
+    "text": "charge of a district ranger stationed in or near the towns of Paskenta, Stonyford, Upper Lake, and Covelo, respectively.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-eel-river-rs",
+  "name": "Eel River Ranger Station",
+  "altNames": [
+   "Eel River Work Center"
+  ],
+  "kind": "ranger-station",
+  "lon": -123.0845,
+  "lat": 39.8264,
+  "precision": "exact",
+  "locationBasis": "USFS EDW FSOfficeLocations (Eel River Work Center)",
+  "from": 1951,
+  "to": null,
+  "dateBasis": "attested 1951",
+  "quotes": [
+   {
+    "text": "Eel River Ranger Station—13 miles east of Covelo. Adjoins Eel River Ranger Station grounds. 7 units; trailer space. Good camp for women and children while men are away on pack trips.",
+    "source": "Mendocino National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1951,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437457",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1951map.txt"
+   },
+   {
+    "text": "Eel River Station is a historic Forest Service ranger station",
+    "source": "The Mendocino National Forest and the “California Trail of Tears”",
+    "author": null,
+    "publisher": "CalWild",
+    "year": null,
+    "page": null,
+    "url": "https://www.calwild.org/the-mendocino-national-forest-and-the-california-trail-of-tears/",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "forest-service-calwild.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-elk-mountain-rs",
+  "name": "Elk Mountain Ranger Station",
+  "altNames": [
+   "Elk Mountain Fire Station"
+  ],
+  "kind": "ranger-station",
+  "lon": -122.9363,
+  "lat": 39.2823,
+  "precision": "approximate",
+  "locationBasis": "GNIS 259855 (Elk Mountain summit); station stood on the mountain's slope",
+  "from": 1922,
+  "to": null,
+  "dateBasis": "October 1922 field trip; CCC enrollee account of 1933-35",
+  "quotes": [
+   {
+    "text": "At that time the Ranger Station was located about half way up the mountain",
+    "source": "Charles Willis Bird, CCC Man, Company 997, Camp F-34",
+    "author": null,
+    "publisher": "James F. Justin Civilian Conservation Corps Museum",
+    "year": null,
+    "page": null,
+    "url": "http://www.justinmuseum.com/ccchistory/birdbio.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "forest-service-bird.txt"
+   },
+   {
+    "text": "Bear Creek.—18 miles north of Upper Lake via Elk Mountain Ranger Station and east on a spur, at foot of Snow Mountain.",
+    "source": "Mendocino National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1951,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437457",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1951map.txt"
+   },
+   {
+    "text": "Upper Lake, Elk Mountain Ranger … Hullville and Blabon Ranger Station.",
+    "source": "Memorandum for Mr. Coffman: Forest Insect Conditions on the California National Forest",
+    "author": null,
+    "publisher": "USDA",
+    "year": 1922,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_1_68106",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-memo1922.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-soda-creek",
+  "name": "Soda Creek Station",
+  "altNames": [
+   "Soda Creek Work Center"
+  ],
+  "kind": "guard-station",
+  "lon": -122.9822,
+  "lat": 39.4082,
+  "precision": "exact",
+  "locationBasis": "USFS EDW FSOfficeLocations",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "original stations, such as Paskenta, Alder Springs, Soda Creek and Eel River,",
+    "source": "Mendocino National Forest Celebrates Its 100th Birthday",
+    "author": null,
+    "publisher": "Lake County News",
+    "year": 2008,
+    "page": null,
+    "url": "https://lakeconews.com/en/?Itemid=197&catid=1%3Alatest&id=4007%3Amendocino-national-forest-celebrates-its-100th-birthday&option=com_content&view=article",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "forest-service-lakeco.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-bear-creek-station",
+  "name": "Bear Creek Work Center",
+  "altNames": [],
+  "kind": "guard-station",
+  "lon": -122.837,
+  "lat": 39.322,
+  "precision": "approximate",
+  "locationBasis": "USFS EDW Bear Creek campground",
+  "from": 1964,
+  "to": null,
+  "dateBasis": "completed 1964",
+  "quotes": [
+   {
+    "text": "Bear Creek Station has a three-bedroom residence, 10-man crew barracks, generator house, water, sewer and gas systems, and paved road and parking area.",
+    "source": "Annual Accomplishment Report, Mendocino National Forest, 1964",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1964,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168335",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1964.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-plaskett-fs",
+  "name": "Plaskett Meadows Fire Station",
+  "altNames": [],
+  "kind": "guard-station",
+  "lon": -122.8428,
+  "lat": 39.7268,
+  "precision": "approximate",
+  "locationBasis": "GNIS 264839 (Plaskett Meadows)",
+  "from": 1951,
+  "to": null,
+  "dateBasis": "attested 1951",
+  "quotes": [
+   {
+    "text": "Plaskett—40 miles west of Willows and 48 miles east of Covelo. Two camp grounds: One south of Plaskett Meadows Fire Station and one a few hundred yards north.",
+    "source": "Mendocino National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1951,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437457",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1951map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-log-springs-rs",
+  "name": "Log Springs ranger station",
+  "altNames": [],
+  "kind": "ranger-station",
+  "lon": -122.7762,
+  "lat": 39.8194,
+  "precision": "approximate",
+  "locationBasis": "GNIS 262777 (Log Spring)",
+  "from": 1920,
+  "to": null,
+  "dateBasis": "In the 1920s",
+  "quotes": [
+   {
+    "text": "In the 1920s, the Forest Service built a ranger station there.",
+    "source": "The Mendocino National Forest and the “California Trail of Tears”",
+    "author": null,
+    "publisher": "CalWild",
+    "year": null,
+    "page": null,
+    "url": "https://www.calwild.org/the-mendocino-national-forest-and-the-california-trail-of-tears/",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "forest-service-calwild.txt"
+   },
+   {
+    "text": "from Willows to Log Springs Ranger Station",
+    "source": "Memorandum for Mr. Coffman: Forest Insect Conditions on the California National Forest",
+    "author": null,
+    "publisher": "USDA",
+    "year": 1922,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_1_68106",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-memo1922.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-grizzly-flat",
+  "name": "Grizzly Flat Fire Station",
+  "altNames": [],
+  "kind": "guard-station",
+  "lon": -122.9852,
+  "lat": 39.6943,
+  "precision": "exact",
+  "locationBasis": "USFS EDW recreation site",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The area was the old Grizzly Flat Fire Station. Located off of M1 heading south from Eel River towards Lake Pillsbury.",
+    "source": "Recreation site descriptions, Enterprise Data Warehouse",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-edw.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-post-creek",
+  "name": "Post Creek Lookout",
+  "altNames": [
+   "Post Creek Guard Station"
+  ],
+  "kind": "lookout",
+  "lon": -122.9256,
+  "lat": 40.2355,
+  "precision": "exact",
+  "locationBasis": "USFS EDW recreation site",
+  "from": 1934,
+  "to": null,
+  "dateBasis": "built in 1934",
+  "quotes": [
+   {
+    "text": "Post Creek Lookout was built in 1934 by the Civilian Conservation Corps. This comfortable cabin accommodates up to six people, has two rooms, and measures 19x30 feet. In the back room of the cabin there is a 270-degree bank of windows that face the forest,",
+    "source": "Recreation site descriptions, Enterprise Data Warehouse",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-edw.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-pine-mountain",
+  "name": "Pine Mountain Lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -123.0204,
+  "lat": 39.367,
+  "precision": "exact",
+  "locationBasis": "OSM way 886823482",
+  "from": 1933,
+  "to": null,
+  "dateBasis": "constructed in 1933",
+  "quotes": [
+   {
+    "text": "The rustic Pine Mountain Lookout was constructed in 1933 and used for fire detection until 1942. During World War II, the lookout served as part of an aircraft defense monitoring system that extended throughout California.",
+    "source": "Recreation site descriptions, Enterprise Data Warehouse",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-edw.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-anthony-peak",
+  "name": "Anthony Peak Lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.9646,
+  "lat": 39.8462,
+  "precision": "exact",
+  "locationBasis": "GNIS 218302",
+  "from": 1936,
+  "to": null,
+  "dateBasis": "listed as primary lookout in 1936",
+  "quotes": [
+   {
+    "text": "within a mile of Anthony Peak lookout station (elevation 6,963 feet), which is a primary fire lookout point for the forest, and presents a wonderful panorama.",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   },
+   {
+    "text": "a primary fire lookout which is open to visitors.",
+    "source": "Mendocino National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1951,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437457",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1951map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-black-butte",
+  "name": "Black Butte lookout station",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.8725,
+  "lat": 39.7268,
+  "precision": "approximate",
+  "locationBasis": "GNIS 257100",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923",
+  "quotes": [
+   {
+    "text": "mile of the Black Butte lookout station … which is the central fire lookout point for the forest",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   },
+   {
+    "text": "Black Butte, Alder Springs, Pinnacle Rock Lookout",
+    "source": "Memorandum for Mr. Coffman: Forest Insect Conditions on the California National Forest",
+    "author": null,
+    "publisher": "USDA",
+    "year": 1922,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_1_68106",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-memo1922.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-sheetiron",
+  "name": "Sheetiron Mountain Fire Lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.7342,
+  "lat": 39.4913,
+  "precision": "approximate",
+  "locationBasis": "GNIS 232923",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923",
+  "quotes": [
+   {
+    "text": "Sheetiron Mountain Fire Lookout. — The observation tower of this lookout is 60 feet high.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   },
+   {
+    "text": "Sheetiron Mountain Fire Lookout.—The observation tower of this lookout … 60 feet high",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-hammerhorn-lookout",
+  "name": "Hammerhorn Mountain lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.9506,
+  "lat": 40.0016,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658704",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923",
+  "quotes": [
+   {
+    "text": "are on Hammerhorn, Black Butte, Sheetiron, Goat, and Sanhedrin Mountains.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   },
+   {
+    "text": "The main fire lookouts are Hammerhorn and Goat Mountains, Mt. Sanhedrin, Valley View, Hunter Point, and Anthony Peak.",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-goat-mountain",
+  "name": "Goat Mountain lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.7151,
+  "lat": 39.2603,
+  "precision": "exact",
+  "locationBasis": "OSM way 1301160223",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923",
+  "quotes": [
+   {
+    "text": "are on Hammerhorn, Black Butte, Sheetiron, Goat, and Sanhedrin Mountains.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   },
+   {
+    "text": "Good deer country. Fine view from Goat Mountain. Fire lookout nearby.",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-sanhedrin",
+  "name": "Mt. Sanhedrin lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -123.0963,
+  "lat": 39.5159,
+  "precision": "exact",
+  "locationBasis": "OSM way 1299188372",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923; tower abandoned, reported 1963",
+  "quotes": [
+   {
+    "text": "The old Mt. San Hedrin lookout tower was abandoned and the site was used for a commercial television multiplex relay station under special use permit. A new lookout cab was placed on top of the new structure.",
+    "source": "Annual Accomplishment Report, Mendocino National Forest, 1963",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1963,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168109",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1963.txt"
+   },
+   {
+    "text": "are on Hammerhorn, Black Butte, Sheetiron, Goat, and Sanhedrin Mountains.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-ball-rock",
+  "name": "Ball Rock secondary lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.7381,
+  "lat": 39.9667,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1657991",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923",
+  "quotes": [
+   {
+    "text": "also two secondary lookouts located on Ball Rock and Pinnacle Rock.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-pinnacle-rock",
+  "name": "Pinnacle Rock Fire Lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.765,
+  "lat": 39.1475,
+  "precision": "approximate",
+  "locationBasis": "GNIS 264794",
+  "from": 1923,
+  "to": null,
+  "dateBasis": "attested 1923",
+  "quotes": [
+   {
+    "text": "Pinnacle Rock (elevation 4,760 feet), where the Forest Service has established a fire … lookout station.",
+    "source": "California National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1923,
+    "page": null,
+    "url": "https://archive.org/details/CAT10675198",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-map1923.txt"
+   },
+   {
+    "text": "A fine view of this magnificent body of water, just south of the Mendocino Forest, is obtained from the Pinnacle Rock Fire Lookout",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   },
+   {
+    "text": "Pinnacle Rock Lookout, Upper Lake,",
+    "source": "Memorandum for Mr. Coffman: Forest Insect Conditions on the California National Forest",
+    "author": null,
+    "publisher": "USDA",
+    "year": 1922,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_1_68106",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-memo1922.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-valley-view",
+  "name": "Valley View lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.6844,
+  "lat": 39.7714,
+  "precision": "exact",
+  "locationBasis": "OSM node 12063856748",
+  "from": 1936,
+  "to": null,
+  "dateBasis": "attested 1936",
+  "quotes": [
+   {
+    "text": "The main fire lookouts are Hammerhorn and Goat Mountains, Mt. Sanhedrin, Valley View, Hunter Point, and Anthony Peak.",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-hunter-point",
+  "name": "Hunter Point lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.9543,
+  "lat": 39.2123,
+  "precision": "approximate",
+  "locationBasis": "GNIS 234058",
+  "from": 1933,
+  "to": null,
+  "dateBasis": "CCC road built to tower under construction, 1933-35",
+  "quotes": [
+   {
+    "text": "we built roads to fire lookout towers under construction on Hunter Point",
+    "source": "Charles Willis Bird, CCC Man, Company 997, Camp F-34",
+    "author": null,
+    "publisher": "James F. Justin Civilian Conservation Corps Museum",
+    "year": null,
+    "page": null,
+    "url": "http://www.justinmuseum.com/ccchistory/birdbio.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "forest-service-bird.txt"
+   },
+   {
+    "text": "The main fire lookouts are Hammerhorn and Goat Mountains, Mt. Sanhedrin, Valley View, Hunter Point, and Anthony Peak.",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-garrett",
+  "name": "Garrett Mountain lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -123.0103,
+  "lat": 39.3215,
+  "precision": "approximate",
+  "locationBasis": "GNIS 260492",
+  "from": 1933,
+  "to": null,
+  "dateBasis": "tower under construction, 1933-35",
+  "quotes": [
+   {
+    "text": "towers under construction on Hunter Point and Garrett Mountain.",
+    "source": "Charles Willis Bird, CCC Man, Company 997, Camp F-34",
+    "author": null,
+    "publisher": "James F. Justin Civilian Conservation Corps Museum",
+    "year": null,
+    "page": null,
+    "url": "http://www.justinmuseum.com/ccchistory/birdbio.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "forest-service-bird.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-eagle-peak",
+  "name": "Eagle Peak lookout",
+  "altNames": [],
+  "kind": "lookout",
+  "lon": -122.6418,
+  "lat": 39.927,
+  "precision": "approximate",
+  "locationBasis": "GNIS 259669 (Tehama Co.)",
+  "from": 1963,
+  "to": null,
+  "dateBasis": "1963 report: old wooden structure built during the CCC days, replaced",
+  "quotes": [
+   {
+    "text": "A twenty foot steel lookout was constructed on Eagle Peak on the Corning District, replacing an old wooden structure built during the CCC days.",
+    "source": "Annual Accomplishment Report, Mendocino National Forest, 1963",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1963,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168109",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1963.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-middle-creek-ccc",
+  "name": "Middle Creek Camp (F-34), CCC Company 997",
+  "altNames": [
+   "Camp Middle Creek"
+  ],
+  "kind": "ccc-camp",
+  "lon": -122.9517,
+  "lat": 39.253,
+  "precision": "approximate",
+  "locationBasis": "USFS EDW Middle Creek campground; account places the camp at the foot of Elk Mountain 8 miles from Upper Lake",
+  "from": 1933,
+  "to": null,
+  "dateBasis": "enrollee arrived November 1933",
+  "quotes": [
+   {
+    "text": "Middle Creek Camp (F34) was located in the Mendocino National Forest",
+    "source": "Charles Willis Bird, CCC Man, Company 997, Camp F-34",
+    "author": null,
+    "publisher": "James F. Justin Civilian Conservation Corps Museum",
+    "year": null,
+    "page": null,
+    "url": "http://www.justinmuseum.com/ccchistory/birdbio.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "forest-service-bird.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-deer-valley-ccc",
+  "name": "Deer Valley CCC camp",
+  "altNames": [],
+  "kind": "ccc-camp",
+  "lon": -122.8842,
+  "lat": 39.2704,
+  "precision": "approximate",
+  "locationBasis": "GNIS 259252 (Deer Valley)",
+  "from": 1933,
+  "to": null,
+  "dateBasis": "moved to Middle Creek by 1933-35",
+  "quotes": [
+   {
+    "text": "When the Deer Valley Camp crews moved to Middle Creek they left",
+    "source": "Charles Willis Bird, CCC Man, Company 997, Camp F-34",
+    "author": null,
+    "publisher": "James F. Justin Civilian Conservation Corps Museum",
+    "year": null,
+    "page": null,
+    "url": "http://www.justinmuseum.com/ccchistory/birdbio.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "forest-service-bird.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-bear-creek-spike",
+  "name": "Bear Creek spike camp",
+  "altNames": [],
+  "kind": "ccc-camp",
+  "lon": -122.837,
+  "lat": 39.322,
+  "precision": "approximate",
+  "locationBasis": "USFS EDW Bear Creek campground",
+  "from": 1934,
+  "to": null,
+  "dateBasis": "spring and early summer, account of 1933-35",
+  "quotes": [
+   {
+    "text": "sent to Bear Creek spike camp with the assignment of repairing",
+    "source": "Charles Willis Bird, CCC Man, Company 997, Camp F-34",
+    "author": null,
+    "publisher": "James F. Justin Civilian Conservation Corps Museum",
+    "year": null,
+    "page": null,
+    "url": "http://www.justinmuseum.com/ccchistory/birdbio.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "forest-service-bird.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-elk-mountain-line",
+  "name": "Telephone line, Middle Creek up Elk Mountain",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.9363,
+  "lat": 39.2823,
+  "precision": "approximate",
+  "locationBasis": "GNIS 259855 (Elk Mountain), upper end of the line",
+  "from": 1933,
+  "to": null,
+  "dateBasis": "account of 1933-35",
+  "quotes": [
+   {
+    "text": "a telephone line that ran from Middle Creek up Elk Mountain.",
+    "source": "Charles Willis Bird, CCC Man, Company 997, Camp F-34",
+    "author": null,
+    "publisher": "James F. Justin Civilian Conservation Corps Museum",
+    "year": null,
+    "page": null,
+    "url": "http://www.justinmuseum.com/ccchistory/birdbio.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "forest-service-bird.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-grindstone-range",
+  "name": "Grindstone Canyon brush-to-grass range",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.7135,
+  "lat": 39.6938,
+  "precision": "area",
+  "locationBasis": "OSM way 10359041 (Grindstone Canyon Road)",
+  "from": 1953,
+  "to": null,
+  "dateBasis": "photos compare 1953 with ten years later",
+  "quotes": [
+   {
+    "text": "The photo on the left below shows the dense stand of chaparral in Grindstone Canyon in 1953. The photo on the right shows the same area ten years later. The fire hazard index has been reduced from extreme to moderate. Sixty cattle now graze this area, where none grazed before.",
+    "source": "Annual Accomplishment Report, Mendocino National Forest, 1963",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1963,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168109",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1963.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-elk-mountain-allotment",
+  "name": "Elk Mountain Cattle Allotment",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.9363,
+  "lat": 39.2823,
+  "precision": "area",
+  "locationBasis": "GNIS 259855 (Elk Mountain)",
+  "from": 1956,
+  "to": null,
+  "dateBasis": "1956 report",
+  "quotes": [
+   {
+    "text": "One hundred acres of cleared brushland was seeded to grass on the Elk Mountain Cattle Allotment of the Upper Lake District.",
+    "source": "Annual Report 1956, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1956.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-plaskett-ponds",
+  "name": "Plaskett Meadows trout-rearing ponds",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.8428,
+  "lat": 39.7268,
+  "precision": "approximate",
+  "locationBasis": "GNIS 264839 (Plaskett Meadows)",
+  "from": 1956,
+  "to": null,
+  "dateBasis": "built this year (1956)",
+  "quotes": [
+   {
+    "text": "The trout-rearing ponds at Plaskett Meadows were built this year by the Glenn County Road Department.",
+    "source": "Annual Report 1956, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1956.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-summer-homes",
+  "name": "Forest summer home tracts, Plaskett Meadows",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.846,
+  "lat": 39.7289,
+  "precision": "approximate",
+  "locationBasis": "USFS EDW Plaskett Meadows campground",
+  "from": 1936,
+  "to": null,
+  "dateBasis": "attested 1936",
+  "quotes": [
+   {
+    "text": "Several tracts for this purpose have been laid out by the Forest Service in the timbered region at the head of Little Stony Creek in Colusa County, on Bear Creek in Lake County, and at Plaskett Meadows in Glenn County.",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-indian-dick-road",
+  "name": "Indian Dick timber access road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -123.0232,
+  "lat": 39.8525,
+  "precision": "approximate",
+  "locationBasis": "OSM way 10299269 (Indian Dick Road)",
+  "from": 1956,
+  "to": null,
+  "dateBasis": "ready for use during the 1957 season",
+  "quotes": [
+   {
+    "text": "A 9.5 mile section of the Indian Dick timber access road on … the Middle Fork of the Eel River was constructed under Forest Service contract and is ready for use during the 1957 season,",
+    "source": "Annual Report 1956, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1956.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-forest-highway-7",
+  "name": "Forest Highway 7",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.935,
+  "lat": 39.7943,
+  "precision": "approximate",
+  "locationBasis": "GNIS 263454 (Mendocino Pass), where the route crosses the summit",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The first seven miles of the relocated Forest Highway 7 project was opened to traffic during the year. Preliminary survey work on the next five miles has been started.",
+    "source": "Reviewing 1965, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1965,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_172161",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-ar1965.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-northfork-trail",
+  "name": "Northfork Trail through Hell Hole Canyon",
+  "altNames": [
+   "Hell Hole Canyon Trail"
+  ],
+  "kind": "trail",
+  "lon": -123.0292,
+  "lat": 39.878,
+  "precision": "approximate",
+  "locationBasis": "USFS EDW trail 11W48 Hell Hole Canyon",
+  "from": 1936,
+  "to": null,
+  "dateBasis": "attested 1936",
+  "quotes": [
+   {
+    "text": "picturesque Northfork Trail, which passes through the scenic Hell Hole Canyon.",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   },
+   {
+    "text": "by a pack trip over Northfork Trail that passes through scenic Hell Hole Canyon.",
+    "source": "Mendocino National Forest, California",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1951,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437457",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1951map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-nome-cult-trail",
+  "name": "Nome Cult Trail",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.935,
+  "lat": 39.7943,
+  "precision": "area",
+  "locationBasis": "GNIS 263454 (Mendocino Pass), on the route",
+  "from": 1863,
+  "to": null,
+  "dateBasis": "In September 1863",
+  "quotes": [
+   {
+    "text": "In September 1863, 461 Indians were marched under guard from Chico to the Nome Cult Reservation",
+    "source": "Nome Cult Trail: History of the 1863 Forced Relocation",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1996,
+    "page": null,
+    "url": "https://archive.org/details/CAT10821162",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-nomecult.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-middle-eel-primitive",
+  "name": "Middle Eel-Yolla Bolly Primitive Area",
+  "altNames": [],
+  "kind": "wilderness",
+  "lon": -122.8543,
+  "lat": 40.0364,
+  "precision": "area",
+  "locationBasis": "GNIS 227166 (Mount Linn), highest peak in the area",
+  "from": 1936,
+  "to": null,
+  "dateBasis": "attested 1936",
+  "quotes": [
+   {
+    "text": "the Forest Service has set aside some 203,000 acres of Government land at the head of the Middle Fork of Eel River in the Mendocino Forest and in the Yolla Bolly Mountain region in the Trinity Forest",
+    "source": "Mendocino National Forest, California (Revised 1936)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1936,
+    "page": null,
+    "url": "https://archive.org/details/CAT31437458",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-1936map.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "forest-service-elk-mountain-check",
+  "name": "Elk Mountain insect check area",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.9363,
+  "lat": 39.2823,
+  "precision": "approximate",
+  "locationBasis": "GNIS 259855; area on the north slope of Elk Mountain",
+  "from": 1922,
+  "to": null,
+  "dateBasis": "selected in fall 1922",
+  "quotes": [
+   {
+    "text": "In addition a check area of 768 acres was selected on the north slope of Elk Mountain and all recently-killed trees marked and numbered.",
+    "source": "Memorandum for Mr. Coffman: Forest Insect Conditions on the California National Forest",
+    "author": null,
+    "publisher": "USDA",
+    "year": 1922,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_1_68106",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-memo1922.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-espee-plantation",
+  "name": "Espee Ridge sugar pine plantation",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.9578,
+  "lat": 39.8689,
+  "precision": "approximate",
+  "locationBasis": "GNIS 259959 (Espee Ridge)",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Espee Ridge plantation is a 3 to 4 acre planting of sugar pine in which the trees range from 6 to 20 feet in height. It is surrounded by a mixed conifer stand containing natural sugar pine.",
+    "source": "Biological Evaluation of Tree Mortality on the Espee Ridge Sugar Pine Plantation (Report No. 82-22)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1982,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_111510",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-espee.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-letts-plantation",
+  "name": "Letts Plantation",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.714,
+  "lat": 39.3095,
+  "precision": "exact",
+  "locationBasis": "OSM node 3585030197",
+  "from": 1962,
+  "to": null,
+  "dateBasis": "April 1962",
+  "quotes": [
+   {
+    "text": "Indian Valley 4-H Club planted 400 ponderosa pine April 1962 restoring 1 1/2 acres to active timber production.",
+    "source": "OpenStreetMap node 3585030197, Letts Plantation",
+    "author": null,
+    "publisher": "OpenStreetMap contributors",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.openstreetmap.org/node/3585030197",
+    "rights": "open",
+    "type": "survey",
+    "capture": "forest-service-osm.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-gravelly-airstrip",
+  "name": "Gravelly Valley airstrip",
+  "altNames": [],
+  "kind": "airstrip",
+  "lon": -122.9551,
+  "lat": 39.45,
+  "precision": "exact",
+  "locationBasis": "OSM way 325088777",
+  "from": 1920,
+  "to": null,
+  "dateBasis": "built in the 1920s",
+  "quotes": [
+   {
+    "text": "the airstrip was built in the 1920s by W.P. Fuller of Fuller Paint",
+    "source": "Gravelly Valley's Gravel Tamed for Safer Use",
+    "author": "Greg Illes, Pilot Getaways, Spring 2004, as cited",
+    "publisher": "Recreational Aviation Foundation",
+    "year": null,
+    "page": null,
+    "url": "https://theraf.org/gravelly-valleys-gravel-tamed-for-safer-use/",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "forest-service-raf.txt"
+   },
+   {
+    "text": "Located next to Gravelly Valley airstrip.",
+    "source": "Recreation site descriptions, Enterprise Data Warehouse",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_RecInfraRecreationSites_02/MapServer/0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-edw.txt"
+   }
+  ]
+ },
+ {
+  "id": "forest-service-rattlesnake-memorial",
+  "name": "Fire Fighter Memorial, Rattlesnake Fire",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -122.6699,
+  "lat": 39.6676,
+  "precision": "exact",
+  "locationBasis": "USFS EDW recreation site FIRE FIGHTER MEMORIAL",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Fifteen men lost their lives as they were trying to escape in response to the warning given by Lafferty. Nine made their way to safety and suffered no injuries",
+    "source": "The Rattlesnake Fire, July 9, 1953, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1953,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_1000309_66",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "forest-service-rattlesnake.txt"
+   }
+  ]
+ }
+]

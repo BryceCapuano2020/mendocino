@@ -1,0 +1,187 @@
+import "@fontsource/libre-franklin/400.css";
+import "@fontsource/libre-franklin/600.css";
+import "@fontsource/old-standard-tt/400.css";
+import "@fontsource/old-standard-tt/400-italic.css";
+import "@fontsource/old-standard-tt/700.css";
+import "maplibre-gl/dist/maplibre-gl.css";
+import "./page.css";
+import * as maplibre from "maplibre-gl";
+import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
+import type { GeoJSONSource, MapGeoJSONFeature } from "maplibre-gl";
+import { Protocol } from "pmtiles";
+import { h } from "./dom.ts";
+import { drawPlaceIcons, iconId } from "./icons.ts";
+import { drawNeatline } from "./neatline.ts";
+import { ALL_YEARS, mapFor, search, season, span, standing, type Place, vehicles } from "./places.ts";
+import { featureSheet, listSheet, placeButton, placeSheet, type Row } from "./sheet.ts";
+import { mapStyle, OWNERS, TOGGLES } from "./style.ts";
+import { inkOf, SUBJECTS } from "./subjects.ts";
+import { Timeline, type OldMap } from "./timeline.ts";
+
+const el = <T extends Element = HTMLElement>(id: string) => document.getElementById(id) as unknown as T;
+const hash = new URLSearchParams(location.hash.slice(1));
+const STRENGTH = { present: 1, undated: 0.8, past: 0.38, future: 0 };
+
+maplibre.setWorkerUrl(workerUrl);
+maplibre.addProtocol("pmtiles", new Protocol().tile);
+const map = new maplibre.Map({
+  container: "map", style: mapStyle(), hash: "map", center: [-122.875, 39.61], zoom: 9, minZoom: 7.5, maxZoom: 17,
+  maxBounds: [[-123.75, 38.86], [-122.0, 40.36]], attributionControl: false,
+});
+map.addControl(new maplibre.ScaleControl({ unit: "imperial", maxWidth: 160 }), "bottom-left");
+map.addControl(new maplibre.NavigationControl({ visualizePitch: true }), "top-right");
+map.addControl(new maplibre.AttributionControl({ compact: false, customAttribution: "© OpenStreetMap contributors, USDA Forest Service, USGS 3DEP, NLCD, BLM, CAL FIRE" }), "bottom-right");
+drawNeatline(map, el<SVGSVGElement>("neatline"));
+drawPlaceIcons(map);
+
+let places: Place[] = [];
+let oldMaps: OldMap[] = [];
+let chosen: Place | null = null;
+let shownMap: OldMap | null = null;
+let fade = 0;
+const offSubjects = new Set<string>();
+
+const timeline = new Timeline(el("timeline"), () => refresh(), (strength) => { fade = strength; refreshOldMap(); });
+
+const visible = () => places.filter((p) => p.subjects.some((s) => !offSubjects.has(s)) && standing(p, timeline.value) !== "future");
+const source = (id: string) => map.getSource(id) as GeoJSONSource;
+const point = (p: Place, properties: object): GeoJSON.Feature => ({ type: "Feature", geometry: { type: "Point", coordinates: [p.lon, p.lat] }, properties });
+const remember = (key: string, value: string | null) => {
+  const params = new URLSearchParams(location.hash.slice(1));
+  if (value) params.set(key, value); else params.delete(key);
+  history.replaceState(null, "", `#${params.toString().replaceAll("%2F", "/")}`);
+};
+
+function refresh(): void {
+  const list = visible();
+  const year = timeline.value;
+  source("places").setData({
+    type: "FeatureCollection",
+    features: list.map((p) => {
+      const subject = p.subjects.find((s) => !offSubjects.has(s)) ?? p.subjects[0];
+      return point(p, { id: p.id, name: p.name, ink: inkOf(subject), icon: iconId(p.kind, subject, p.precision), strength: STRENGTH[standing(p, year)], order: -p.quotes.length });
+    }),
+  });
+  const burned = year >= ALL_YEARS ? true : ["<=", ["get", "year"], year];
+  for (const id of ["fire-fill", "fire-line"]) map.setFilter(id, burned as never);
+  map.setFilter("fire-label", ["all", burned, ["to-boolean", ["get", "name"]], [">=", ["get", "acres"], ["step", ["zoom"], 20000, 10, 4000, 11, 500, 12, 0]]] as never);
+  map.setPaintProperty("fire-fill", "fill-opacity", year >= ALL_YEARS ? 0.1 : ["interpolate", ["linear"], ["-", year, ["get", "year"]], 0, 0.45, 3, 0.2, 15, 0.05]);
+  remember("year", year >= ALL_YEARS ? null : String(year));
+  refreshOldMap();
+  refreshIndex();
+}
+
+function refreshOldMap(): void {
+  const next = mapFor(oldMaps, timeline.value >= ALL_YEARS ? 1 : timeline.value);
+  if (shownMap && shownMap !== next && map.getLayer("old-map")) { map.removeLayer("old-map"); map.removeSource("old-map"); }
+  shownMap = next;
+  timeline.showMap(next, fade > 0);
+  if (!next) return;
+  if (!map.getSource("old-map")) {
+    map.addSource("old-map", { type: "raster", tileSize: 256, url: `pmtiles://${new URL(`tiles/${next.file.split("/").at(-1)}`, document.baseURI).href}` });
+    map.addLayer({ id: "old-map", type: "raster", source: "old-map", paint: { "raster-fade-duration": 0 } }, "edge");
+  }
+  map.setLayoutProperty("old-map", "visibility", fade > 0 ? "visible" : "none");
+  map.setPaintProperty("old-map", "raster-opacity", fade);
+}
+
+function refreshIndex(): void {
+  const query = el<HTMLInputElement>("search").value.trim();
+  const bounds = map.getBounds();
+  const found = query ? search(places, query) : visible().filter((p) => bounds.contains([p.lon, p.lat]));
+  el("index").replaceChildren(
+    h("h3", {}, query ? "Found" : "On this map", h("small", {}, String(found.length))),
+    h("ul", { className: "list" }, ...found.slice(0, 400).map((p) => h("li", {}, placeButton(p, choose, span(p))))));
+}
+
+function openSheet(nodes: Node[]): void {
+  el("sheet").replaceChildren(...nodes);
+  el("sheet").hidden = false;
+  el("sheet").scrollTop = 0;
+  map.resize();
+}
+
+function close(): void {
+  chosen = null;
+  el("sheet").hidden = true;
+  source("chosen").setData({ type: "FeatureCollection", features: [] });
+  remember("place", null);
+  map.resize();
+}
+
+function choose(place: Place): void {
+  chosen = place;
+  openSheet(placeSheet(place, places, choose, close));
+  source("chosen").setData({ type: "FeatureCollection", features: [point(place, {})] });
+  if (!map.getBounds().contains([place.lon, place.lat]) || map.getZoom() < 10.5) map.easeTo({ center: [place.lon, place.lat], zoom: Math.max(map.getZoom(), 11.5) });
+  remember("place", place.id);
+}
+
+const ROAD_CLASS: Record<string, string> = { highway: "Highway", paved: "Paved road", gravel: "Gravel road", dirt: "Dirt road", track: "Track" };
+const ORIGIN: Record<string, string> = { osm: "OpenStreetMap", usfs: "Forest Service", blm: "BLM", both: "OpenStreetMap and Forest Service" };
+
+function describe(f: MapGeoJSONFeature): Node[] {
+  const p = f.properties;
+  const title = p.name ?? p.ref ?? "Unnamed";
+  const shared: Row[] = [["Source", ORIGIN[p.src] ?? p.src]];
+  if (f.sourceLayer === "road") return featureSheet(title, ROAD_CLASS[p.cls] ?? "Road", [["Number", p.ref], ["Surface", String(p.surface ?? "").replaceAll("_", " ").replace(/native|ground|earth/, "dirt")], ["Motor vehicle map", vehicles(p.veh)], ["Open", p.veh === "closed" ? "" : season(p.season)], ...shared], close);
+  if (f.sourceLayer === "trail") return featureSheet(title, "Trail", [["Number", p.ref], ["Use", p.use?.replaceAll(",", ", ")], ...shared], close);
+  return featureSheet(title, "Fire", [["Year", p.year], ["Acres", p.acres && Number(p.acres).toLocaleString("en-US")], ["Cause", p.cause]], close);
+}
+
+const CLICKABLE = ["road-paved", "road-gravel", "road-dirt", "road-track", "road-closed", "trail", "fire-line"];
+const near = (x: number, y: number, r: number): [[number, number], [number, number]] => [[x - r, y - r], [x + r, y + r]];
+
+function buildLegend(): void {
+  el("subjects").replaceChildren(...SUBJECTS.map((s) => {
+    const count = places.filter((p) => p.subjects.includes(s.id)).length;
+    const box = h("input", { type: "checkbox", checked: !offSubjects.has(s.id), onchange: () => { box.checked ? offSubjects.delete(s.id) : offSubjects.add(s.id); refresh(); } });
+    return h("label", { style: `--ink:${s.ink}` }, box, h("span", {}, s.label), h("small", {}, String(count)));
+  }));
+  el("layers").replaceChildren(...TOGGLES.map((t) => {
+    const box = h("input", { type: "checkbox", checked: t.on, onchange: () => { showLayers(t.layers, box.checked); if (t.id === "ownership") el("owners").hidden = !box.checked; } });
+    return h("label", {}, box, h("span", {}, t.label));
+  }), (() => {
+    const box = h("input", { type: "checkbox", onchange: () => { map.setTerrain(box.checked ? { source: "dem", exaggeration: 1.3 } : null); map.easeTo({ pitch: box.checked ? 58 : 0, bearing: 0 }); } });
+    return h("label", {}, box, h("span", {}, "Tilted view"));
+  })(), h("p", { id: "owners", hidden: true }, ...OWNERS.map((o) => h("span", { style: `--swatch:${o.color}` }, o.label))));
+}
+
+const showLayers = (layers: string[], on: boolean) => layers.forEach((id) => map.setLayoutProperty(id, "visibility", on ? "visible" : "none"));
+
+const load = <T,>(file: string): Promise<T> => fetch(new URL(file, document.baseURI)).then((r) => r.json());
+
+map.once("style.load", async () => {
+  [places, oldMaps] = await Promise.all([load<Place[]>("places.json"), load<OldMap[]>("oldmaps.json")]);
+  buildLegend();
+  timeline.load(places, oldMaps);
+  TOGGLES.filter((t) => !t.on).forEach((t) => showLayers(t.layers, false));
+  timeline.set(Number(hash.get("year")) || ALL_YEARS);
+  const wanted = places.find((p) => p.id === hash.get("place"));
+  if (wanted) choose(wanted);
+
+  map.on("moveend", () => refreshIndex());
+  map.on("mousemove", ({ point: { x, y } }) => {
+    map.getCanvas().style.cursor = map.queryRenderedFeatures(near(x, y, 4), { layers: ["place", "place-dot", ...CLICKABLE] }).length ? "pointer" : "";
+  });
+  map.on("click", ({ point: { x, y } }) => {
+    const ids = new Set(map.queryRenderedFeatures(near(x, y, 5), { layers: ["place", "place-dot"] }).map((f) => f.properties.id));
+    const hits = places.filter((p) => ids.has(p.id));
+    if (hits.length === 1) return choose(hits[0]);
+    if (hits.length) return openSheet(listSheet(hits, choose, close));
+    const feature = [1, 3, 6].map((r) => map.queryRenderedFeatures(near(x, y, r), { layers: CLICKABLE })[0]).find(Boolean);
+    if (!feature) return chosen || !el("sheet").hidden ? close() : undefined;
+    chosen = null;
+    remember("place", null);
+    source("chosen").setData({ type: "FeatureCollection", features: [] });
+    openSheet(describe(feature));
+  });
+});
+
+el<HTMLInputElement>("search").oninput = refreshIndex;
+addEventListener("keydown", (e) => {
+  if (e.key === "Escape") close();
+  if (e.key === "/" && document.activeElement !== el("search")) { e.preventDefault(); el("search").focus(); }
+});
+
+if (import.meta.env.DEV) Object.assign(window, { map, timeline });

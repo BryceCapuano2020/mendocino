@@ -1,0 +1,1289 @@
+[
+ {
+  "id": "fires-memorials-rattlesnake-fire",
+  "name": "Rattlesnake Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.6021,
+  "lat": 39.65833,
+  "precision": "approximate",
+  "locationBasis": "NWCG Staff Ride field guide, NAD 27 coordinates for stand 2 (Oleta Point, point of origin)",
+  "from": 1953,
+  "to": 1953,
+  "dateBasis": "July 9, 1953",
+  "quotes": [
+   {
+    "text": "Fifteen men lost their lives as they were trying to escape in response to the warning given by Lafferty. Nine made their way to safety and suffered no injuries",
+    "source": "The Rattlesnake Fire, July 9, 1953, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1953,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_1000309_66",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-rattlesnake-report"
+   },
+   {
+    "text": "On July 9, 1953, a New Tribes Mission firefighting crew under the direction of U.S. Forest Service overhead was trapped by flames as they worked on a brush-covered hillside in Powder House Canyon on the Mendocino National Forest.",
+    "source": "Staff Ride to the Rattlesnake Fire",
+    "author": null,
+    "publisher": "National Wildfire Coordinating Group",
+    "year": null,
+    "page": null,
+    "url": "https://www.nwcg.gov/page/staff-ride-rattlesnake-fire",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-nwcg-rattlesnake"
+   },
+   {
+    "text": "The wildfire killed one Forest Service employee and 14 volunteer firefighters from the New Tribes Mission, and burned over 1,300 acres (530 ha) before it was controlled on July 11, 1953.",
+    "source": "Rattlesnake Fire",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Rattlesnake_Fire",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-wp-rattlesnake-fire"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-rattlesnake-white-cross",
+  "name": "Rattlesnake Fire crosses",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -122.61187,
+  "lat": 39.66347,
+  "precision": "approximate",
+  "locationBasis": "NWCG Staff Ride field guide, NAD 27 coordinates for stand 5 (Missionary Spot Fire)",
+  "from": 1993,
+  "to": null,
+  "dateBasis": "placed in 1993",
+  "quotes": [
+   {
+    "text": "Almost directly across from Stand 3 is the white cross that was placed in 1993 near the spot that the majority of the firefighters were overtaken by the fire.",
+    "source": "Staff Ride to the Rattlesnake Fire",
+    "author": null,
+    "publisher": "National Wildfire Coordinating Group",
+    "year": null,
+    "page": null,
+    "url": "https://www.nwcg.gov/page/staff-ride-rattlesnake-fire",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-nwcg-rattlesnake"
+   },
+   {
+    "text": "In the background across the drainage, crosses can be seen at the location where the firefighters were overtaken by the fast-moving fire.",
+    "source": "Staff Ride to the Rattlesnake Fire",
+    "author": null,
+    "publisher": "National Wildfire Coordinating Group",
+    "year": null,
+    "page": null,
+    "url": "https://www.nwcg.gov/page/staff-ride-rattlesnake-fire",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-nwcg-rattlesnake"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-rattlesnake-overlook",
+  "name": "Rattlesnake Fire Overlook",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -122.61799,
+  "lat": 39.6642,
+  "precision": "exact",
+  "locationBasis": "OSM way 1302173374",
+  "from": 2005,
+  "to": null,
+  "dateBasis": "A new memorial was dedicated in July 2005",
+  "quotes": [
+   {
+    "text": "A new memorial was dedicated in July 2005 at the Overlook. The monument portrays the 15 firefighters who died on the Rattlesnake Fire.",
+    "source": "Staff Ride to the Rattlesnake Fire",
+    "author": null,
+    "publisher": "National Wildfire Coordinating Group",
+    "year": null,
+    "page": null,
+    "url": "https://www.nwcg.gov/page/staff-ride-rattlesnake-fire",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-nwcg-rattlesnake"
+   },
+   {
+    "text": "dedicated a new interpretive and training site that overlooks the location",
+    "source": "Rattlesnake Firefighter Trailhead",
+    "author": null,
+    "publisher": "National Fallen Firefighters Foundation",
+    "year": null,
+    "page": null,
+    "url": "https://www.firehero.org/tributes/rattlesnake-firefighter-trailhead",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-firehero-tribute"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-rattlesnake-firefighter-memorial",
+  "name": "Rattlesnake Firefighter Memorial",
+  "altNames": [
+   "Grindstone Overlook"
+  ],
+  "kind": "memorial",
+  "lon": -122.66991,
+  "lat": 39.66766,
+  "precision": "exact",
+  "locationBasis": "OSM node 12060481135",
+  "from": 1993,
+  "to": null,
+  "dateBasis": "40th anniversary memorial service in 1993",
+  "quotes": [
+   {
+    "text": "There is an interpretive site for the Rattlesnake Fire located at a rest area on State Highway 162.",
+    "source": "Staff Ride to the Rattlesnake Fire",
+    "author": null,
+    "publisher": "National Wildfire Coordinating Group",
+    "year": null,
+    "page": null,
+    "url": "https://www.nwcg.gov/page/staff-ride-rattlesnake-fire",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-nwcg-rattlesnake"
+   },
+   {
+    "text": "A large boulder bearing a plaque with the names of the fallen firefighters",
+    "source": "Rattlesnake Firefighter Trailhead",
+    "author": null,
+    "publisher": "National Fallen Firefighters Foundation",
+    "year": null,
+    "page": null,
+    "url": "https://www.firehero.org/tributes/rattlesnake-firefighter-trailhead",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-firehero-tribute"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-coleman-1962",
+  "name": "Mendocino National Forest Hit by Tree Fatality 1962",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -122.812,
+  "lat": 40.09,
+  "precision": "approximate",
+  "locationBasis": "source: 20 miles northwest of Paskenta (GNIS 230388)",
+  "from": 1962,
+  "to": 1962,
+  "dateBasis": "07/28/1962",
+  "quotes": [
+   {
+    "text": "John Coleman, a 20-year-old college student from Chico, California, was fatally injured by a falling snag while assigned to a lightning fire on the Mendocino National Forest located 20 miles northwest of Paskenta.",
+    "source": "Mendocino National Forest Hit by Tree Fatality 1962",
+    "author": null,
+    "publisher": "Wildland Fire Lessons Learned Center",
+    "year": null,
+    "page": null,
+    "url": "https://lessons.wildfire.gov/incident/mendocino-national-forest-hit-by-tree-fatality-1962",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-wlf-1962"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-recer-1990",
+  "name": "Recer Fire Fatality 1990",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -122.8721,
+  "lat": 39.793,
+  "precision": "approximate",
+  "locationBasis": "source: 20 miles east of Covelo",
+  "from": 1990,
+  "to": 1990,
+  "dateBasis": "August 13, 1990",
+  "quotes": [
+   {
+    "text": "A California Department of Forestry (now CAL FIRE) firefighter Kenneth Earl Enslow was killed while working a spot fire on the Recer Fire, Mendocino National Forest, 20 miles east of Covelo.",
+    "source": "Recer Fire Fatality 1990",
+    "author": null,
+    "publisher": "Wildland Fire Lessons Learned Center",
+    "year": null,
+    "page": null,
+    "url": "https://lessons.wildfire.gov/incident/recer-fire-fatality-1990",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-wlf-recer"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-ranch-fire-fatality-2018",
+  "name": "Ranch Fire Tree Strike Fatality 2018",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -123.05735,
+  "lat": 39.35763,
+  "precision": "exact",
+  "locationBasis": "source gives coordinates (CAL FIRE Green Sheet 18-CA-MEU-009504)",
+  "from": 2018,
+  "to": 2018,
+  "dateBasis": "August 13, 2018",
+  "quotes": [
+   {
+    "text": "The accident site is located at 39° 21.4579’ latitude and -123° 3.4410’ longitude.",
+    "source": "Informational Summary Report of Serious or Near Serious CAL FIRE Injuries, Illnesses and Accidents: Green Sheet, Firefighter Injuries and Fatality",
+    "author": null,
+    "publisher": "CAL FIRE",
+    "year": 2018,
+    "page": 2,
+    "url": "https://lessonslearned-prod-media-bucket.s3.us-gov-west-1.amazonaws.com/s3fs-public/irdoc/Green_Sheet_18_CA-MEU-009504_Firefighter_Injuries_and_Fatality.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-calfire-greensheet.txt"
+   },
+   {
+    "text": "completed a retardant drop along Division C of the Ranch Fire",
+    "source": "Ranch Fire Tree Strike Fatality 2018",
+    "author": null,
+    "publisher": "Wildland Fire Lessons Learned Center",
+    "year": null,
+    "page": null,
+    "url": "https://lessons.wildfire.gov/incident/ranch-fire-tree-strike-fatality-2018",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-wlf-ranch"
+   },
+   {
+    "text": "One firefighter was killed by falling debris near Lake Pillsbury on August 13.",
+    "source": "Mendocino National Forest",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mendocino_National_Forest",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-wph-mendocino-national-forest"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-mendocino-complex-entrapment-2018",
+  "name": "Mendocino Complex Entrapment 2018",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.74049,
+  "lat": 39.46332,
+  "precision": "approximate",
+  "locationBasis": "OSM way 10269358, west end of FR 18N02 (source: drop point 25 at a Road 18N02 intersection)",
+  "from": 2018,
+  "to": 2018,
+  "dateBasis": "August 19, 2018",
+  "quotes": [
+   {
+    "text": "During the burnout operations, a sudden wind shift and explosive fire growth happened and at about 1733, personnel were cut off from their escape routes.",
+    "source": "Mendocino Complex Entrapment 2018",
+    "author": null,
+    "publisher": "Wildland Fire Lessons Learned Center",
+    "year": null,
+    "page": null,
+    "url": "https://lessons.wildfire.gov/incident/mendocino-complex-entrapment-2018",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-wlf-mc-fla"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-b17-leech-lake-1943",
+  "name": "Leech Lake Mountain B-17",
+  "altNames": [],
+  "kind": "crash",
+  "lon": -123.08437,
+  "lat": 39.92368,
+  "precision": "approximate",
+  "locationBasis": "GNIS 226998 Leech Lake Mountain (source: west of it)",
+  "from": 1943,
+  "to": 1943,
+  "dateBasis": "30 May 1943",
+  "quotes": [
+   {
+    "text": "the wreckage of a large aircraft … was found near Leech Lake Mountain",
+    "source": "The Crash of the B-17F near Covelo, CA",
+    "author": null,
+    "publisher": "Check-Six.com",
+    "year": 2015,
+    "page": null,
+    "url": "http://check-six.com/Crash_Sites/LeechLake_B-17F_crash_site.htm",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "fires-memorials-checksix-leechlake"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-enzler-plane",
+  "name": "Enzler Plane",
+  "altNames": [],
+  "kind": "crash",
+  "lon": -122.7653,
+  "lat": 38.97513,
+  "precision": "exact",
+  "locationBasis": "OSM node 11038665468",
+  "from": 1970,
+  "to": 1970,
+  "dateBasis": "Jan. 26, 1970",
+  "quotes": [
+   {
+    "text": "The panel commemorates a fatal plane crash that took two lives",
+    "source": "Enzler plane crash panel dedicated on Mount Konocti",
+    "author": null,
+    "publisher": "Lake County News",
+    "year": 2016,
+    "page": null,
+    "url": "https://www.lakeconews.com/news/46714-enzler-plane-crash-panel-dedicated-on-mount-konocti",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "fires-memorials-lcn-enzler"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-bus-fire-collision-2001",
+  "name": "Bus Fire airtanker midair collision",
+  "altNames": [],
+  "kind": "crash",
+  "lon": -123.117,
+  "lat": 38.973,
+  "precision": "area",
+  "locationBasis": "source: near Hopland, California",
+  "from": 2001,
+  "to": 2001,
+  "dateBasis": "August 27, 2001",
+  "quotes": [
+   {
+    "text": "On August 27, 2001, about 1840 Pacific daylight time, Tanker 87, a Grumman TS-2A, N450DF, collided with Tanker 92, a Grumman TS-2A, N442DF, near Hopland, California.",
+    "source": "Bus Fire Airtanker Midair Collision Accident 2001",
+    "author": null,
+    "publisher": "Wildland Fire Lessons Learned Center",
+    "year": null,
+    "page": null,
+    "url": "https://lessons.wildfire.gov/incident/bus-fire-airtanker-midair-collision-accident-2001",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-wlf-busfire"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-grindstone-fire-1922",
+  "name": "Grindstone fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.7589,
+  "lat": 39.7214,
+  "precision": "approximate",
+  "locationBasis": "CAL FIRE FRAP Historic Fire Perimeters, 1922 GRINDSTONE, interior point of perimeter",
+  "from": 1922,
+  "to": 1922,
+  "dateBasis": "1922 Grindstone fire",
+  "quotes": [
+   {
+    "text": "This is the area of the 1922 Grindstone fire which burned 37,000 acres.",
+    "source": "Road of Progress, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1966,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_171223",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-road1966"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-crabtree-fire-1964",
+  "name": "Crabtree Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.7874,
+  "lat": 39.2575,
+  "precision": "approximate",
+  "locationBasis": "CAL FIRE FRAP Historic Fire Perimeters, 1964 CRABTREE, interior point of perimeter",
+  "from": 1964,
+  "to": 1964,
+  "dateBasis": "1964 fire season",
+  "quotes": [
+   {
+    "text": "One man-caused fire, the Crabtree Fire, accounted for 2,070 acres.",
+    "source": "Annual Accomplishment Report, Mendocino National Forest, 1964",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1964,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168335",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-ar1964"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-round-fire-1966",
+  "name": "Round Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.98925,
+  "lat": 39.33936,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1656134 Little Round Mountain (source: near it)",
+  "from": 1966,
+  "to": 1966,
+  "dateBasis": "On August 7, 1966",
+  "quotes": [
+   {
+    "text": "On August 7, 1966 near Little Round Mountain, south of Lake Pillsbury on the Mendocino National Forest, a \"moment of carelessness\" by a hunter caused the Round Fire. Result: 20,534 acres burned.",
+    "source": "Road of Progress, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1966,
+    "page": 13,
+    "url": "https://archive.org/details/nfsl_2_171223",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-road1966-p13-image"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-horse-fire-1966",
+  "name": "Horse Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -123.0656,
+  "lat": 39.6251,
+  "precision": "approximate",
+  "locationBasis": "CAL FIRE FRAP Historic Fire Perimeters, 1966 HORSE, interior point of perimeter",
+  "from": 1966,
+  "to": 1966,
+  "dateBasis": "Horse 1966",
+  "quotes": [
+   {
+    "text": "Two man-caused fires, the \"Round\" and \"Horse\" fires which burned 20,534 and 850 acres respectively inside the Forest protection boundary accounted for 99.7% of the total burned acreage.",
+    "source": "Road of Progress, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1966,
+    "page": 13,
+    "url": "https://archive.org/details/nfsl_2_171223",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-road1966-p13-image"
+   },
+   {
+    "text": "Horse 1966 USFS 6,947",
+    "source": "Fire Vulnerability Assessment for Mendocino County",
+    "author": null,
+    "publisher": "Category Five Professional Consultants",
+    "year": 2020,
+    "page": null,
+    "url": "https://www.mendocinocog.org/files/28263926e/%2306c+FireVulnerabilityAssessment051020-DRAFT.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "fires-memorials-fire-vuln"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-mendenhall-fire-1987",
+  "name": "Mendenhall Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -123.1012,
+  "lat": 39.5542,
+  "precision": "approximate",
+  "locationBasis": "CAL FIRE FRAP Historic Fire Perimeters, 1987 MENDENHALL, interior point of perimeter",
+  "from": 1987,
+  "to": 1987,
+  "dateBasis": "1987 MENDENHALL WILDFIRE",
+  "quotes": [
+   {
+    "text": "1987 MENDENHALL WILDFIRE WHICH BURNED 60,700 ACRES WITHIN A MENDOCINO NATIONAL FOREST.",
+    "source": "Salvage harvesting EA, 1987 Mendenhall wildfire",
+    "author": null,
+    "publisher": "CEQAnet, California Governor's Office of Planning and Research",
+    "year": 1988,
+    "page": null,
+    "url": "https://ceqanet.lci.ca.gov/1988081202",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-coa-1987"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-fork-fire-1996",
+  "name": "Fork Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.7221,
+  "lat": 39.2022,
+  "precision": "approximate",
+  "locationBasis": "CAL FIRE FRAP Historic Fire Perimeters, 1996 FORK, interior point of perimeter",
+  "from": 1996,
+  "to": 1996,
+  "dateBasis": "August 18, 1996",
+  "quotes": [
+   {
+    "text": "The Fork Fire plume, which extended east-northeastward over 400 miles across northern Nevada, originated from a 45,000 acre blaze near Upper Lake.",
+    "source": "Northern California Wildfires - A Satellite View",
+    "author": "Roger Edwards",
+    "publisher": "NOAA Storm Prediction Center",
+    "year": 1996,
+    "page": null,
+    "url": "https://webarchive.library.unt.edu/eot2008/20080916114327id_/http://www.spc.noaa.gov/coolimg/cafires.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-noaa-1996"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-trough-fire-2001",
+  "name": "Trough Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.7166,
+  "lat": 39.398,
+  "precision": "approximate",
+  "locationBasis": "CAL FIRE FRAP Historic Fire Perimeters, 2001 TROUGH, interior point of perimeter",
+  "from": 2001,
+  "to": 2001,
+  "dateBasis": "August 8, 2001 to August 20, 2001",
+  "quotes": [
+   {
+    "text": "The Trough Fire (middle), burning in Mendocino National Forest was 76 percent contained and had burned 16,751 acres at the time the photo was taken.",
+    "source": "California Wildfires as Seen From the Space Shuttle",
+    "author": null,
+    "publisher": "NASA Visible Earth",
+    "year": 2001,
+    "page": null,
+    "url": "https://webarchive.library.unt.edu/eot2008/20081005140249id_/http://visibleearth.nasa.gov/view_rec.php?id=2074",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-nasa-2001"
+   },
+   {
+    "text": "The Trough Fire burned almost 25,000 acres (100 km2) of the Mendocino National Forest in 2001 including land in the Snow Mountain Wilderness.",
+    "source": "Mendocino National Forest",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mendocino_National_Forest",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-wph-mendocino-national-forest"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-mill-fire-2012",
+  "name": "Mill Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.6243,
+  "lat": 39.3203,
+  "precision": "approximate",
+  "locationBasis": "CAL FIRE FRAP Historic Fire Perimeters, 2012 MILL, interior point of perimeter",
+  "from": 2012,
+  "to": 2012,
+  "dateBasis": "July 7, 2012",
+  "quotes": [
+   {
+    "text": "Mill 2012 USFS/CAL FIRE 29,250",
+    "source": "Fire Vulnerability Assessment for Mendocino County",
+    "author": null,
+    "publisher": "Category Five Professional Consultants",
+    "year": 2020,
+    "page": null,
+    "url": "https://www.mendocinocog.org/files/28263926e/%2306c+FireVulnerabilityAssessment051020-DRAFT.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "fires-memorials-fire-vuln"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-north-pass-fire-2012",
+  "name": "North Pass Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -123.0776,
+  "lat": 39.894,
+  "precision": "approximate",
+  "locationBasis": "CAL FIRE FRAP Historic Fire Perimeters, 2012 NORTH PASS, interior point of perimeter",
+  "from": 2012,
+  "to": 2012,
+  "dateBasis": "August 18, 2012",
+  "quotes": [
+   {
+    "text": "On August 18, 2012, the North Pass fire was ignited by lightning.",
+    "source": "Fire Vulnerability Assessment for Mendocino County",
+    "author": null,
+    "publisher": "Category Five Professional Consultants",
+    "year": 2020,
+    "page": null,
+    "url": "https://www.mendocinocog.org/files/28263926e/%2306c+FireVulnerabilityAssessment051020-DRAFT.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "fires-memorials-fire-vuln"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-mendocino-complex-2018",
+  "name": "Mendocino Complex Fire",
+  "altNames": [
+   "Ranch Fire",
+   "River Fire"
+  ],
+  "kind": "fire",
+  "lon": -123.10337,
+  "lat": 39.24328,
+  "precision": "approximate",
+  "locationBasis": "Wikipedia article coordinates",
+  "from": 2018,
+  "to": 2018,
+  "dateBasis": "July 27, 2018",
+  "quotes": [
+   {
+    "text": "The Mendocino Complex Fire was a large complex of wildfires that burned in northern California for more than three months in 2018. It consisted of two wildfires, the River Fire and Ranch Fire, which burned in Mendocino, Lake, Colusa, and Glenn Counties in California.",
+    "source": "Mendocino Complex Fire",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mendocino_Complex_Fire",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-wp-mendocino-complex-fire"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-august-complex-2020",
+  "name": "August Complex Fire",
+  "altNames": [
+   "Doe Fire"
+  ],
+  "kind": "fire",
+  "lon": -122.8993,
+  "lat": 39.9383,
+  "precision": "approximate",
+  "locationBasis": "CAL FIRE FRAP Historic Fire Perimeters, 2020 AUGUST COMPLEX, interior point of perimeter",
+  "from": 2020,
+  "to": 2020,
+  "dateBasis": "August 16–17, 2020",
+  "quotes": [
+   {
+    "text": "The complex originated as 38 separate fires started by lightning strikes on August 16–17, 2020. Four of the largest fires, the Doe, Tatham, Glade, and Hull fires, had burned together by August 30.",
+    "source": "August Complex fire",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/August_Complex_fire",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-wph-august-complex-fire"
+   },
+   {
+    "text": "The firefighters were working on the Tatham Fire within the August Complex on Monday, Aug. 31, 2020 when the vehicle accident occurred.",
+    "source": "Forest Service officials confirm one fatality, one injury on August Complex",
+    "author": null,
+    "publisher": "InciWeb",
+    "year": 2020,
+    "page": null,
+    "url": "https://inciweb.wildfire.gov/node/294991",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "fires-memorials-inciweb-aug"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-357",
+  "name": "Indian Military Post, Nomi Lackee Indian Reservation",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.436,
+  "lat": 39.977,
+  "precision": "approximate",
+  "locationBasis": "OHP directions: 3.9 mi N of Flournoy (GNIS 1656020)",
+  "from": 1854,
+  "to": 1866,
+  "dateBasis": "from 1854 to 1866",
+  "quotes": [
+   {
+    "text": "An Indian military post from 1854 to 1866",
+    "source": "Indian Military Post, Nomi Lackee Indian Reservation",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/357",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-357"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-426",
+  "name": "Site of Stone and Kelsey Home",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.83945,
+  "lat": 38.97796,
+  "precision": "approximate",
+  "locationBasis": "Kelseyville, GNIS 277532",
+  "from": 1849,
+  "to": null,
+  "dateBasis": "in the fall of 1849",
+  "quotes": [
+   {
+    "text": "in the fall of 1849, the Indians killed both Stone and Kelsey",
+    "source": "Site of Stone and Kelsey Home",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/426",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-426"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-427",
+  "name": "Battle of Bloody Island, California Historical Landmark 427",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.88776,
+  "lat": 39.14892,
+  "precision": "exact",
+  "locationBasis": "OSM Bloody Island Massacre Historical Marker",
+  "from": 1850,
+  "to": null,
+  "dateBasis": "in 1850",
+  "quotes": [
+   {
+    "text": "in 1850, U.S. soldiers nearly annihilated the Indian inhabitants",
+    "source": "Battle of Bloody Island",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/427",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-427"
+   },
+   {
+    "text": "Two separate historical markers record the site. The one placed by the Native Sons of the Golden West on 20 May 1942 on Reclamation Road 0.3 mi (0.48 km) off Highway 20, describes the location as the scene of a battle",
+    "source": "Bloody Island Massacre",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Bloody_Island_massacre",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-wp-bloody-island-massacre"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-428",
+  "name": "Sulphur Bank Mine",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.66637,
+  "lat": 39.00378,
+  "precision": "exact",
+  "locationBasis": "OSM node 369168204",
+  "from": 1865,
+  "to": null,
+  "dateBasis": "First worked for sulphur in 1865",
+  "quotes": [
+   {
+    "text": "This sulphur mine also became one of the most noted quicksilver producers in world.",
+    "source": "Sulphur Bank Mine",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/428",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-428"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-429",
+  "name": "Lower Lake Stone Jail",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.61132,
+  "lat": 38.91044,
+  "precision": "exact",
+  "locationBasis": "OSM way 1426667335",
+  "from": 1876,
+  "to": null,
+  "dateBasis": "erected in 1876",
+  "quotes": [
+   {
+    "text": "This jail, claimed to be the smallest in the United States",
+    "source": "Lower Lake Stone Jail",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/429",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-429"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-549",
+  "name": "Frog Woman Rock",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -123.05592,
+  "lat": 38.91255,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659852",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Frog Woman Rock is a site associated with the Pomo legend of Frog Woman",
+    "source": "Frog Woman Rock",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/549",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-549"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-674",
+  "name": "Round Valley, California Historical Landmark 674",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -123.25197,
+  "lat": 39.72946,
+  "precision": "exact",
+  "locationBasis": "OSM node 7068728647",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "discovered by Frank M. Azbill, who arrived from Eden Valley on May 15, 1854",
+    "source": "Round Valley",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/674",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-674"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-736",
+  "name": "Letts Valley",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.7083,
+  "lat": 39.30172,
+  "precision": "approximate",
+  "locationBasis": "OSM node 3585066765 Letts Lake Campground",
+  "from": 1855,
+  "to": null,
+  "dateBasis": "settled in 1855",
+  "quotes": [
+   {
+    "text": "The brothers were killed in 1877 in an attempt to prevent squatters from settling",
+    "source": "Letts Valley",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/736",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-736"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-897",
+  "name": "Old Lake County Courthouse",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.9152,
+  "lat": 39.04285,
+  "precision": "exact",
+  "locationBasis": "Wikipedia NRHP list coordinates",
+  "from": 1871,
+  "to": null,
+  "dateBasis": "constructed by A. P. Pettit in 1870-71",
+  "quotes": [
+   {
+    "text": "It served Lake County as a seat of government from 1871 until 1968. Precedent-setting trials on water rights were held here, along with the \"White Cap\" murder trial, a notorious episode in vigilantism held here in 1890.",
+    "source": "Old Lake County Courthouse (California)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Old_Lake_County_Courthouse_(California)",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-w-lakecourt"
+   },
+   {
+    "text": "one of the few buildings in the vicinity to survive the 1906 earthquake",
+    "source": "Old Lake County Courthouse",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/897",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-897"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-926",
+  "name": "Sun House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -123.20444,
+  "lat": 39.1475,
+  "precision": "exact",
+  "locationBasis": "Wikipedia NRHP list coordinates",
+  "from": 1911,
+  "to": null,
+  "dateBasis": "constructed in 1911-12",
+  "quotes": [
+   {
+    "text": "The Grace Hudson Museum in Ukiah, California, is adjacent to the Sun House which artist Grace Hudson and her husband John designed and had built in 1911.",
+    "source": "Grace Hudson Museum",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Grace_Hudson_Museum",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-w-hudson"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-chl-980",
+  "name": "Ukiah Vichy Springs Resort",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -123.15807,
+  "lat": 39.16684,
+  "precision": "exact",
+  "locationBasis": "GNIS 1660099 Vichy Springs",
+  "from": 1848,
+  "to": null,
+  "dateBasis": "Frank Marble discovered these springs in 1848",
+  "quotes": [
+   {
+    "text": "Frank Marble discovered these springs in 1848",
+    "source": "Ukiah Vichy Springs Resort",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/980",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-980"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-nrhp-spotswood",
+  "name": "Spotswood House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -123.13116,
+  "lat": 39.32945,
+  "precision": "exact",
+  "locationBasis": "Wikipedia NRHP list coordinates",
+  "from": 1887,
+  "to": null,
+  "dateBasis": "constructed in 1887",
+  "quotes": [
+   {
+    "text": "This Italianate style residence was constructed in 1887.",
+    "source": "Spotswood House",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/N2373",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-ohp-N2373"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-nrhp-lakeport-library",
+  "name": "Lakeport Carnegie Library",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.9141,
+  "lat": 39.04324,
+  "precision": "exact",
+  "locationBasis": "Wikipedia NRHP list coordinates",
+  "from": 1918,
+  "to": null,
+  "dateBasis": "Completed in 1918",
+  "quotes": [
+   {
+    "text": "Completed in 1918 in the Classical Revival type of architecture, it had been given an $8000 grant for its construction",
+    "source": "Lakeport Carnegie Library",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lakeport_Carnegie_Library",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-w-lakelib"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-nrhp-willits-depot",
+  "name": "Willits Depot",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -123.34972,
+  "lat": 39.4125,
+  "precision": "exact",
+  "locationBasis": "Wikipedia NRHP list coordinates",
+  "from": 1915,
+  "to": null,
+  "dateBasis": "demolished in 1915 and rebuilt",
+  "quotes": [
+   {
+    "text": "The Northwestern Pacific Railroad reached Willits by 1901, and passenger service to the original station began in 1902. That station was demolished in 1915 and rebuilt in its current location",
+    "source": "Willits station",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Willits_Depot",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-w-depot"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-nrhp-babcock",
+  "name": "Dr. Raymond Babcock House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -123.35194,
+  "lat": 39.4125,
+  "precision": "exact",
+  "locationBasis": "Wikipedia NRHP list coordinates",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "It is a two-story, wood-frame house which was built by Roy Whited, who designed and built many houses in Willits.",
+    "source": "Dr. Raymond Babcock House",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Dr._Raymond_Babcock_House",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-w-babcock"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-nrhp-larsen",
+  "name": "Larsen Family House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -123.3525,
+  "lat": 39.41361,
+  "precision": "exact",
+  "locationBasis": "Wikipedia NRHP list coordinates",
+  "from": 1904,
+  "to": null,
+  "dateBasis": "was built in 1904",
+  "quotes": [
+   {
+    "text": "The Larsen Family House, at 84 State St. in Willits, California, in Mendocino County was built in 1904.",
+    "source": "Larsen Family House",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Larsen_Family_House",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-w-larsen"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-nrhp-con-creek-school",
+  "name": "Con Creek School",
+  "altNames": [],
+  "kind": "school",
+  "lon": -123.38528,
+  "lat": 39.02972,
+  "precision": "exact",
+  "locationBasis": "Wikipedia NRHP list coordinates",
+  "from": 1877,
+  "to": null,
+  "dateBasis": "was built in 1877",
+  "quotes": [
+   {
+    "text": "The one-room schoolhouse was moved about 20 feet (6.1 m) to a new concrete foundation in 1965, to allow for a road realignment.",
+    "source": "Con Creek School",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Con_Creek_School",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-w-concreek"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-nrhp-anderson-marsh",
+  "name": "Anderson Marsh State Historic Park",
+  "altNames": [
+   "Anderson Marsh Archeological District"
+  ],
+  "kind": "landmark",
+  "lon": -122.625,
+  "lat": 38.92361,
+  "precision": "area",
+  "locationBasis": "Wikipedia article coordinates",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Anderson Marsh State Historic Park is a California State Historic Park and nature reserve preserving a tule marsh, archaeological sites of the Pomo people, and historic ranch structures.",
+    "source": "Anderson Marsh State Historic Park",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Anderson_Marsh_State_Historic_Park",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "fires-memorials-w-anderson"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-pittman-bridge",
+  "name": "Jesse D. Pittman SO1 Navy SEAL Memorial Bridge",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -123.34242,
+  "lat": 39.416,
+  "precision": "exact",
+  "locationBasis": "OSM way 1021012334",
+  "from": 2015,
+  "to": null,
+  "dateBasis": "ACR 8, 2015",
+  "quotes": [
+   {
+    "text": "Navy SEAL Memorial Bridge would be an appropriate honor for a local American hero",
+    "source": "Assembly Concurrent Resolution No. 8",
+    "author": null,
+    "publisher": "California Legislature",
+    "year": 2015,
+    "page": null,
+    "url": "https://www.leginfo.ca.gov/pub/15-16/bill/asm/ab_0001-0050/acr_8_bill_20150721_enrolled.htm",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "fires-memorials-leg-acr8"
+   }
+  ]
+ },
+ {
+  "id": "fires-memorials-hulls-grave",
+  "name": "Hulls Grave",
+  "altNames": [],
+  "kind": "cemetery",
+  "lon": -122.94306,
+  "lat": 39.52766,
+  "precision": "exact",
+  "locationBasis": "OSM node 358798216",
+  "from": 1856,
+  "to": null,
+  "dateBasis": "killed by a Grizzly Bear in 1856",
+  "quotes": [
+   {
+    "text": "James Hull, for whom Hull Mountain over Lake Pillsbury is named, was killed",
+    "source": "Biggest Bear History Mystery",
+    "author": "Katy Tahja",
+    "publisher": "Anderson Valley Advertiser",
+    "year": 2014,
+    "page": null,
+    "url": "https://www.theava.com/archives/32843",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "fires-memorials-ava-hull"
+   }
+  ]
+ }
+]

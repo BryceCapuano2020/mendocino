@@ -1,0 +1,1459 @@
+[
+ {
+  "id": "industry-grey-eagle",
+  "name": "Grey Eagle mine",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -122.5979,
+  "lat": 39.7344,
+  "precision": "approximate",
+  "locationBasis": "BLM PLSS section centroid, sec. 25, T22N R7W, MDM, as given in source",
+  "from": 1890,
+  "to": null,
+  "dateBasis": "Glenn County claims first located 1890",
+  "quotes": [
+   {
+    "text": "The largest known chromite deposit in Glenn County is at the Grey Eagle mine, which is situated at an altitude of about 2,600 feet on a spur of Red Mountain",
+    "source": "Geology of the Grey Eagle and some nearby chromite deposits in Glenn County, Calif. (Bulletin 945-A)",
+    "author": "G. A. Rynearson and F. G. Wells",
+    "publisher": "U.S. Geological Survey",
+    "year": 1944,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0945a/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-945a"
+   },
+   {
+    "text": "The Climax Chrome Mining Co. first located claims on chromite deposits in Glenn County in 1890 and mined chromite ore until 1893.",
+    "source": "Geology of the Grey Eagle and some nearby chromite deposits in Glenn County, Calif. (Bulletin 945-A)",
+    "author": "G. A. Rynearson and F. G. Wells",
+    "publisher": "U.S. Geological Survey",
+    "year": 1944,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0945a/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-945a"
+   },
+   {
+    "text": "During World War I crude ore was mined from three large open pits and from an adit driven into the face of the northernmost pit",
+    "source": "Geology of the Grey Eagle and some nearby chromite deposits in Glenn County, Calif. (Bulletin 945-A)",
+    "author": "G. A. Rynearson and F. G. Wells",
+    "publisher": "U.S. Geological Survey",
+    "year": 1944,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0945a/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-945a"
+   }
+  ]
+ },
+ {
+  "id": "industry-rustless",
+  "name": "Rustless",
+  "altNames": [
+   "Rustless Mining Corporation mill"
+  ],
+  "kind": "mill",
+  "lon": -122.5787,
+  "lat": 39.7488,
+  "precision": "approximate",
+  "locationBasis": "BLM PLSS section centroid, sec. 19, T22N R6W, MDM, as given in source; report area, mining camp 2 miles west of county road",
+  "from": 1942,
+  "to": null,
+  "dateBasis": "began producing concentrates in February 1942",
+  "quotes": [
+   {
+    "text": "The mining camp, called Rustless, is 2 miles west of a county road to Willows",
+    "source": "Geology of the Grey Eagle and some nearby chromite deposits in Glenn County, Calif. (Bulletin 945-A)",
+    "author": "G. A. Rynearson and F. G. Wells",
+    "publisher": "U.S. Geological Survey",
+    "year": 1944,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0945a/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-945a"
+   },
+   {
+    "text": "the Rustless Mining Corporation constructed a … 200-ton concentrating plant, and it began producing concentrates in February 1942.",
+    "source": "Geology of the Grey Eagle and some nearby chromite deposits in Glenn County, Calif. (Bulletin 945-A)",
+    "author": "G. A. Rynearson and F. G. Wells",
+    "publisher": "U.S. Geological Survey",
+    "year": 1944,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0945a/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-945a"
+   }
+  ]
+ },
+ {
+  "id": "industry-black-diamond-9",
+  "name": "Black Diamond No. 9 mine",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -122.6167,
+  "lat": 39.7633,
+  "precision": "approximate",
+  "locationBasis": "BLM PLSS section centroid, sec. 14, T22N R7W, MDM, as given in source",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Black Diamond No. 9 mine is on the crest of Manzanita Ridge, in the SE¼ sec. 14, T. 22 N., R. 7 W., about 3 miles by trail from Rustless",
+    "source": "Geology of the Grey Eagle and some nearby chromite deposits in Glenn County, Calif. (Bulletin 945-A)",
+    "author": "G. A. Rynearson and F. G. Wells",
+    "publisher": "U.S. Geological Survey",
+    "year": 1944,
+    "page": 18,
+    "url": "https://pubs.usgs.gov/bul/0945a/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-945a-p18-image"
+   }
+  ]
+ },
+ {
+  "id": "industry-grau",
+  "name": "Grau mine",
+  "altNames": [
+   "North Elder Creek chromite deposits"
+  ],
+  "kind": "mine",
+  "lon": -122.675,
+  "lat": 40.0225,
+  "precision": "approximate",
+  "locationBasis": "BLM PLSS section centroid, sec. 17, T25N R7W, MDM; source places the mine in the NE¼ sec. 17",
+  "from": 1941,
+  "to": null,
+  "dateBasis": "operated since October 1941",
+  "quotes": [
+   {
+    "text": "The Grau mine, which was the principal producer in the area during World War II",
+    "source": "Chromite deposits of the North Elder Creek area, Tehama County, California (Bulletin 945-G)",
+    "author": "G. A. Rynearson",
+    "publisher": "U.S. Geological Survey",
+    "year": 1946,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0945g/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-945g"
+   },
+   {
+    "text": "have operated the Grau mine since October 1941",
+    "source": "Chromite deposits of the North Elder Creek area, Tehama County, California (Bulletin 945-G)",
+    "author": "G. A. Rynearson",
+    "publisher": "U.S. Geological Survey",
+    "year": 1946,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0945g/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-945g"
+   },
+   {
+    "text": "The principal chromite deposits of Tehama County, Calif., are in the western part of the county, within an area of about 1½ square miles in the canyon of North Elder Creek.",
+    "source": "Chromite deposits of the North Elder Creek area, Tehama County, California (Bulletin 945-G)",
+    "author": "G. A. Rynearson",
+    "publisher": "U.S. Geological Survey",
+    "year": 1946,
+    "page": 191,
+    "url": "https://pubs.usgs.gov/bul/0945g/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-945g-p191-image"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-glenn-chrome-belt",
+  "name": "Chrome mines near Millsaps and Newville",
+  "altNames": [
+   "Glenn County chrome mines"
+  ],
+  "kind": "mine",
+  "lon": -122.5494,
+  "lat": 39.729,
+  "precision": "area",
+  "locationBasis": "GNIS 1656302 Chrome (Millsaps), serpentine belt named in source",
+  "from": 1893,
+  "to": null,
+  "dateBasis": "mined and shipped up to 1893",
+  "quotes": [
+   {
+    "text": "Chrome mining began here years ago, and up to 1893 more than 3,000 tons had been mined and shipped around Cape Horn to Philadelphia or Baltimore.",
+    "source": "Contributions to Economic Geology, 1921, Part I (Bulletin 725-A)",
+    "author": null,
+    "publisher": "U.S. Geological Survey",
+    "year": 1921,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0725a/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-725a"
+   },
+   {
+    "text": "The ore came from a number of small bodies and was hauled by truck 15 miles to Fruto for railroad shipment.",
+    "source": "Contributions to Economic Geology, 1921, Part I (Bulletin 725-A)",
+    "author": null,
+    "publisher": "U.S. Geological Survey",
+    "year": 1921,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0725a/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-725a"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-tedoc",
+  "name": "Tedoc mine",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -122.8961,
+  "lat": 40.2477,
+  "precision": "approximate",
+  "locationBasis": "GNIS 268118 Tedoc Mountain; mine of the same name",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "At the Tedoc mine lenticular masses of chromite containing as much as 47 per cent of chromic oxide are in sheared serpentine.",
+    "source": "Contributions to Economic Geology, 1921, Part I (Bulletin 725-A)",
+    "author": null,
+    "publisher": "U.S. Geological Survey",
+    "year": 1921,
+    "page": null,
+    "url": "https://pubs.usgs.gov/bul/0725a/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-usgs-725a"
+   }
+  ]
+ },
+ {
+  "id": "industry-brereton",
+  "name": "Brereton mine",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -123.1259,
+  "lat": 39.8085,
+  "precision": "approximate",
+  "locationBasis": "BLM PLSS section centroid, SW sec. 31, T23N R11W, MDM, as given in source",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "At the Brereton mine in Mendocino County, 7 miles east of Covelo",
+    "source": "Manganese in California (Bulletin 125)",
+    "author": null,
+    "publisher": "California Division of Mines",
+    "year": 1943,
+    "page": null,
+    "url": "https://archive.org/details/manganeseincalif00calirich",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "industry-manganese-1943"
+   }
+  ]
+ },
+ {
+  "id": "industry-impassable-rock-mn",
+  "name": "Impassable Rock manganese carbonate",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -123.1218,
+  "lat": 39.5364,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658809",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Excellent examples are found at … on the west face of Impassable Rock",
+    "source": "Manganese in California (Bulletin 125)",
+    "author": null,
+    "publisher": "California Division of Mines",
+    "year": 1943,
+    "page": null,
+    "url": "https://archive.org/details/manganeseincalif00calirich",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "industry-manganese-1943"
+   }
+  ]
+ },
+ {
+  "id": "industry-lion-copper",
+  "name": "Lion Mine",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -122.5544,
+  "lat": 39.3264,
+  "precision": "approximate",
+  "locationBasis": "BLM PLSS section centroid, sec. 17, T17N R6W, MDM, as given in source",
+  "from": 1861,
+  "to": null,
+  "dateBasis": "first located about 1861",
+  "quotes": [
+   {
+    "text": "This group of two claims (originally four) is in Sec. 17, T. 17 N., R. 6 W., and was first located about 1861. The ore carries native copper, cuprite and malachite",
+    "source": "Mines and mineral resources of the counties of Colusa, Glenn, Lake, Marin, Napa, Solano, Sonoma, Yolo",
+    "author": null,
+    "publisher": "California State Mining Bureau",
+    "year": 1915,
+    "page": null,
+    "url": "https://archive.org/details/minesandmineral03buregoog",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-mines-colusa-1915"
+   }
+  ]
+ },
+ {
+  "id": "industry-hyphus-smelter",
+  "name": "Smelter at the mouth of Hyphels Creek",
+  "altNames": [
+   "Stonyford copper smelter"
+  ],
+  "kind": "mill",
+  "lon": -122.5244,
+  "lat": 39.3238,
+  "precision": "approximate",
+  "locationBasis": "GNIS 261671 Hyphus Creek",
+  "from": 1861,
+  "to": null,
+  "dateBasis": "About 1861",
+  "quotes": [
+   {
+    "text": "About 1861 there was something of a copper excitement in this section and a small tonnage of sorted ore was shipped to the Selby smelter. A smelter was built at the mouth of Hyphels Creek, but it proved a failure.",
+    "source": "Mines and mineral resources of the counties of Colusa, Glenn, Lake, Marin, Napa, Solano, Sonoma, Yolo",
+    "author": null,
+    "publisher": "California State Mining Bureau",
+    "year": 1915,
+    "page": null,
+    "url": "https://archive.org/details/minesandmineral03buregoog",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-mines-colusa-1915"
+   }
+  ]
+ },
+ {
+  "id": "industry-abbott",
+  "name": "Abbott Mine",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -122.437,
+  "lat": 39.017,
+  "precision": "approximate",
+  "locationBasis": "BLM PLSS section centroid, sec. 32, T14N R5W, MDM, as given in source",
+  "from": 1862,
+  "to": null,
+  "dateBasis": "discovered 1862",
+  "quotes": [
+   {
+    "text": "The mine was discovered in 1862, and began production in 1870, continuing to 1879. It was idle from 1879 to 1889.",
+    "source": "Mines and mineral resources of the counties of Colusa, Glenn, Lake, Marin, Napa, Solano, Sonoma, Yolo",
+    "author": null,
+    "publisher": "California State Mining Bureau",
+    "year": 1915,
+    "page": 57,
+    "url": "https://archive.org/details/minesandmineral03buregoog",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-mines-colusa-p57-image"
+   },
+   {
+    "text": "The mine is credited with a total production of 30,465 flasks.",
+    "source": "Mines and mineral resources of the counties of Colusa, Glenn, Lake, Marin, Napa, Solano, Sonoma, Yolo",
+    "author": null,
+    "publisher": "California State Mining Bureau",
+    "year": 1915,
+    "page": 57,
+    "url": "https://archive.org/details/minesandmineral03buregoog",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-mines-colusa-p57-image"
+   }
+  ]
+ },
+ {
+  "id": "industry-sulphur-bank",
+  "name": "Sulphur Bank Mine",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -122.6703,
+  "lat": 39.0087,
+  "precision": "approximate",
+  "locationBasis": "GNIS 267889 Sulphur Bank Rancheria, adjoining the mine",
+  "from": 1865,
+  "to": null,
+  "dateBasis": "first worked in 1865 for sulphur",
+  "quotes": [
+   {
+    "text": "This mine is one of the notable and much written about quicksilver mines of the world.",
+    "source": "Mines and mineral resources of the counties of Colusa, Glenn, Lake, Marin, Napa, Solano, Sonoma, Yolo",
+    "author": null,
+    "publisher": "California State Mining Bureau",
+    "year": 1915,
+    "page": null,
+    "url": "https://archive.org/details/minesandmineral03buregoog",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-mines-colusa-1915"
+   },
+   {
+    "text": "It was first worked in 1865 for sulphur, and in the four years to and including 1868 produced a total of nearly 2,000,000 pounds of that mineral",
+    "source": "Mines and mineral resources of the counties of Colusa, Glenn, Lake, Marin, Napa, Solano, Sonoma, Yolo",
+    "author": null,
+    "publisher": "California State Mining Bureau",
+    "year": 1915,
+    "page": null,
+    "url": "https://archive.org/details/minesandmineral03buregoog",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "industry-mines-colusa-1915"
+   }
+  ]
+ },
+ {
+  "id": "industry-eel-jade",
+  "name": "Eel River Jade, Mina",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -123.3583,
+  "lat": 39.9649,
+  "precision": "area",
+  "locationBasis": "GNIS 252796 Mina",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The main deposits of Eel River Jade is in a place called Mina",
+    "source": "Ernie's Place: Eel River Jade",
+    "author": "Ernie Branscomb",
+    "publisher": null,
+    "year": 2009,
+    "page": null,
+    "url": "https://ernielb.blogspot.com/2009/12/?m=0",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "industry-ernie-jade"
+   }
+  ]
+ },
+ {
+  "id": "industry-sanhedrin-mill",
+  "name": "Sanhedrin Mill",
+  "altNames": [
+   "Sanhedrien Lumber Mill"
+  ],
+  "kind": "mill",
+  "lon": -122.7255,
+  "lat": 39.651,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1657907 Alder Springs; source says near Alder Springs",
+  "from": 1889,
+  "to": null,
+  "dateBasis": "1889 chronology of the county history",
+  "quotes": [
+   {
+    "text": "work begins on a foundation for a saw-mill near Alder Springs, west of Elk Creek sixteen miles. A wagon road has been completed to the mill site.",
+    "source": "Colusa County: its history traced from a state of nature through the early period of settlement and development",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "page": 249,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-rogers-p249-image"
+   },
+   {
+    "text": "This mill has a capacity for cutting fifty thousand feet of lumber per day. The company will construct fourteen miles of flume, to the mouth of the Grindstone",
+    "source": "Colusa County: its history traced from a state of nature through the early period of settlement and development",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "page": null,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-rogers-1891"
+   }
+  ]
+ },
+ {
+  "id": "industry-fouts-mill",
+  "name": "J. F. Fouts lumber-mill",
+  "altNames": [],
+  "kind": "mill",
+  "lon": -122.6649,
+  "lat": 39.296,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1656032 Fouts Springs, moved four miles south as source says",
+  "from": 1873,
+  "to": null,
+  "dateBasis": "running the mill when the springs were found, 1873",
+  "quotes": [
+   {
+    "text": "He was so occupied with the business of his lumber-mill, four miles south of these healing waters",
+    "source": "Colusa County: its history traced from a state of nature through the early period of settlement and development",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "page": null,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-rogers-1891"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-williams-mill",
+  "name": "John Williams sawmill",
+  "altNames": [],
+  "kind": "mill",
+  "lon": -122.5391,
+  "lat": 39.6052,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1655993 Elk Creek; source says above Elk Creek",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "worked there after arriving 1870",
+  "quotes": [
+   {
+    "text": "and here he worked at the old John Williams sawmill, above Elk Creek.",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "page": null,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-mccomish-1918"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-newville-mill",
+  "name": "Saw-mill on the mountains west of Newville",
+  "altNames": [],
+  "kind": "mill",
+  "lon": -122.5283,
+  "lat": 39.791,
+  "precision": "area",
+  "locationBasis": "GNIS 1659225 Newville; source says mountains west of town",
+  "from": 1891,
+  "to": null,
+  "dateBasis": "described in 1891",
+  "quotes": [
+   {
+    "text": "A chrome mine is being developed a few miles away, and a saw-mill is located on the mountains west of the town.",
+    "source": "Colusa County: its history traced from a state of nature through the early period of settlement and development",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "page": null,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-rogers-1891"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-crawford-covelo",
+  "name": "Frank Crawford lumber company mill",
+  "altNames": [
+   "F.M. Crawford Lumber Company",
+   "Covelo Lumber Company"
+  ],
+  "kind": "mill",
+  "lon": -123.248,
+  "lat": 39.7929,
+  "precision": "approximate",
+  "locationBasis": "GNIS 277603 Covelo",
+  "from": 1959,
+  "to": null,
+  "dateBasis": "in Covelo in the fifties",
+  "quotes": [
+   {
+    "text": "The Frank Crawford lumber company in Covelo in the fifties.",
+    "source": "Ernie's Place: Sawmills",
+    "author": "Ernie Branscomb",
+    "publisher": null,
+    "year": 2009,
+    "page": null,
+    "url": "https://ernielb.blogspot.com/2009/02/sawmills.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "industry-ernie-sawmills"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-howard-lake-sale",
+  "name": "Howard Lake timber sale",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.9895,
+  "lat": 39.8802,
+  "precision": "approximate",
+  "locationBasis": "GNIS 261574 Howard Lake",
+  "from": 1956,
+  "to": null,
+  "dateBasis": "advertised August 1956",
+  "quotes": [
+   {
+    "text": "The Howard Lake sale, advertised for 44.5 million feet in August, was canceled at the request of interested operators.",
+    "source": "Mendocino National Forest Annual Report 1956",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-169023"
+   },
+   {
+    "text": "The purchaser will complete an additional seven miles of the Indian Dick road.",
+    "source": "Mendocino National Forest Annual Report 1956",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-169023"
+   }
+  ]
+ },
+ {
+  "id": "industry-log-springs-sale",
+  "name": "Log Springs Ridge timber sale",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.7602,
+  "lat": 39.8295,
+  "precision": "approximate",
+  "locationBasis": "GNIS 262780 Log Spring Ridge",
+  "from": 1956,
+  "to": null,
+  "dateBasis": "1956 report of a planned sale for harvesting in 1957, 1958, and 1959",
+  "quotes": [
+   {
+    "text": "As soon as construction of this section of the road is assured, a sale of approximately 45 million feet will be offered on the north side of Log Springs Ridge for harvesting in 1957, 1958, and 1959.",
+    "source": "Mendocino National Forest Annual Report 1956",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-169023"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-scott-dam",
+  "name": "Scott Dam",
+  "altNames": [
+   "Lake Pillsbury"
+  ],
+  "kind": "dam",
+  "lon": -122.9592,
+  "lat": 39.4074,
+  "precision": "exact",
+  "locationBasis": "OSM way 31742525",
+  "from": 1921,
+  "to": null,
+  "dateBasis": "completed 1921 or 1922 (sources differ)",
+  "quotes": [
+   {
+    "text": "Scott Dam, which forms Lake Pillsbury, was completed in 1922.",
+    "source": "Potter Valley Project",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Potter_Valley_Project",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-pvp"
+   },
+   {
+    "text": "Scott Dam was completed in 1921 as a concrete gravity structure, 138 feet (42 m) high, 805 feet (245 m) long at its crest",
+    "source": "Lake Pillsbury",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lake_Pillsbury",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-pills"
+   }
+  ]
+ },
+ {
+  "id": "industry-cape-horn-dam",
+  "name": "Cape Horn Dam",
+  "altNames": [
+   "Van Arsdale Dam",
+   "Van Arsdale Reservoir"
+  ],
+  "kind": "dam",
+  "lon": -123.1166,
+  "lat": 39.3861,
+  "precision": "exact",
+  "locationBasis": "OSM way 848078609",
+  "from": 1907,
+  "to": null,
+  "dateBasis": "completed in 1907",
+  "quotes": [
+   {
+    "text": "In 1905, the Snow Mountain Water and Power Company started building the Potter Valley Project. Cape Horn Dam was completed in 1907",
+    "source": "Lake Van Arsdale",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lake_Van_Arsdale",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-vanarsdale"
+   },
+   {
+    "text": "On April 1, 1908, the first deliveries were made and power production began with a capacity of 4000 kilowatts (KW).",
+    "source": "Potter Valley Project",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Potter_Valley_Project",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-pvp"
+   }
+  ]
+ },
+ {
+  "id": "industry-east-park-dam",
+  "name": "East Park Dam",
+  "altNames": [],
+  "kind": "dam",
+  "lon": -122.5154,
+  "lat": 39.3569,
+  "precision": "exact",
+  "locationBasis": "OSM way 830803844",
+  "from": 1910,
+  "to": null,
+  "dateBasis": "completed July 31, 1910",
+  "quotes": [
+   {
+    "text": "East Park Dam completed July 31, 1910.",
+    "source": "Tenth Annual Report of the Reclamation Service, 1910-1911",
+    "author": null,
+    "publisher": "U.S. Reclamation Service",
+    "year": 1912,
+    "page": null,
+    "url": "https://archive.org/details/tenthannualrepor00unit",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-reclamation-1911"
+   },
+   {
+    "text": "East Park Dam is an agricultural irrigation dam and reservoir built by the United States Bureau of Reclamation, on Little Stony Creek",
+    "source": "East Park Dam",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/East_Park_Dam",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-eastpark"
+   },
+   {
+    "text": "Its main structure is a curved, thick-arch concrete gravity dam, 92 feet (28 m) high, with two sluice gates.",
+    "source": "East Park Dam",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/East_Park_Dam",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-eastpark"
+   }
+  ]
+ },
+ {
+  "id": "industry-stony-gorge-dam",
+  "name": "Stony Gorge Dam",
+  "altNames": [],
+  "kind": "dam",
+  "lon": -122.5326,
+  "lat": 39.5863,
+  "precision": "exact",
+  "locationBasis": "OSM way 752866245",
+  "from": 1928,
+  "to": null,
+  "dateBasis": "constructed between 1926 and 1928",
+  "quotes": [
+   {
+    "text": "concrete placed during April amounted to 3,013 cubic yards, bringing the total to the end of the month to 38,148 cubic yards, or about 88 per cent of the concrete for the whole structure.",
+    "source": "New Reclamation Era, vol. 19, no. 6",
+    "author": null,
+    "publisher": "Bureau of Reclamation",
+    "year": 1928,
+    "page": null,
+    "url": "https://archive.org/details/newreclamationer19unit",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-reclamation-era-1928"
+   },
+   {
+    "text": "The concrete buttress dam was constructed between 1926 … and 1928 … by the United States Bureau of Reclamation",
+    "source": "Stony Gorge Dam",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Stony_Gorge_Dam",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-stony"
+   }
+  ]
+ },
+ {
+  "id": "industry-dos-rios-dam",
+  "name": "Dos Rios Dam (proposed)",
+  "altNames": [],
+  "kind": "dam",
+  "lon": -123.3533,
+  "lat": 39.7168,
+  "precision": "approximate",
+  "locationBasis": "GNIS 222531 Dos Rios; source says just above the confluence at Dos Rios",
+  "from": 1967,
+  "to": null,
+  "dateBasis": "proposed in 1967; never built",
+  "quotes": [
+   {
+    "text": "In 1967, the U.S. Army Corps of Engineers proposed to build an enormous dam just above the confluence of the Eel River and the Middle Fork Eel River at Dos Rios.",
+    "source": "Middle Fork Eel River",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Middle_Fork_Eel_River",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-mfeel"
+   },
+   {
+    "text": "The project was defeated by outcry from local residents and the intervention of then-California governor Ronald Reagan.",
+    "source": "Middle Fork Eel River",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Middle_Fork_Eel_River",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-mfeel"
+   }
+  ]
+ },
+ {
+  "id": "industry-paskenta-newville",
+  "name": "Paskenta-Newville Reservoir (proposed)",
+  "altNames": [],
+  "kind": "dam",
+  "lon": -122.5458,
+  "lat": 39.8846,
+  "precision": "area",
+  "locationBasis": "GNIS 230388 Paskenta",
+  "from": 1966,
+  "to": null,
+  "dateBasis": "under study in the 1966 report",
+  "quotes": [
+   {
+    "text": "Detailed studies have been made of the anticipated effects of the proposed Paskenta-Newville and English Ridge Reservoirs upon the Forest.",
+    "source": "Road of Progress, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1966,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_171223",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-171223"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-west-side-mendocino",
+  "name": "West Side and Mendocino Railway, Fruto terminus",
+  "altNames": [],
+  "kind": "railroad",
+  "lon": -122.4499,
+  "lat": 39.5899,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1656038 Fruto",
+  "from": 1891,
+  "to": null,
+  "dateBasis": "completed to Fruto by the 1891 history",
+  "quotes": [
+   {
+    "text": "Willows is the eastern terminus of the West Side and Mendocino Railway, now completed to Fruto, eighteen miles distant.",
+    "source": "Colusa County: its history traced from a state of nature through the early period of settlement and development",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "page": null,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-rogers-1891"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-nwp-dos-rios",
+  "name": "Northwestern Pacific Railroad, Eel River Canyon at Dos Rios",
+  "altNames": [],
+  "kind": "railroad",
+  "lon": -123.3533,
+  "lat": 39.7168,
+  "precision": "approximate",
+  "locationBasis": "GNIS 222531 Dos Rios",
+  "from": 1914,
+  "to": null,
+  "dateBasis": "completed October 1914",
+  "quotes": [
+   {
+    "text": "Milepost 166.5 – line enters Eel River Canyon at Dos Rios",
+    "source": "Northwestern Pacific Railroad",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Northwestern_Pacific_Railroad",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-nwp"
+   },
+   {
+    "text": "construction was finally completed in October 1914 when a \"golden spike\" ceremony and celebration was held to mark the accomplishment.",
+    "source": "Northwestern Pacific Railroad",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Northwestern_Pacific_Railroad",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-nwp"
+   }
+  ]
+ },
+ {
+  "id": "industry-mendocino-pass-fh7",
+  "name": "Mendocino Pass, Forest Highway 7",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.935,
+  "lat": 39.7943,
+  "precision": "exact",
+  "locationBasis": "GNIS 263454",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "One of them is US Forest Highway 7, a dirt road connecting two disjointed sections of State Route 162.",
+    "source": "Mendocino Pass",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mendocino_Pass",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-mpass"
+   },
+   {
+    "text": "FH 7 is maintained by the U.S. Forest Service as it continues across the Mendocino National Forest for 46 miles (74 km) over Mendocino Pass",
+    "source": "California State Route 162",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/California_State_Route_162",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-sr162"
+   },
+   {
+    "text": "The first seven miles of the relocated Forest Highway 7 project was opened to traffic during the year.",
+    "source": "Reviewing 1965, Mendocino National Forest",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1965,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_172161",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-172161"
+   }
+  ]
+ },
+ {
+  "id": "industry-covelo-road",
+  "name": "Mendocino Pass Road at Covelo",
+  "altNames": [],
+  "kind": "road",
+  "lon": -123.248,
+  "lat": 39.7929,
+  "precision": "approximate",
+  "locationBasis": "GNIS 277603 Covelo",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Beyond Covelo, there are 11 miles (18 km) of paved road, called Mendocino Pass Road, between Covelo and the Mendocino National Forest",
+    "source": "California State Route 162",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/California_State_Route_162",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-sr162"
+   }
+  ]
+ },
+ {
+  "id": "industry-alder-springs-road",
+  "name": "Alder Springs road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.7255,
+  "lat": 39.651,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1657907",
+  "from": 1889,
+  "to": null,
+  "dateBasis": "wagon road completed to the mill site, 1889",
+  "quotes": [
+   {
+    "text": "A wagon road has been completed to the mill site.",
+    "source": "Colusa County: its history traced from a state of nature through the early period of settlement and development",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "page": 249,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-rogers-p249-image"
+   },
+   {
+    "text": "It is roughly 35 miles (56 km) along the unpaved road to Alder Springs, which is inside the Mendocino National Forest in Glenn County.",
+    "source": "California State Route 162",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/California_State_Route_162",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "industry-wp-sr162"
+   }
+  ]
+ },
+ {
+  "id": "industry-m1-black-butte-bridge",
+  "name": "Road M1 over Black Butte River",
+  "altNames": [],
+  "kind": "bridge",
+  "lon": -123.0448,
+  "lat": 39.7427,
+  "precision": "exact",
+  "locationBasis": "source gives coordinates",
+  "from": 1986,
+  "to": null,
+  "dateBasis": "page field Year Built 1986",
+  "quotes": [
+   {
+    "text": "310 ft end to end: about 4 semi-trucks nose to tail.",
+    "source": "Road M1 over Black Butte River",
+    "author": null,
+    "publisher": "BridgeLookup",
+    "year": null,
+    "page": null,
+    "url": "https://bridgelookup.com/bridge/64894",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "industry-bridgelookup-m1"
+   }
+  ]
+ },
+ {
+  "id": "industry-bartlett-toll",
+  "name": "Bartlett Springs and Bear Valley Toll Road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.7044,
+  "lat": 39.1838,
+  "precision": "approximate",
+  "locationBasis": "GNIS 256529 Bartlett Springs",
+  "from": 1873,
+  "to": null,
+  "dateBasis": "1873 chronology of the county history",
+  "quotes": [
+   {
+    "text": "February 12, the Bartlett Springs and Bear Valley Toll Road Company organized to connect by toll road the two points named, and open an avenue of travel to the people of Lake and Colusa Counties.",
+    "source": "Colusa County: its history traced from a state of nature through the early period of settlement and development",
+    "author": "Justus H. Rogers",
+    "publisher": null,
+    "year": 1891,
+    "page": 132,
+    "url": "https://archive.org/details/colusacountyits00rogegoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-rogers-1891"
+   },
+   {
+    "text": "he organized a company and built the Bartlett Springs and Bear Valley toll road.",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "page": null,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-mccomish-1918"
+   }
+  ]
+ },
+ {
+  "id": "industry-kelley-grade",
+  "name": "Kelley Grade Road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.4499,
+  "lat": 39.5899,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1656038 Fruto",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Kelley Grade Road from Fruto to Anderson Valley, in which was located his former home, named by him \"The Retreat,\" was constructed at his suggestion and request.",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "page": 215,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-mccomish-p215-image"
+   }
+  ]
+ },
+ {
+  "id": "industry-elk-creek-bridges",
+  "name": "Steel bridge at Elk Creek",
+  "altNames": [],
+  "kind": "bridge",
+  "lon": -122.5391,
+  "lat": 39.6052,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1655993 Elk Creek",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Steel bridges have been erected at Elk Creek, Winslow, Grindstone Creek, on Kelley Road across Stony Creek, at Rockville across Stony Creek, at the Simpson Ranch across Stony Creek, and at St. John.",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "page": 217,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "industry-mccomish-1918"
+   }
+  ]
+ },
+ {
+  "id": "industry-indian-dick-road",
+  "name": "Indian Dick timber access road",
+  "altNames": [
+   "Pillsbury-Indian Dick Road"
+  ],
+  "kind": "road",
+  "lon": -123.0153,
+  "lat": 39.8603,
+  "precision": "approximate",
+  "locationBasis": "OSM way 10312546 Pillsbury-Indian Dick Road",
+  "from": 1956,
+  "to": null,
+  "dateBasis": "section constructed by the 1956 report",
+  "quotes": [
+   {
+    "text": "A 9.5 mile section of the Indian Dick timber access road on … the Middle Fork of the Eel River was constructed under Forest Service contract",
+    "source": "Mendocino National Forest Annual Report 1956",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-169023"
+   }
+  ]
+ },
+ {
+  "id": "industry-willow-creek-road",
+  "name": "Willow Creek Road from near Paskenta",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.5458,
+  "lat": 39.8846,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230388 Paskenta",
+  "from": 1956,
+  "to": null,
+  "dateBasis": "road survey in the 1956 report",
+  "quotes": [
+   {
+    "text": "Willow Creek Road from near Paskenta up the south side of Thomes Creek",
+    "source": "Mendocino National Forest Annual Report 1956",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1956,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_169023",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-169023"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-black-butte-road",
+  "name": "Black Butte River access road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -123.0886,
+  "lat": 39.8238,
+  "precision": "approximate",
+  "locationBasis": "GNIS 257104 Black Butte River mouth",
+  "from": 1962,
+  "to": null,
+  "dateBasis": "surveyed under the 1962 Public Works Acceleration Program",
+  "quotes": [
+   {
+    "text": "The first 7.5 miles of the Black Butte River access road were surveyed and designed, and 5.5 miles were staked and cleared.",
+    "source": "Annual Accomplishment Report, Forest Supervisor, Mendocino National Forest, 1962",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1962,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168715",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-168715"
+   }
+  ]
+ },
+ {
+  "id": "industry-river-road",
+  "name": "River Road, Van Arsdale to Lake Pillsbury",
+  "altNames": [],
+  "kind": "road",
+  "lon": -123.1105,
+  "lat": 39.3827,
+  "precision": "approximate",
+  "locationBasis": "GNIS 236993 Van Arsdale Reservoir",
+  "from": 1955,
+  "to": null,
+  "dateBasis": "1955 road purchase agreement",
+  "quotes": [
+   {
+    "text": "This agreement involves the River Road between Van Arsdale and Lake Pillsbury, and rights-of-way over many parcels of land",
+    "source": "Annual Accomplishment Report, Forest Supervisor, Mendocino National Forest, 1964",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1964,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168335",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-168335"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-hull-mountain-road",
+  "name": "Hull Mountain road",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.9368,
+  "lat": 39.5219,
+  "precision": "approximate",
+  "locationBasis": "GNIS 261604 Hull Mountain",
+  "from": 1963,
+  "to": null,
+  "dateBasis": "reconstructed, 1963 and 1964 reports",
+  "quotes": [
+   {
+    "text": "One 6.0 mile section of the Hull Mountain road was reconstructed",
+    "source": "Annual Accomplishment Report, Forest Supervisor, Mendocino National Forest, 1963",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1963,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168109",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-168109"
+   },
+   {
+    "text": "Reconstruction was completed on the Hull Mountain Road",
+    "source": "Annual Accomplishment Report, Forest Supervisor, Mendocino National Forest, 1964",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 1964,
+    "page": null,
+    "url": "https://archive.org/details/nfsl_2_168335",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "industry-fs-168335"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "industry-red-cliff",
+  "name": "Red Cliff prospect",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -123.2369,
+  "lat": 39.9999,
+  "precision": "approximate",
+  "locationBasis": "GNIS 258047 Casoose Creek mouth; source says half a mile north of it on Hulls Creek",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "This small prospect … occurs near the base of a cliff of red chert",
+    "source": "Manganese in California (Bulletin 125)",
+    "author": null,
+    "publisher": "California Division of Mines",
+    "year": 1943,
+    "page": null,
+    "url": "https://archive.org/details/manganeseincalif00calirich",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "industry-manganese-1943"
+   }
+  ]
+ },
+ {
+  "id": "industry-manganese-king",
+  "name": "Manganese King",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -122.9736,
+  "lat": 40.196,
+  "precision": "area",
+  "locationBasis": "GNIS 264248 North Yolla Bolly Mountains; source says a short distance east of North Yolla Bolly Mountain",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "(Manganese King), consists of alternating layers of granular bementite and oxide in chalcedony.",
+    "source": "Manganese in California (Bulletin 125)",
+    "author": null,
+    "publisher": "California Division of Mines",
+    "year": 1943,
+    "page": null,
+    "url": "https://archive.org/details/manganeseincalif00calirich",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "industry-manganese-1943"
+   }
+  ]
+ },
+ {
+  "id": "industry-paskenta-mn",
+  "name": "Manganese deposits west of Paskenta",
+  "altNames": [],
+  "kind": "mine",
+  "lon": -122.5458,
+  "lat": 39.8846,
+  "precision": "area",
+  "locationBasis": "GNIS 230388 Paskenta; source says a few miles west",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "deposits near Paskenta consist of low-grade oxide, manganiferous chert, and carbonate",
+    "source": "Manganese in California (Bulletin 125)",
+    "author": null,
+    "publisher": "California Division of Mines",
+    "year": 1943,
+    "page": null,
+    "url": "https://archive.org/details/manganeseincalif00calirich",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "industry-manganese-1943"
+   }
+  ]
+ }
+]

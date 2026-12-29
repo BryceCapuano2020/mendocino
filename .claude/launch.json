@@ -1,0 +1,27 @@
+{
+ "version": "0.0.1",
+ "configurations": [
+  {
+   "name": "map",
+   "runtimeExecutable": "npm",
+   "runtimeArgs": [
+    "run",
+    "dev",
+    "--prefix",
+    "web"
+   ],
+   "port": 5199
+  },
+  {
+   "name": "site",
+   "runtimeExecutable": "npm",
+   "runtimeArgs": [
+    "run",
+    "site",
+    "--prefix",
+    "web"
+   ],
+   "port": 5198
+  }
+ ]
+}

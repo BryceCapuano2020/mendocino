@@ -1,0 +1,1811 @@
+[
+ {
+  "id": "native-round-valley-reservation",
+  "name": "Round Valley Reservation",
+  "altNames": [
+   "Nome Cult Farm",
+   "Nome Cult Reservation",
+   "Covelo Indian Community",
+   "Round Valley Indian Tribes"
+  ],
+  "kind": "reservation",
+  "lon": -123.2278,
+  "lat": 39.7796,
+  "precision": "area",
+  "locationBasis": "GNIS 234591 Round Valley",
+  "from": 1856,
+  "to": null,
+  "dateBasis": "began in 1856 as the Nome Cult Farm",
+  "quotes": [
+   {
+    "text": "“Nome Cult” comes from the Sacramento Valley Wintun’s term nome kechl or “western tribe”.",
+    "source": "Nome Cult Trail: History of the 1863 Forced Relocation",
+    "author": null,
+    "publisher": "USDA Forest Service, Mendocino National Forest",
+    "year": 1995,
+    "page": 3,
+    "url": "https://archive.org/download/CAT10821162/page/n3_w1100.jpg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "native-fs-nomecult-p3-image"
+   },
+   {
+    "text": "The Round Valley Indian Reservation began in 1856 as the Nome Cult Farm,",
+    "source": "Round Valley Indian Tribes of the Round Valley Reservation (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Round_Valley_Indian_Tribes_of_the_Round_Valley_Reservation",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-round-valley-indian-tribes-of-the-round-valley-reservation"
+   },
+   {
+    "text": "Except the Yuki, Indians came to Round Valley … by force.",
+    "source": "About Us",
+    "author": null,
+    "publisher": "Round Valley Indian Tribes",
+    "year": 2026,
+    "page": null,
+    "url": "https://rvit.org/about/about-us",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "native-rvit-about"
+   }
+  ]
+ },
+ {
+  "id": "native-nome-cult-trail",
+  "name": "Nome Cult Trail",
+  "altNames": [
+   "Konkow Trail of Tears",
+   "Concow Trail of Tears"
+  ],
+  "kind": "trail-of-removal",
+  "lon": -122.93502,
+  "lat": 39.79433,
+  "precision": "area",
+  "locationBasis": "GNIS 263454 Mendocino Pass, the trail's crossing of the Coast Range",
+  "from": 1863,
+  "to": 1863,
+  "dateBasis": "September 1863",
+  "quotes": [
+   {
+    "text": "In September 1863, 461 Indians were marched under guard from Chico to the Nome Cult Reservation , nearly 100 miles across the Sacramento Valley and rugged North Coast Ranges. Only 277 Indians completed the journey.",
+    "source": "Nome Cult Trail: History of the 1863 Forced Relocation",
+    "author": null,
+    "publisher": "USDA Forest Service, Mendocino National Forest",
+    "year": 1995,
+    "page": 3,
+    "url": "https://archive.org/download/CAT10821162/page/n3_w1100.jpg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "native-fs-nomecult-p3-image"
+   },
+   {
+    "text": "Although the path itself has disappeared, we now call this route the Nome Cult Trail. The most grueling part of the trail passed through what today is the Mendocino National Forest.",
+    "source": "Nome Cult Trail: History of the 1863 Forced Relocation",
+    "author": null,
+    "publisher": "USDA Forest Service, Mendocino National Forest",
+    "year": 1995,
+    "page": 3,
+    "url": "https://archive.org/download/CAT10821162/page/n3_w1100.jpg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "native-fs-nomecult-p3-image"
+   },
+   {
+    "text": "about 150 sick Indians were scattered along the trail for 50 miles … dying at the rate of 2 or 3 a day. They had nothing to eat … and the wild hogs were eating them up either before or after they were dead.",
+    "source": "James Short, quoted in The Nome Cult Trail, California Trail Interpretive Center",
+    "author": "James Short",
+    "publisher": "Office of Indian Affairs; quoted by California Trail Interpretive Center",
+    "year": 1863,
+    "page": null,
+    "url": "https://californiatrailcenter.org/the-nome-cult-trail/",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-catrail"
+   },
+   {
+    "text": "many of them became very sick with chills [probably malaria as well as the flu] and when the time came for us to go back to Nome-Cult they were so weak that they could scarcely walk, and many died on the trail, lying down sick and dying all the way from Chico",
+    "source": "Tom-ya-yem, letter to Lieutenant Tassin, quoted in Nome Cult Trail (Wikipedia)",
+    "author": "Tom-ya-yem",
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Nome_Cult_Trail",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-nome-cult-trail"
+   },
+   {
+    "text": "When they took the Indians to Covelo … they drove them like stock.",
+    "source": "Andrew Freeman's account, in Walter Goldschmidt, Nomlaki Ethnography",
+    "author": "Andrew Freeman",
+    "publisher": "University of California Press",
+    "year": 1951,
+    "page": 313,
+    "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "native-goldschmidt1951-p311-313-image"
+   }
+  ]
+ },
+ {
+  "id": "native-nct-newville",
+  "name": "Newville Cemetery, Nome Cult Walk stop",
+  "altNames": [],
+  "kind": "trail-of-removal",
+  "lon": -122.4858278,
+  "lat": 39.7881607,
+  "precision": "approximate",
+  "locationBasis": "OSM way 44389407 Newville Cemetery, a stop of the commemorative walk",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The walkers will be stopping in Newville Cemetery,",
+    "source": "Annual Nome Cult walk from Chico to Round Valley",
+    "author": null,
+    "publisher": "The Mendocino Voice",
+    "year": 2022,
+    "page": null,
+    "url": "https://mendovoice.com/2022/09/annual-nome-cult-walk-from-chico-to-round-valley-happening-sept-11-17/",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "native-voice22"
+   }
+  ]
+ },
+ {
+  "id": "native-nct-log-springs",
+  "name": "Log Springs",
+  "altNames": [],
+  "kind": "trail-of-removal",
+  "lon": -122.77625,
+  "lat": 39.81938,
+  "precision": "exact",
+  "locationBasis": "GNIS 262777 Log Spring",
+  "from": 1863,
+  "to": 1863,
+  "dateBasis": "On 16 September their only wagon was abandoned at Log Springs (1863)",
+  "quotes": [
+   {
+    "text": "On 16 September their only wagon was abandoned at Log Springs. The group continued on foot and many struggled to continue the trip during the ten mile ascent into the mountains to Log Cabin, now known as \"Government Camp\" camping area.",
+    "source": "Nome Cult Trail (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Nome_Cult_Trail",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-nome-cult-trail"
+   },
+   {
+    "text": "The Army abandoned a wagon there and left some marchers to die.",
+    "source": "The Mendocino National Forest and the “California Trail of Tears”",
+    "author": "CalWild",
+    "publisher": "CalWild",
+    "year": 2022,
+    "page": null,
+    "url": "https://www.calwild.org/the-mendocino-national-forest-and-the-california-trail-of-tears/",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "native-calwild"
+   }
+  ]
+ },
+ {
+  "id": "native-nct-government-camp",
+  "name": "Government Camp",
+  "altNames": [
+   "Log Cabin"
+  ],
+  "kind": "trail-of-removal",
+  "lon": -122.934705,
+  "lat": 39.8614278,
+  "precision": "approximate",
+  "locationBasis": "OSM node 11049582309 Government Camp",
+  "from": 1863,
+  "to": 1863,
+  "dateBasis": "1863 march",
+  "quotes": [
+   {
+    "text": "The group continued on foot and many struggled to continue the trip during the ten mile ascent into the mountains to Log Cabin, now known as \"Government Camp\" camping area.",
+    "source": "Nome Cult Trail (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Nome_Cult_Trail",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-nome-cult-trail"
+   }
+  ]
+ },
+ {
+  "id": "native-nct-wells-cabin",
+  "name": "Wells Cabin, Nome Cult Walk stop",
+  "altNames": [],
+  "kind": "trail-of-removal",
+  "lon": -122.9497898,
+  "lat": 39.8375616,
+  "precision": "approximate",
+  "locationBasis": "OSM way 1190003789 Wells Cabin Campground, a stop of the commemorative walk",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Thursday, Sept. 15, Walk to Wells Cabin",
+    "source": "USDA Forest Service announcement, in Annual Nome Cult walk from Chico to Round Valley (The Mendocino Voice)",
+    "author": null,
+    "publisher": "USDA Forest Service",
+    "year": 2022,
+    "page": null,
+    "url": "https://mendovoice.com/2022/09/annual-nome-cult-walk-from-chico-to-round-valley-happening-sept-11-17/",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "native-voice22"
+   }
+  ]
+ },
+ {
+  "id": "native-nct-eel-river",
+  "name": "Eel River Station",
+  "altNames": [],
+  "kind": "village",
+  "lon": -123.0858288,
+  "lat": 39.8245664,
+  "precision": "area",
+  "locationBasis": "OSM way 1188970537 Eel River Campground, the area the source names",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "According to Round Valley Tribal officials it was also a major Yuki village site.",
+    "source": "The Mendocino National Forest and the “California Trail of Tears”",
+    "author": "CalWild",
+    "publisher": "CalWild",
+    "year": 2022,
+    "page": null,
+    "url": "https://www.calwild.org/the-mendocino-national-forest-and-the-california-trail-of-tears/",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "native-calwild"
+   }
+  ]
+ },
+ {
+  "id": "native-nct-mountain-house",
+  "name": "Mountain House",
+  "altNames": [
+   "łopôm"
+  ],
+  "kind": "trail-of-removal",
+  "lon": -122.54585,
+  "lat": 39.8846,
+  "precision": "area",
+  "locationBasis": "GNIS 230388 Paskenta; source places Mountain House west of Paskenta",
+  "from": 1863,
+  "to": 1863,
+  "dateBasis": "left behind at Mountain House by Captain Starr, 1863",
+  "quotes": [
+   {
+    "text": "They left behind 150 Maidu who were too ill from malnourishment and the hardship of the journey, with only enough food supplies for a month.",
+    "source": "Nome Cult Trail (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Nome_Cult_Trail",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-nome-cult-trail"
+   },
+   {
+    "text": "I passed over sixty sick Indians and squaws at the different watering places, who had been left at the “Mountains House” by Captain Starr, on his passage with the Indians from Sutter County to the reservation",
+    "source": "E. Steele, letter to the Commissioner of Indian Affairs, 31 October 1863, quoted in Walter Goldschmidt, Nomlaki Ethnography",
+    "author": "E. Steele",
+    "publisher": "Office of Indian Affairs",
+    "year": 1863,
+    "page": 311,
+    "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-goldschmidt1951-p311-313-image"
+   }
+  ]
+ },
+ {
+  "id": "native-mountain-house-killings",
+  "name": "Mountain House killings",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -122.54585,
+  "lat": 39.8846,
+  "precision": "area",
+  "locationBasis": "GNIS 230388 Paskenta; source places Mountain House west of Paskenta",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Another group of whites came to Mountain House … They killed many of the Indians.",
+    "source": "Andrew Freeman's account of early white contact, in Walter Goldschmidt, Nomlaki Ethnography",
+    "author": "Andrew Freeman",
+    "publisher": "University of California Press",
+    "year": 1951,
+    "page": 312,
+    "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "native-goldschmidt1951-p311-313-image"
+   }
+  ]
+ },
+ {
+  "id": "native-nome-lackee",
+  "name": "Nome Lackee Reservation",
+  "altNames": [
+   "Nomi Lackee Indian Reservation"
+  ],
+  "kind": "reservation",
+  "lon": -122.4785,
+  "lat": 39.9525,
+  "precision": "approximate",
+  "locationBasis": "California Historical Landmark 357: on Osborn Rd, 3.9 mi N of Flournoy, measured along OSM Osborn Road",
+  "from": 1854,
+  "to": 1866,
+  "dateBasis": "An Indian military post from 1854 to 1866; Goldschmidt gives abandonment in 1859–1860",
+  "quotes": [
+   {
+    "text": "the reservation was abandoned in 1859–1860.",
+    "source": "Nomlaki Ethnography",
+    "author": "Walter Goldschmidt",
+    "publisher": "University of California Press",
+    "year": 1951,
+    "page": 311,
+    "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "native-goldschmidt1951-p311-313-image"
+   },
+   {
+    "text": "The Indians moved to Round Valley in 1866.",
+    "source": "Indian Military Post, Nomi Lackee Indian Reservation (California Historical Landmark 357)",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": 1939,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/357",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "native-ohp-357"
+   }
+  ]
+ },
+ {
+  "id": "native-camp-wright",
+  "name": "Camp Wright",
+  "altNames": [
+   "Fort Wright"
+  ],
+  "kind": "other",
+  "lon": -123.24808,
+  "lat": 39.79294,
+  "precision": "area",
+  "locationBasis": "GNIS 277603 Covelo; source places the fort on the western edge of Round Valley",
+  "from": 1862,
+  "to": null,
+  "dateBasis": "established in December 1862",
+  "quotes": [
+   {
+    "text": "Fort Wright was then established in December 1862, on the western edge of the Valley.",
+    "source": "Round Valley Indian Tribes of the Round Valley Reservation (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Round_Valley_Indian_Tribes_of_the_Round_Valley_Reservation",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-round-valley-indian-tribes-of-the-round-valley-reservation"
+   },
+   {
+    "text": "Originally the soldiers were to protect the Indians from white attacks but soon, as part of the Bald Hills War, were deployed to capture Indians throughout the area and bring them to confinement on the reservation.",
+    "source": "Round Valley Indian Tribes of the Round Valley Reservation (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Round_Valley_Indian_Tribes_of_the_Round_Valley_Reservation",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-round-valley-indian-tribes-of-the-round-valley-reservation"
+   }
+  ]
+ },
+ {
+  "id": "native-asbill-massacre",
+  "name": "Asbill massacre",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -123.2278,
+  "lat": 39.7796,
+  "precision": "area",
+  "locationBasis": "GNIS 234591 Round Valley",
+  "from": 1854,
+  "to": 1854,
+  "dateBasis": "May 15, 1854",
+  "quotes": [
+   {
+    "text": "on the morning of May 15, 1854, Frank M. Asbill went up on the mountain to catch the horses, and returned to camp saying that he had discovered a valley that was perfectly round. … They saddled their horses and rode over into and through the valley and had a fight with the Indians, killing about forty of them in camp.",
+    "source": "History of Mendocino County, California",
+    "author": "Lyman L. Palmer",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 596,
+    "url": "https://archive.org/details/historyofmendoci00palm",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-palmer1880"
+   },
+   {
+    "text": "The Asbill massacre refers to the murder of 40 Yuki people in Round Valley in 1854 by a band of six White explorers from Missouri.",
+    "source": "Asbill massacre (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Asbill_massacre",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-asbill"
+   }
+  ]
+ },
+ {
+  "id": "native-round-valley-massacres",
+  "name": "Round Valley settler massacres",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -123.2278,
+  "lat": 39.7796,
+  "precision": "area",
+  "locationBasis": "GNIS 234591 Round Valley",
+  "from": 1856,
+  "to": 1859,
+  "dateBasis": "1856–1859",
+  "quotes": [
+   {
+    "text": "More than 1,000 Yuki are estimated to have been killed; many others were enslaved and only 300 survived.",
+    "source": "Round Valley Settler Massacres of 1856–1859 (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Round_Valley_Settler_Massacres_of_1856%E2%80%931859",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-yukimass"
+   },
+   {
+    "text": "The number of Indians which I suppose to have been killed by white men in this vicinity since I came here from what I have heard in this valley is about 300 or 400. I base this estimate on what parties who have been out after Indians have told me.",
+    "source": "Deposition of Lawrence Battaile, 28 February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "Lawrence Battaile",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   },
+   {
+    "text": "Within the last four months, more Indians have been killed by our people than during the century of Spanish and Mexican domination.",
+    "source": "Majority Report of the Special Joint Committee on the Mendocino War, quoted in Kimberly Johnston-Dodds, Early California Laws and Policies Related to California Indians (2002)",
+    "author": "O'Farrell, Dickinson, Maxon and Phelps",
+    "publisher": "California Legislature; excerpted by California Research Bureau",
+    "year": 1860,
+    "page": null,
+    "url": "https://tribalaffairs.ca.gov/wp-content/uploads/sites/10/2024/11/2002-Early-California-Laws-and-Policies-Related-to-California-I.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-reports1860"
+   },
+   {
+    "text": "I expressed myself very freely in regard to what I regarded indiscriminate killing of Indians",
+    "source": "Deposition of Lt. Edward Dillon, 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "Lt. Edward Dillon",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   }
+  ]
+ },
+ {
+  "id": "native-nome-cult-farm-shooting",
+  "name": "Shooting at Nome Cult Farm",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -123.2278,
+  "lat": 39.7796,
+  "precision": "area",
+  "locationBasis": "GNIS 234591 Round Valley; event at the Nome Cult Farm",
+  "from": 1858,
+  "to": 1858,
+  "dateBasis": "In November 1858",
+  "quotes": [
+   {
+    "text": "In November 1858 some settlers came to the farm and told Capt. Storms … then commenced firing on those running. We afterwards found (8) Eight dead bodies, one of the 4 or 5 who were stopped was hung",
+    "source": "Deposition of Lawrence Battaile, 28 February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "Lawrence Battaile",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   }
+  ]
+ },
+ {
+  "id": "native-eden-valley-killings",
+  "name": "Eden Valley killings",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -123.19071,
+  "lat": 39.63978,
+  "precision": "area",
+  "locationBasis": "GNIS 266684 Eden Valley",
+  "from": 1858,
+  "to": 1859,
+  "dateBasis": "Hall in Eden Valley from August 1858; killings reported spring 1859",
+  "quotes": [
+   {
+    "text": "I did not see any killed nor did I kill any of them. … I think all the squaws were killed because they refused to go further. We took one boy into the valley and the infants were put out of their misery and a girl 10 years of age was killed for stubbornness.",
+    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "H. L. Hall",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   },
+   {
+    "text": "we killed 10 or 12 of them and one woman – after the fight we found the flesh of the 2 horses in their camp, which we burned, the meat we poisoned with Strychnine",
+    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "H. L. Hall",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   },
+   {
+    "text": "my son a young man of 16 years of age informed me that Mr. Hall had been out the morning previous to my arrival there and killed 14 male Indians, in whose camp we found the remains of horses, this fact was concealed from me by Mr. Hall.",
+    "source": "Deposition of S. C. Hastings, 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "S. C. Hastings",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   },
+   {
+    "text": "some told me that the Indians in Eden Valley would kill Mr. Halls stock in Eden Valley because Hall killed the Indians their women and children this was last spring.",
+    "source": "Deposition of Lawrence Battaile, 28 February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "Lawrence Battaile",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   }
+  ]
+ },
+ {
+  "id": "native-eel-river-rangers",
+  "name": "Eel River Rangers",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -123.19071,
+  "lat": 39.63978,
+  "precision": "area",
+  "locationBasis": "GNIS 266684 Eden Valley, where the company operated",
+  "from": 1859,
+  "to": 1860,
+  "dateBasis": "July 1859 to January 1860",
+  "quotes": [
+   {
+    "text": "we formed a company with Mr. Jarboe as Captain. Jarboe told Hastings he would act as Captain. Captain Jarboe formed a company of 8 or 10 men, myself among the number, whom I think signed a roll. We then went to work against the Indians.",
+    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "H. L. Hall",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   },
+   {
+    "text": "Captain Jarboe was wounded, 10 or 12 Indian killed and 8 were taken prisoner – four women, 3 children and one man. This male Indian was court-martialed and shot.",
+    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "H. L. Hall",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   },
+   {
+    "text": "By the time the Eel River Rangers were disbanded in 1860, Jarboe and his men had killed 283 warriors, captured 292, killed countless women and children, and only suffered 5 casualties themselves in just 23 engagements.",
+    "source": "Mendocino War (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mendocino_War",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-mendocino-war"
+   }
+  ]
+ },
+ {
+  "id": "native-forks-of-eel",
+  "name": "Forks of Eel River",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -123.35281,
+  "lat": 39.71377,
+  "precision": "area",
+  "locationBasis": "GNIS 263526 mouth of Middle Fork Eel River",
+  "from": 1859,
+  "to": 1859,
+  "dateBasis": "Eel River Rangers, 1859",
+  "quotes": [
+   {
+    "text": "to the forks of Eel River where two Indians were killed by the scouting party.",
+    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "H. L. Hall",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   }
+  ]
+ },
+ {
+  "id": "native-mendocino-war",
+  "name": "Mendocino War",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -123.19071,
+  "lat": 39.63978,
+  "precision": "area",
+  "locationBasis": "GNIS 266684 Eden Valley, Round Valley district",
+  "from": 1859,
+  "to": 1860,
+  "dateBasis": "between July 1859 and January 18, 1860",
+  "quotes": [
+   {
+    "text": "In relation to the recent difficulty between the whites and Indians in Mendocino County, your committee desire to say that no war, or a necessity for a war, has existed, or at the present time does exist. We are unwilling to attempt to dignify, by the term “war” as slaughter of beings, who at least possess human form, and who make no resistance, and make no attacks, either on the person or residence of the citizen.",
+    "source": "Majority Report of the Special Joint Committee on the Mendocino War, quoted in Kimberly Johnston-Dodds, Early California Laws and Policies Related to California Indians (2002)",
+    "author": "O'Farrell, Dickinson, Maxon and Phelps",
+    "publisher": "California Legislature; excerpted by California Research Bureau",
+    "year": 1860,
+    "page": null,
+    "url": "https://tribalaffairs.ca.gov/wp-content/uploads/sites/10/2024/11/2002-Early-California-Laws-and-Policies-Related-to-California-I.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-reports1860"
+   },
+   {
+    "text": "for the mass of citizens engaged in this Indian warfare, I claim that they have acted from the strongest motives that govern human action—the defense of life and property.",
+    "source": "Minority Report of the Special Joint Committee on the Mendocino War, quoted in Kimberly Johnston-Dodds, Early California Laws and Policies Related to California Indians (2002)",
+    "author": "Joseph B. Lamar",
+    "publisher": "California Legislature; excerpted by California Research Bureau",
+    "year": 1860,
+    "page": null,
+    "url": "https://tribalaffairs.ca.gov/wp-content/uploads/sites/10/2024/11/2002-Early-California-Laws-and-Policies-Related-to-California-I.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-reports1860"
+   },
+   {
+    "text": "The Mendocino War was a conflict between the mainly Yuki tribes and white settlers in Mendocino County, California between July 1859 and January 18, 1860. It was caused by settler intrusion and slave raids on native lands and subsequent native retaliation, resulting in the deaths of hundreds of Yuki.",
+    "source": "Mendocino War (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mendocino_War",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-mendocino-war"
+   }
+  ]
+ },
+ {
+  "id": "native-long-valley-expeditions",
+  "name": "Expeditions between Round Valley and Long Valley",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -123.35281,
+  "lat": 39.71377,
+  "precision": "area",
+  "locationBasis": "GNIS 263526 Middle Fork mouth; source says only the mountains between Round Valley and Long Valley",
+  "from": 1859,
+  "to": 1860,
+  "dateBasis": "company organized in December 1859 (Frazier, deposition of 1860)",
+  "quotes": [
+   {
+    "text": "A day or two after the organization we started on our expedition across Eel River and in the mountains between Round Valley and Long Valley. We left Long Valley in the evening and traveled in the night until we saw the fire of an Indian Rancheria, which we surrounded when day was breaking and waited until near sun up before we attacked and killed 20 consisting of Bucks, Squaws and children and also took 2 squaws and one child prisoner.",
+    "source": "Deposition of William Frazier, 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "William Frazier",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   },
+   {
+    "text": "About three months ago a company was organized in the valley under my command. … I think we have killed 150 or 200 Indians.",
+    "source": "Deposition of Jackson Farley, 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "author": "Jackson Farley",
+    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "year": 1860,
+    "page": null,
+    "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
+    "rights": "public-domain",
+    "type": "archive",
+    "capture": "native-depositions1860"
+   }
+  ]
+ },
+ {
+  "id": "native-bloody-rock",
+  "name": "Bloody Rock",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.85344,
+  "lat": 39.47439,
+  "precision": "exact",
+  "locationBasis": "GNIS 257214",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "There is an interesting legend of how “Bloody Rock” received its name, which no doubt originated in this pursuit of the Indians by the settlers; and although there is nothing in history to authenticate it in any way, the story, on account of its appeal to the imagination, will probably continue to live, though the true facts of the case are forgotten.",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "page": 187,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-mccomish1918-p187-image"
+   },
+   {
+    "text": "In early days, so the story runs, on account of some unusually daring crime, the settlers started out in pursuit of the Indians. Closing in on them from all sides, they drove some twenty or thirty Indians up this gradual ascent, until they were brought to bay at the brink of the cliff. Here they were given their choice by the settlers of being shot or going over the precipice. After a little parley among themselves, the chief, with a war-whoop, leaped over the edge, and was instantly followed by the rest of his party.",
+    "source": "History of Colusa and Glenn Counties, California",
+    "author": "Charles Davis McComish and Rebecca T. Lambert",
+    "publisher": "Historic Record Company",
+    "year": 1918,
+    "page": 187,
+    "url": "https://archive.org/details/historyofcolusag00mcco",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-mccomish1918-p187-image"
+   }
+  ]
+ },
+ {
+  "id": "native-bloody-island",
+  "name": "Bloody Island",
+  "altNames": [
+   "Bo-no-po-ti",
+   "Badon-napo-ti"
+  ],
+  "kind": "conflict",
+  "lon": -122.8949954,
+  "lat": 39.1479469,
+  "precision": "exact",
+  "locationBasis": "OSM node 358807304 Bloody Island",
+  "from": 1850,
+  "to": 1850,
+  "dateBasis": "May 15, 1850",
+  "quotes": [
+   {
+    "text": "On May 15, 1850, a contingent from the 1st U.S. Dragoons, of the United States Army under Nathaniel Lyon, then still a lieutenant, and Lieutenant J. W. Davidson tried to locate Augustine's band to punish them. When they instead came upon a group of Pomo on Badon-napoti (later called Bloody Island), they killed old men, women and children.",
+    "source": "Bloody Island massacre (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Bloody_Island_massacre",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-bloody-island-massacre"
+   },
+   {
+    "text": "The National Park Service has estimated the army killed 60 of 400 Pomo; other accounts say 200 were killed.",
+    "source": "Bloody Island massacre (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Bloody_Island_massacre",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-bloody-island-massacre"
+   }
+  ]
+ },
+ {
+  "id": "native-yuki",
+  "name": "Yuki country, Round Valley",
+  "altNames": [
+   "Ukomno’m"
+  ],
+  "kind": "other",
+  "lon": -123.2278,
+  "lat": 39.7796,
+  "precision": "area",
+  "locationBasis": "GNIS 234591",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Yuki territory may be described as all the land lying in the drainage of Eel River above the North Fork, except for a stretch on South Eel River where the allied Huchnom were situated.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 161,
+    "url": "https://archive.org/download/handbookofindian00kroe_0/page/n210_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p161-image"
+   },
+   {
+    "text": "Round Valley has been the heart of the Yuki territory “since time began”.",
+    "source": "About Us",
+    "author": null,
+    "publisher": "Round Valley Indian Tribes",
+    "year": 2026,
+    "page": null,
+    "url": "https://rvit.org/about/about-us",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "native-rvit-about"
+   }
+  ]
+ },
+ {
+  "id": "native-yuki-uwit",
+  "name": "U’wit and the northwestern Round Valley towns",
+  "altNames": [
+   "U’wit",
+   "Chochhanuk",
+   "Mameshishmo",
+   "Hake",
+   "Son"
+  ],
+  "kind": "village",
+  "lon": -123.2278,
+  "lat": 39.7796,
+  "precision": "area",
+  "locationBasis": "GNIS 234591; northern Round Valley west of the agency",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Community A: Northern portion of Round Valley west of the agency. Last head chief, Hunchisutak, who lived at U'wit.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 163,
+    "url": "https://archive.org/download/handbookofindian00kroe_0/page/n212_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p163-image"
+   }
+  ]
+ },
+ {
+  "id": "native-yuki-williams-valley",
+  "name": "Williams Valley villages",
+  "altNames": [
+   "Mo't-huyup",
+   "Kilikot",
+   "Lelhaksi",
+   "Nonakak",
+   "Yukuwaskal",
+   "Moyi"
+  ],
+  "kind": "village",
+  "lon": -123.1878,
+  "lat": 39.84349,
+  "precision": "area",
+  "locationBasis": "GNIS 237861",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Group B: Northern part of Round Valley east of the agency, and northeast over the hills to include Williams Valley. Last head chief, Hultalak at Pomo village.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 164,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n213_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p164-image"
+   }
+  ]
+ },
+ {
+  "id": "native-yuki-titwa",
+  "name": "Titwa, Sonkash and Molkus",
+  "altNames": [
+   "Titwa",
+   "Onaⁿs",
+   "Sonkash",
+   "Molkus"
+  ],
+  "kind": "village",
+  "lon": -123.2278,
+  "lat": 39.7796,
+  "precision": "area",
+  "locationBasis": "GNIS 234591; northeastern corner of Round Valley",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Group C: Northeastern corner of Round Valley and eastward to Middle Eel River. Last head chief, Sinchichmopse of Titwa.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 164,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n213_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p164-image"
+   }
+  ]
+ },
+ {
+  "id": "native-yuki-eden-valley",
+  "name": "Witukomno’m, Eden Valley",
+  "altNames": [
+   "Witukomno’m"
+  ],
+  "kind": "village",
+  "lon": -123.19071,
+  "lat": 39.63978,
+  "precision": "area",
+  "locationBasis": "GNIS 266684",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Witukomno'm is not only the name of the entire group in and around Eden Valley, but of the people of a village near its head.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 165,
+    "url": "https://archive.org/download/handbookofindian00kroe_0/page/n214_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p165-image"
+   }
+  ]
+ },
+ {
+  "id": "native-yuki-poormans-valley",
+  "name": "Ukachimno’m, Poorman's Valley",
+  "altNames": [
+   "Ukachimno’m"
+  ],
+  "kind": "village",
+  "lon": -123.16336,
+  "lat": 39.8271,
+  "precision": "area",
+  "locationBasis": "GNIS 230934",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Ukachimno'm, in Poorman's Valley, northeast of Round Valley.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 165,
+    "url": "https://archive.org/download/handbookofindian00kroe_0/page/n214_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p165-image"
+   }
+  ]
+ },
+ {
+  "id": "native-yuki-gravelly-valley",
+  "name": "Onkolukomno’m, Gravelly Valley",
+  "altNames": [
+   "Onkolukomno’m",
+   "Nuichukom",
+   "Hunkalich"
+  ],
+  "kind": "village",
+  "lon": -122.9564,
+  "lat": 39.44989,
+  "precision": "area",
+  "locationBasis": "GNIS 224499",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Nuichukom as the name of this tract seems to be a Yuki translation from the English Gravelly Valley.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 166,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n215_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p166-image"
+   }
+  ]
+ },
+ {
+  "id": "native-huchnom",
+  "name": "Huchnom country, South Eel River",
+  "altNames": [
+   "Huchnom",
+   "Tatu",
+   "Redwoods"
+  ],
+  "kind": "other",
+  "lon": -123.14474,
+  "lat": 39.42461,
+  "precision": "area",
+  "locationBasis": "GNIS 268345 mouth of Tomki Creek, on the South Eel",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Huchnom territory comprises the valley of South Eel River from Hullville nearly to the mouth,",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 202,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n259_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p202-image"
+   }
+  ]
+ },
+ {
+  "id": "native-huchnom-shipomul",
+  "name": "Shipomul",
+  "altNames": [
+   "Shipomul"
+  ],
+  "kind": "village",
+  "lon": -123.3453,
+  "lat": 39.62683,
+  "precision": "approximate",
+  "locationBasis": "GNIS 234420 mouth of Outlet Creek",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Shipomul at the mouth of Outlet Creek;",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 203,
+    "url": "https://archive.org/download/handbookofindian00kroe_0/page/n260_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p203-image"
+   },
+   {
+    "text": "The Huchnom territory comprises the valley of South Eel River from Hullville nearly to the mouth,",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 202,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n259_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p202-image"
+   }
+  ]
+ },
+ {
+  "id": "native-huchnom-mot-kuyuk",
+  "name": "Mot-kuyuk",
+  "altNames": [
+   "Mot-kuyuk"
+  ],
+  "kind": "village",
+  "lon": -123.14474,
+  "lat": 39.42461,
+  "precision": "approximate",
+  "locationBasis": "GNIS 268345 mouth of Tomki Creek",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Mot-kuyuk, at the mouth of Tomki Creek;",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 203,
+    "url": "https://archive.org/download/handbookofindian00kroe_0/page/n260_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p203-image"
+   }
+  ]
+ },
+ {
+  "id": "native-huchnom-mumemel",
+  "name": "Mumemel, forks at Hullville",
+  "altNames": [
+   "Mumemel"
+  ],
+  "kind": "village",
+  "lon": -122.9564,
+  "lat": 39.44989,
+  "precision": "area",
+  "locationBasis": "GNIS 224499 Gravelly Valley, where Hullville stood",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Mumemel, just below the forks at Hullville, where Yuki settlements recommenced.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 203,
+    "url": "https://archive.org/download/handbookofindian00kroe_0/page/n260_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p203-image"
+   }
+  ]
+ },
+ {
+  "id": "native-wailaki-north-fork",
+  "name": "Pitch Wailaki, North Fork Eel",
+  "altNames": [
+   "Kinist'ee",
+   "Kenesti",
+   "Che-teg-gah-ahng",
+   "Ch'i'ankot"
+  ],
+  "kind": "village",
+  "lon": -123.27309,
+  "lat": 40.00405,
+  "precision": "area",
+  "locationBasis": "GNIS 271685 Hulls Creek",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "the “Pitch” or “Salt” Wailaki, with four community groups … These spoke Yuki as well as their native Wailaki,",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 151,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n198_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p151-image"
+   },
+   {
+    "text": "The Wailaki (Wintun term meaning \"north language.\") or in their own language Kinist'ee (\"the people\") lived in northwestern California, along the Eel River south of Kekawaka Creek and the North Fork Eel River in three main subdivisions:",
+    "source": "Eel River Athapaskan peoples (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Eel_River_Athapaskan_peoples",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-eel-river-athapaskan-peoples"
+   }
+  ]
+ },
+ {
+  "id": "native-lassik-soldier-basin",
+  "name": "Soldier Basin, Lassik country",
+  "altNames": [
+   "Lassik"
+  ],
+  "kind": "other",
+  "lon": -123.37393,
+  "lat": 40.20321,
+  "precision": "area",
+  "locationBasis": "GNIS 234857",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "They occupied a stretch of Eel River, from a few miles above the mouth of the South Fork not quite to Kekawaka Creek; also Dobbins Creek, an eastern affluent of the main stream, and Soldier Basin at the head of the tortuous North Fork, another eastern affluent.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 143,
+    "url": "https://archive.org/download/handbookofindian00kroe_0/page/n188_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p143-image"
+   },
+   {
+    "text": "The Lassik, inhabiting a tract that is still thorough backwoods and in early days was completely beyond the control of organized government, suffered severely at the hands of self-reliant but prejudiced settlers.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 144,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n189_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p144-image"
+   }
+  ]
+ },
+ {
+  "id": "native-nomlaki-paskenta",
+  "name": "Paskenta",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.54585,
+  "lat": 39.8846,
+  "precision": "area",
+  "locationBasis": "GNIS 230388",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Paskenta is probably named from a native settlement. The word means “under the bank.”",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 356,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n417_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p356-image"
+   },
+   {
+    "text": "The Paskenta Band of Nomlaki Indians, or in their own language Nomlāqa Bōda, is a federally recognized tribe of Nomlaki people.",
+    "source": "Paskenta Band of Nomlaki Indians (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Paskenta_Band_of_Nomlaki_Indians",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-paskenta-band-of-nomlaki-indians"
+   }
+  ]
+ },
+ {
+  "id": "native-paskenta-rancheria",
+  "name": "Paskenta Rancheria",
+  "altNames": [
+   "Nomlāqa Bōda"
+  ],
+  "kind": "reservation",
+  "lon": -122.54585,
+  "lat": 39.8846,
+  "precision": "area",
+  "locationBasis": "GNIS 230388",
+  "from": 1906,
+  "to": 1959,
+  "dateBasis": "created in 1906 and 1909; terminated 1959",
+  "quotes": [
+   {
+    "text": "The Paskenta Rancheria was created, along with other Wintu Rancherias, in 1906 and 1909. In 1920, the rancheria was 260-acres. In 1959, the rancheria was terminated under the California Rancheria Termination Act, and the lands were sold to non-Native peoples.",
+    "source": "Paskenta Band of Nomlaki Indians (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Paskenta_Band_of_Nomlaki_Indians",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-wp-paskenta-band-of-nomlaki-indians"
+   }
+  ]
+ },
+ {
+  "id": "native-nomlaki-newville",
+  "name": "Newville fight",
+  "altNames": [
+   "kolaiêl"
+  ],
+  "kind": "conflict",
+  "lon": -122.52834,
+  "lat": 39.79099,
+  "precision": "area",
+  "locationBasis": "GNIS 1659225",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Indians had come all the way from Colusa. They killed all those whites.",
+    "source": "Andrew Freeman's account, in Walter Goldschmidt, Nomlaki Ethnography",
+    "author": "Andrew Freeman",
+    "publisher": "University of California Press",
+    "year": 1951,
+    "page": 312,
+    "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "native-goldschmidt1951"
+   }
+  ]
+ },
+ {
+  "id": "native-nomlaki-newville-village",
+  "name": "Kolaiel, Newville",
+  "altNames": [
+   "kolaiêl",
+   "sunsunu"
+  ],
+  "kind": "village",
+  "lon": -122.52834,
+  "lat": 39.79099,
+  "precision": "area",
+  "locationBasis": "GNIS 1659225",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "sunsunu (sunu, bird's nest) … Newville, kolaiêl",
+    "source": "Nomlaki Ethnography",
+    "author": "Walter Goldschmidt",
+    "publisher": "University of California Press",
+    "year": 1951,
+    "page": 320,
+    "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "native-goldschmidt1951-p320-image"
+   }
+  ]
+ },
+ {
+  "id": "native-nomlaki-grindstone",
+  "name": "Grindstone Rancheria",
+  "altNames": [],
+  "kind": "reservation",
+  "lon": -122.51806,
+  "lat": 39.67194,
+  "precision": "approximate",
+  "locationBasis": "Wikipedia coordinates for Grindstone Rancheria",
+  "from": 1907,
+  "to": null,
+  "dateBasis": "founded in 1907",
+  "quotes": [
+   {
+    "text": "It was founded in 1907",
+    "source": "Grindstone Indian Rancheria of Wintun-Wailaki Indians (Wikipedia)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Grindstone_Indian_Rancheria_of_Wintun-Wailaki_Indians",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "native-grindstone"
+   },
+   {
+    "text": "(at the confluence of Grindstone and Stony creeks)",
+    "source": "Nomlaki Ethnography",
+    "author": "Walter Goldschmidt",
+    "publisher": "University of California Press",
+    "year": 1951,
+    "page": null,
+    "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "native-goldschmidt1951"
+   }
+  ]
+ },
+ {
+  "id": "native-salt-bed",
+  "name": "Stony Creek salt bed and tcee'tīdō",
+  "altNames": [
+   "tcee'tīdō"
+  ],
+  "kind": "village",
+  "lon": -122.53741,
+  "lat": 39.4301,
+  "precision": "area",
+  "locationBasis": "GNIS 232335 Salt Spring; source: about 3.5 miles north of Stonyford",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "known as Salt-spring valley about three and one-half miles north of the town of Stonyford and about a mile west of Big Stony creek.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 241,
+    "url": "https://archive.org/download/ethnogeographyp00barrgoog/page/n250_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-barrett1908-p241-image"
+   },
+   {
+    "text": "tcee'tīdō, at a point about three and one-half miles north of the town of Stonyford and a mile west of Big Stony creek.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 245,
+    "url": "https://archive.org/download/ethnogeographyp00barrgoog/page/n254_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-barrett1908-p245-image"
+   }
+  ]
+ },
+ {
+  "id": "native-stony-creek-pomo",
+  "name": "Northeastern Pomo villages, Big Stony Creek",
+  "altNames": [
+   "Salt Pomo",
+   "Northeastern Pomo",
+   "kakōska'l",
+   "ta'taca",
+   "kata'kta",
+   "dūhūltamtī'wa",
+   "mihiltamtī'wa",
+   "baka'mtatī"
+  ],
+  "kind": "village",
+  "lon": -122.54417,
+  "lat": 39.37517,
+  "precision": "area",
+  "locationBasis": "GNIS 1659881 Stonyford",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "In every sense within the interior valley, in outlook as well as in drainage of their soil, were a separate body of Pomo on Stony Creek. They were few and their territory was small, covering only the headwaters of the main course of their stream above its junction with the Little Stony.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 224,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n281_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p224-image"
+   },
+   {
+    "text": "baka'mtatī … At the time of the coming of white settlers this was one of the largest villages in this valley.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 245,
+    "url": "https://archive.org/download/ethnogeographyp00barrgoog/page/n254_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-barrett1908-p245-image"
+   }
+  ]
+ },
+ {
+  "id": "native-stonyford-rancheria",
+  "name": "Stonyford Rancheria",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.54417,
+  "lat": 39.37517,
+  "precision": "area",
+  "locationBasis": "GNIS 1659881 Stonyford; source: about 2.5 miles west of town",
+  "from": 1908,
+  "to": null,
+  "dateBasis": "inhabited when Barrett published, 1908",
+  "quotes": [
+   {
+    "text": "This is the only village inhabited by people speaking the Northeastern Pomo dialect.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 244,
+    "url": "https://archive.org/download/ethnogeographyp00barrgoog/page/n253_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-barrett1908-p244-image"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "native-salt-trail",
+  "name": "Salt trail, Potter Valley to Stony Creek",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.75204,
+  "lat": 39.38333,
+  "precision": "area",
+  "locationBasis": "GNIS 267322 Snow Mountain, where the source says the trail divided",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "There were regular trails to this salt-bed from Potter valley, from Upper Lake valley, and from Round valley, as well as from the Sacramento valley.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 244,
+    "url": "https://archive.org/download/ethnogeographyp00barrgoog/page/n253_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-barrett1908-p244-image"
+   },
+   {
+    "text": "The trail from Potter valley, according to one informant, ran over Big Horse mountain and thence across Rice fork of South Eel river to Snow mountain, where it divided.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 244,
+    "url": "https://archive.org/download/ethnogeographyp00barrgoog/page/n253_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-barrett1908-p244-image"
+   }
+  ]
+ },
+ {
+  "id": "native-stony-creek-war",
+  "name": "Cortina Valley and Little Stony Creek feuds",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -122.54417,
+  "lat": 39.37517,
+  "precision": "area",
+  "locationBasis": "GNIS 1659881 Stonyford",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Cortina Valley people fought the northeastern Pomo, with whom the neighboring Wintun of Little Stony Creek were probably allied.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 356,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n417_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p356-image"
+   }
+  ]
+ },
+ {
+  "id": "native-potter-valley",
+  "name": "Potter Valley villages",
+  "altNames": [
+   "se'dam",
+   "cane'l",
+   "po'mo",
+   "Ukumnano’m"
+  ],
+  "kind": "village",
+  "lon": -123.10026,
+  "lat": 39.2719,
+  "precision": "area",
+  "locationBasis": "GNIS 265006 Potter Valley",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "se'dam, on the east bank of Russian river just east of the town of Centerville. This is the site of one of the largest of the old villages in Potter valley.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 141,
+    "url": "https://archive.org/download/ethnogeographyp00barrgoog/page/n152_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-barrett1908-p141-image"
+   },
+   {
+    "text": "The Huchnom were friendly with the Pomo. The Ukumnano'm at the head of Potter Valley, for instance, observed no line of demarcation between themselves and the Pomo villages below them.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 203,
+    "url": "https://archive.org/download/handbookofindian00kroe_0/page/n260_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p203-image"
+   }
+  ]
+ },
+ {
+  "id": "native-upper-lake-kabemato",
+  "name": "kabēmatō'lil",
+  "altNames": [
+   "kabēmatō'lil"
+  ],
+  "kind": "village",
+  "lon": -122.91056,
+  "lat": 39.16462,
+  "precision": "area",
+  "locationBasis": "GNIS 236896 Upper Lake; source: about 2 miles north of town",
+  "from": 1908,
+  "to": null,
+  "dateBasis": "inhabited when Barrett published, 1908",
+  "quotes": [
+   {
+    "text": "west bank of Middle creek about two miles north of the town of Upper lake. This village, the largest of the villages of this dialect, consists of twenty-four houses and about one-hundred inhabitants, and is located on land belonging to the Indians themselves.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 186,
+    "url": "https://archive.org/download/ethnogeographyp00barrgoog/page/n195_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-barrett1908-p186-image"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "native-lolsel",
+  "name": "Lol-sel, Long Valley (Lake County)",
+  "altNames": [
+   "Lol-sel"
+  ],
+  "kind": "village",
+  "lon": -122.57941,
+  "lat": 39.04821,
+  "precision": "area",
+  "locationBasis": "GNIS 227615",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Lol-sel, the “tobacco people” of Long Valley east of Clear Lake.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 356,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n417_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p356-image"
+   },
+   {
+    "text": "Another feud prevailed between the Lol-sel of Long Valley and the Chenpo-sel of middle Cache Creek.",
+    "source": "Handbook of the Indians of California, BAE Bulletin 78",
+    "author": "A. L. Kroeber",
+    "publisher": "Smithsonian Institution",
+    "year": 1925,
+    "page": 356,
+    "url": "https://archive.org/download/bwb_S0-DFE-400/page/n417_w1100.jpg",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "native-kroeber1925-p356-image"
+   }
+  ]
+ },
+ {
+  "id": "native-yolla-bolly-refuge",
+  "name": "Yolla Bolly Mountain refuge",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.85433,
+  "lat": 40.03641,
+  "precision": "area",
+  "locationBasis": "GNIS 1654965 South Yolla Bolly Mountains; source names only Yolla Bolly Mountain, GNIS has North and South",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "he went up to Yolla Bolly Mountain with about six hundred others",
+    "source": "Andrew Freeman on his grandfather, in Walter Goldschmidt, Nomlaki Ethnography",
+    "author": "Andrew Freeman",
+    "publisher": "University of California Press",
+    "year": 1951,
+    "page": 312,
+    "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "native-goldschmidt1951-p311-313-image"
+   }
+  ]
+ }
+]

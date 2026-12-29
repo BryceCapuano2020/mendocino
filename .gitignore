@@ -1,0 +1,7 @@
+node_modules/
+.venv/
+raw/
+sources/
+web/dist/
+scripts/fonts/node_modules/
+.DS_Store
