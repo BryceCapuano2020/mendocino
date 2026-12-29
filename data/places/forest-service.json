@@ -79,7 +79,7 @@
  },
  {
   "id": "forest-service-alder-springs-hq",
-  "name": "Forest Supervisor's summer headquarters, Alder Springs",
+  "name": "Alder Springs headquarters",
   "altNames": [],
   "kind": "ranger-station",
   "lon": -122.7256,
@@ -569,7 +569,7 @@
   "quotes": [
    {
     "text": "The area was the old Grizzly Flat Fire Station. Located off of M1 heading south from Eel River towards Lake Pillsbury.",
-    "source": "Recreation site descriptions, Enterprise Data Warehouse",
+    "source": "Enterprise Data Warehouse",
     "author": null,
     "publisher": "USDA Forest Service",
     "year": 2026,
@@ -598,7 +598,7 @@
   "quotes": [
    {
     "text": "Post Creek Lookout was built in 1934 by the Civilian Conservation Corps. This comfortable cabin accommodates up to six people, has two rooms, and measures 19x30 feet. In the back room of the cabin there is a 270-degree bank of windows that face the forest,",
-    "source": "Recreation site descriptions, Enterprise Data Warehouse",
+    "source": "Enterprise Data Warehouse",
     "author": null,
     "publisher": "USDA Forest Service",
     "year": 2026,
@@ -625,7 +625,7 @@
   "quotes": [
    {
     "text": "The rustic Pine Mountain Lookout was constructed in 1933 and used for fire detection until 1942. During World War II, the lookout served as part of an aircraft defense monitoring system that extended throughout California.",
-    "source": "Recreation site descriptions, Enterprise Data Warehouse",
+    "source": "Enterprise Data Warehouse",
     "author": null,
     "publisher": "USDA Forest Service",
     "year": 2026,
@@ -879,7 +879,7 @@
  },
  {
   "id": "forest-service-ball-rock",
-  "name": "Ball Rock secondary lookout",
+  "name": "Ball Rock lookout",
   "altNames": [],
   "kind": "lookout",
   "lon": -122.7381,
@@ -1083,7 +1083,7 @@
  },
  {
   "id": "forest-service-middle-creek-ccc",
-  "name": "Middle Creek Camp (F-34), CCC Company 997",
+  "name": "Camp F-34",
   "altNames": [
    "Camp Middle Creek"
   ],
@@ -1113,7 +1113,7 @@
  },
  {
   "id": "forest-service-deer-valley-ccc",
-  "name": "Deer Valley CCC camp",
+  "name": "Deer Valley CCC",
   "altNames": [],
   "kind": "ccc-camp",
   "lon": -122.8842,
@@ -1169,7 +1169,7 @@
  },
  {
   "id": "forest-service-elk-mountain-line",
-  "name": "Telephone line, Middle Creek up Elk Mountain",
+  "name": "Telephone line",
   "altNames": [],
   "kind": "other",
   "lon": -122.9363,
@@ -1197,7 +1197,7 @@
  },
  {
   "id": "forest-service-grindstone-range",
-  "name": "Grindstone Canyon brush-to-grass range",
+  "name": "Grindstone Canyon range",
   "altNames": [],
   "kind": "other",
   "lon": -122.7135,
@@ -1251,7 +1251,7 @@
  },
  {
   "id": "forest-service-plaskett-ponds",
-  "name": "Plaskett Meadows trout-rearing ponds",
+  "name": "Plaskett Meadows ponds",
   "altNames": [],
   "kind": "lake",
   "lon": -122.8428,
@@ -1278,7 +1278,7 @@
  },
  {
   "id": "forest-service-summer-homes",
-  "name": "Forest summer home tracts, Plaskett Meadows",
+  "name": "Plaskett Meadows homes",
   "altNames": [],
   "kind": "resort",
   "lon": -122.846,
@@ -1360,7 +1360,7 @@
  },
  {
   "id": "forest-service-northfork-trail",
-  "name": "Northfork Trail through Hell Hole Canyon",
+  "name": "Northfork Trail",
   "altNames": [
    "Hell Hole Canyon Trail"
   ],
@@ -1457,7 +1457,7 @@
  },
  {
   "id": "forest-service-elk-mountain-check",
-  "name": "Elk Mountain insect check area",
+  "name": "Elk Mountain",
   "altNames": [],
   "kind": "other",
   "lon": -122.9363,
@@ -1524,9 +1524,9 @@
   "quotes": [
    {
     "text": "Indian Valley 4-H Club planted 400 ponderosa pine April 1962 restoring 1 1/2 acres to active timber production.",
-    "source": "OpenStreetMap node 3585030197, Letts Plantation",
+    "source": "OpenStreetMap",
     "author": null,
-    "publisher": "OpenStreetMap contributors",
+    "publisher": null,
     "year": 2026,
     "page": null,
     "url": "https://www.openstreetmap.org/node/3585030197",
@@ -1563,7 +1563,7 @@
    },
    {
     "text": "Located next to Gravelly Valley airstrip.",
-    "source": "Recreation site descriptions, Enterprise Data Warehouse",
+    "source": "Enterprise Data Warehouse",
     "author": null,
     "publisher": "USDA Forest Service",
     "year": 2026,

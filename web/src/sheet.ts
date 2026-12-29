@@ -31,7 +31,7 @@ export function placeSheet(place: Place, all: Place[], choose: (p: Place) => voi
     rows([
       ["Years", span(place)],
       ["Position", `${place.lat.toFixed(4)}, ${place.lon.toFixed(4)}`],
-      [place.precision === "exact" ? "Located by" : place.precision === "area" ? "General area" : "Approximate", place.locationBasis],
+      [place.precision === "exact" ? "Exact" : place.precision === "area" ? "General area" : "Approximate", place.locationBasis],
       ["Subject", place.subjects.map((s) => SUBJECTS.find((x) => x.id === s)?.label ?? s).join(", ")],
     ]),
     h("div", { className: "quotes", style: `--subject:${ink}` }, ...quotes.map(quote)),
@@ -41,7 +41,7 @@ export function placeSheet(place: Place, all: Place[], choose: (p: Place) => voi
 }
 
 export function listSheet(places: Place[], choose: (p: Place) => void, close: () => void): Node[] {
-  return shell(`${places.length} places`, "At this spot", close,
+  return shell(`${places.length} places`, "Nearby", close,
     h("ul", { className: "list" }, ...places.map((p) => h("li", {}, placeButton(p, choose, span(p)))))).filter((n): n is Node => n !== null);
 }
 
@@ -50,9 +50,12 @@ export function featureSheet(title: string, over: string, list: Row[], close: ()
 }
 
 export function groundSheet(ground: Ground, at: string, close: () => void): Node[] {
-  const { rows: list, links } = rules(ground);
-  return shell(verdict(ground), ownerOf(ground), close,
+  const { rows: list, quotes, links } = rules(ground);
+  const status = verdict(ground);
+  if (!status) return shell(ownerOf(ground), "", close).filter((n): n is Node => n !== null);
+  return shell(status, ownerOf(ground), close,
     rows([...list, ["Position", at]]),
+    quotes.length ? h("div", { className: "quotes", style: "--subject:#2a5c38" }, ...quotes.map((q) => h("figure", {}, h("blockquote", {}, `“${q.text}”`), h("figcaption", {}, h("a", { href: q.url, target: "_blank", rel: "noopener" }, q.source))))) : null,
     ...links.map(([label, url]) => h("p", { className: "official" }, h("a", { href: url, target: "_blank", rel: "noopener" }, label))),
   ).filter((n): n is Node => n !== null);
 }

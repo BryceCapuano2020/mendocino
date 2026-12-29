@@ -1,65 +1,53 @@
-import type { Row } from "./sheet.ts";
-
-const MENDOCINO = "https://www.fs.usda.gov/r05/mendocino/recreation/dispersed-camping";
-const ALERTS = "https://www.fs.usda.gov/r05/mendocino/alerts";
-const BLM = "https://www.blm.gov/programs/recreation/recreation-activities/california";
-export const CHECKED = "Dec 29, 2026";
-
 export const LAND = [
   { id: "nfs", label: "Forest Service", color: "#7fa66f" },
   { id: "blm", label: "BLM", color: "#e3b84f" },
   { id: "tribal", label: "Tribal", color: "#c58a72" },
   { id: "state", label: "State", color: "#7f9fc4" },
-  { id: "federal", label: "Dams and reservoirs", color: "#9a8bb5" },
-  { id: "local", label: "County or city", color: "#b9b2a4" },
-  { id: "private", label: "Private or unknown", color: "#fffaf0" },
-  { id: "check", label: "Records disagree", color: "#e58f8f" },
+  { id: "federal", label: "Federal", color: "#9a8bb5" },
+  { id: "local", label: "Local", color: "#b9b2a4" },
+  { id: "private", label: "Private", color: "#fffaf0" },
+  { id: "check", label: "Unclear", color: "#e58f8f" },
 ];
 
 export type Ground = { kind: string; name?: string; nearSite: boolean };
+export type Rules = { rows: [string, string][]; quotes: { text: string; source: string; url: string }[]; links: [string, string][] };
 
-export const ownerOf = (ground: Ground) => ground.name ?? LAND.find((l) => l.id === ground.kind)?.label ?? "Unknown";
+const isMendocino = ({ kind, name }: Ground) => kind === "nfs" && !!name?.includes("Mendocino");
 
-export function verdict({ kind, name, nearSite }: Ground): string {
-  if (kind === "nfs" && name?.includes("Mendocino")) return nearSite ? "No dispersed camping here" : "Dispersed camping allowed, with limits";
-  if (kind === "nfs") return "Ask this forest";
-  if (kind === "blm") return "Usually allowed, unless posted closed";
-  if (kind === "private") return "Owner's permission needed";
-  if (kind === "tribal") return "Tribe's permission needed";
-  if (kind === "check") return "Ask the ranger station first";
-  return "Ask the agency first";
+export const ownerOf = (ground: Ground) => ground.name ?? LAND.find((l) => l.id === ground.kind)?.label ?? "Unclear";
+
+export function verdict(ground: Ground): string {
+  if (isMendocino(ground)) return ground.nearSite ? "No camping" : "Camping allowed";
+  if (ground.kind === "blm") return "Camping allowed";
+  return "";
 }
 
-export function rules({ kind, name, nearSite }: Ground): { rows: Row[]; links: [string, string][] } {
-  if (kind === "nfs" && name?.includes("Mendocino")) {
+const BLM = "https://www.blm.gov/programs/recreation/recreation-activities/california";
+
+export function rules(ground: Ground): Rules {
+  if (isMendocino(ground)) {
     return {
-      rows: [
-        [nearSite ? "Reason" : "Not allowed", "Within 1 mile of a campground, picnic area or trailhead"],
-        ["Longest stay", "14 days in any 30, and 28 days in any 12 months"],
-        ["Forest order", "08-25-16, through Oct 8, 2027"],
-        ["Ranger office", "(530) 934-3316"],
-        ["Rules checked", CHECKED],
-      ],
-      links: [["Mendocino National Forest, dispersed camping", MENDOCINO], ["Current closures and fire limits", ALERTS]],
+      rows: [["Site buffer", "1 mile"], ["Stay", "14/30 days"], ["Yearly", "28 days"], ["Order", "08-25-16"], ["Expires", "Oct 8, 2027"], ["Phone", "(530) 934-3316"], ["Checked", "Dec 29, 2026"]],
+      quotes: [],
+      links: [["Dispersed Camping", "https://www.fs.usda.gov/r05/mendocino/recreation/dispersed-camping"], ["Alerts", "https://www.fs.usda.gov/r05/mendocino/alerts"]],
     };
   }
-  if (kind === "blm") {
+  if (ground.kind === "blm") {
     return {
-      rows: [
-        ["Longest stay", "14 days in any 28, then move more than 25 miles"],
-        ["Campfire", "Free California campfire permit needed, stoves included"],
-        ["Cow Mountain", "Camp at least 300 yards from water"],
-        ["BLM Ukiah", "(707) 468-4000"],
-        ["Rules checked", CHECKED],
+      rows: [["Phone", "(707) 468-4000"], ["Checked", "Dec 29, 2026"]],
+      quotes: [
+        { text: "Dispersed camping is allowed on Public Lands in California for no more than a period of 14 days within any period of 28 consecutive days.", source: "BLM California", url: BLM },
+        { text: "Most of the remainder of public lands in California are open to dispersed camping, as long as such use does not conflict with other authorized uses or occurs in areas posted \"closed to camping,\" or in some way adversely affects wildlife species or natural resources.", source: "BLM California", url: BLM },
+        { text: "All campfires and gas stove fires on public lands in California require a California Camp Fire permit", source: "BLM California", url: BLM },
       ],
-      links: [["BLM California, dispersed camping", BLM]],
+      links: [],
     };
   }
-  return { rows: [], links: [] };
+  return { rows: [], quotes: [], links: [] };
 }
 
 export const SEVERITY = [
-  { label: "Unburned or low", color: "#9eb284" },
+  { label: "Unburned/low", color: "#9eb284" },
   { label: "Low", color: "#f2cd60" },
   { label: "Moderate", color: "#e27c2c" },
   { label: "High", color: "#801616" },

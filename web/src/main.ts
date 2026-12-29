@@ -32,7 +32,7 @@ const map = new maplibre.Map({
 });
 map.addControl(new maplibre.ScaleControl({ unit: "imperial", maxWidth: 160 }), "bottom-left");
 map.addControl(new maplibre.NavigationControl({ visualizePitch: true }), "top-right");
-map.addControl(new maplibre.AttributionControl({ compact: false, customAttribution: "© OpenStreetMap contributors, USDA Forest Service, USGS 3DEP, NLCD, BLM, CAL FIRE" }), "bottom-right");
+map.addControl(new maplibre.AttributionControl({ compact: false, customAttribution: "© OpenStreetMap contributors, USDA Forest Service, USGS 3DEP, NLCD, BLM, CAL FIRE, MTBS" }), "bottom-right");
 drawNeatline(map, el<SVGSVGElement>("neatline"));
 drawPlaceIcons(map);
 
@@ -94,7 +94,7 @@ function refreshIndex(): void {
   const bounds = map.getBounds();
   const found = query ? search(places, query) : visible().filter((p) => bounds.contains([p.lon, p.lat]));
   el("index").replaceChildren(
-    h("h3", {}, query ? "Found" : "On this map", h("small", {}, String(found.length))),
+    h("h3", {}, query ? "Found" : "In view", h("small", {}, String(found.length))),
     h("ul", { className: "list" }, ...found.slice(0, 400).map((p) => h("li", {}, placeButton(p, choose, span(p))))));
 }
 
@@ -122,13 +122,13 @@ function choose(place: Place): void {
 }
 
 const ROAD_CLASS: Record<string, string> = { highway: "Highway", paved: "Paved road", gravel: "Gravel road", dirt: "Dirt road", track: "Track" };
-const ORIGIN: Record<string, string> = { osm: "OpenStreetMap", usfs: "Forest Service", blm: "BLM", both: "OpenStreetMap and Forest Service" };
+const ORIGIN: Record<string, string> = { osm: "OSM", usfs: "USFS", blm: "BLM", both: "OSM, USFS" };
 
 function describe(f: MapGeoJSONFeature, ground: Ground | null): Node[] {
   const p = f.properties;
   const title = p.name ?? p.ref ?? "Unnamed";
   const shared: Row[] = [["Land", ground && ownerOf(ground)], ["Camping", ground && verdict(ground)], ["Source", ORIGIN[p.src] ?? p.src]];
-  if (f.sourceLayer === "road") return featureSheet(title, ROAD_CLASS[p.cls] ?? "Road", [["Number", p.ref], ["Surface", String(p.surface ?? "").replaceAll("_", " ").replace(/native|ground|earth/, "dirt")], ["Motor vehicle map", vehicles(p.veh)], ["Open", p.veh === "closed" ? "" : season(p.season)], ...shared], close);
+  if (f.sourceLayer === "road") return featureSheet(title, ROAD_CLASS[p.cls] ?? "Road", [["Number", p.ref], ["Surface", String(p.surface ?? "").replaceAll("_", " ").replace(/native|ground|earth/, "dirt")], ["Vehicles", vehicles(p.veh)], ["Open", p.veh === "closed" ? "" : season(p.season)], ...shared], close);
   if (f.sourceLayer === "trail") return featureSheet(title, "Trail", [["Number", p.ref], ["Use", p.use?.replaceAll(",", ", ")], ...shared], close);
   return featureSheet(title, "Fire", [["Year", p.year], ["Acres", p.acres && Number(p.acres).toLocaleString("en-US")], ["Cause", p.cause]], close);
 }
@@ -172,7 +172,7 @@ const key = (items: { label: string; color: string }[]) => h("p", { className: "
 function buildGround(): void {
   const land = h("input", { type: "checkbox", checked: hash.has("land"), onchange: () => showLand(land.checked) });
   const landKey = key(LAND);
-  landKey.append(h("span", { className: "hatch" }, "No dispersed camping, within 1 mile of a developed site"));
+  landKey.append(h("span", { className: "hatch" }, "No camping"));
   const showLand = (on: boolean) => {
     landOn = on;
     landKey.hidden = !on;
@@ -181,7 +181,7 @@ function buildGround(): void {
     remember("land", on ? "1" : null);
   };
   const burn = h("select", { ariaLabel: "Burn severity", onchange: () => showBurn(burn.value) },
-    h("option", { value: "" }, "Off"), h("option", { value: "latest" }, "Latest burn, 1984 to 2024"),
+    h("option", { value: "" }, "Off"), h("option", { value: "latest" }, "Latest"),
     ...[...burns].reverse().map((b) => h("option", { value: String(b.year) }, burnTitle(b))));
   const burnKey = h("div", {});
   const showBurn = (which: string) => {
@@ -196,7 +196,7 @@ function buildGround(): void {
     remember("burn", which || null);
   };
   el("ground").replaceChildren(
-    h("label", {}, land, h("span", {}, "Land ownership and camping")), landKey,
+    h("label", {}, land, h("span", {}, "Land ownership")), landKey,
     h("label", {}, h("span", {}, "Burn severity"), burn), burnKey);
   burn.value = hash.get("burn") ?? "";
   showLand(land.checked);

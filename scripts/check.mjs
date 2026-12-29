@@ -9,6 +9,22 @@ const GARBLE = /[\u00ad^~|\\]|[a-z]- [a-z]|(?<![\p{L}\p{M}\d'’])[b-hj-z](?![\p
 const words = (s) => s.split(/\s+/).filter((w) => /\w/.test(w)).length;
 const year = (y) => y === null || (Number.isInteger(y) && y >= 1500 && y <= 2026);
 
+const plain = (s) => s.normalize("NFD").replace(/[\u0300-\u036f'’]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+const official = new Set();
+for (const file of readdirSync("raw/base").filter((f) => /^(gnis_|usfs_recsite|usfs_trail)/.test(f) && f.endsWith(".geojson")))
+  for (const { properties } of JSON.parse(readFileSync(`raw/base/${file}`, "utf8")).features)
+    for (const [key, value] of Object.entries(properties)) if (/name/i.test(key) && typeof value === "string") official.add(plain(value));
+for (const { tags } of JSON.parse(readFileSync("raw/base/osm_points.json", "utf8")).elements) if (tags?.name) official.add(plain(tags.name));
+const addedWords = (name, texts) => {
+  const parts = plain(name).split(" ");
+  for (let size = parts.length; size > 0; size--)
+    for (let at = 0; at + size <= parts.length; at++) {
+      const phrase = parts.slice(at, at + size).join(" ");
+      if (official.has(phrase) || texts.some((t) => ` ${t} `.includes(` ${phrase} `))) return parts.length - size;
+    }
+  return parts.length;
+};
+
 const only = process.argv[2];
 const errors = [];
 const ids = new Set();
@@ -31,6 +47,7 @@ for (const file of readdirSync("data/places").filter((f) => f.endsWith(".json") 
     if (!p.id || ids.has(p.id)) bad("missing or repeated id");
     ids.add(p.id);
     if (!p.name) bad("no name");
+    if (addedWords(p.name ?? "", (p.quotes ?? []).flatMap((q) => [plain(q.source ?? ""), plain(q.capture ? capture(q.capture) ?? "" : "")])) > 2) bad(`name has more than two words of ours: ${p.name}`);
     if (!KINDS.has(p.kind)) bad(`unknown kind ${p.kind}`);
     if (!(p.lon >= -123.4 && p.lon <= -122.35 && p.lat >= 38.9 && p.lat <= 40.32)) bad(`outside the area ${p.lon}, ${p.lat}`);
     if (!PRECISION.has(p.precision)) bad(`precision ${p.precision}`);

@@ -8,13 +8,13 @@ const share = (year: number) => ((Math.min(Math.max(year, FIRST_YEAR), ALL_YEARS
 export function describeMap(map: OldMap): string {
   const years = map.sheets.map((s) => s.year);
   const [first, last] = [Math.min(...years), Math.max(...years)];
-  const offset = map.errorMeters ? `, off by about ${(Math.round((map.errorMeters * 3.281) / 50) * 50).toLocaleString("en-US")} ft` : "";
+  const offset = map.errorMeters ? `, ±${(Math.round((map.errorMeters * 3.281) / 50) * 50).toLocaleString("en-US")} ft` : "";
   return `${map.title}${first === last ? "" : `, ${first} to ${last}`}${offset}`;
 }
 
 export class Timeline {
   private readonly slider = h("input", { type: "range", min: String(FIRST_YEAR), max: String(ALL_YEARS), step: "1", ariaLabel: "Year" });
-  private readonly fade = h("input", { type: "range", min: "0", max: "100", value: "0", ariaLabel: "Old map strength" });
+  private readonly fade = h("input", { type: "range", min: "0", max: "100", value: "0", ariaLabel: "Map opacity" });
   private readonly year = h("output", {});
   private readonly mapName = h("a", { target: "_blank", rel: "noopener" });
   private readonly editions = h("div", { className: "editions" });

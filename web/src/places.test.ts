@@ -39,6 +39,11 @@ test("search puts name matches before quote matches and needs every word", () =>
   assert.deepEqual(search([quoted, place({})], "hull river"), []);
 });
 
+test("search finds the person speaking", () => {
+  const spoken = place({ id: "c", name: "Trail", quotes: [{ text: "words", source: "Book", author: "Andrew Freeman", publisher: null, year: null, page: null, url: "https://x", rights: "open", type: "book" }] });
+  assert.deepEqual(search([spoken], "freeman").map((p) => p.id), ["c"]);
+});
+
 test("search ignores accents and marks", () => {
   assert.equal(plain("Ukomno'm, Yūki"), "ukomno m yuki");
 });
@@ -57,5 +62,5 @@ test("open seasons read as dates", () => {
 });
 
 test("a closed road never reads as open", () => {
-  assert.deepEqual([vehicles("closed"), vehicles("all"), vehicles(undefined)], ["Closed to vehicles", "All vehicles", ""]);
+  assert.deepEqual([vehicles("closed"), vehicles("all"), vehicles(undefined)], ["Closed", "All vehicles", ""]);
 });
