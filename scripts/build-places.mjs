@@ -8,6 +8,8 @@ const EVENTS = new Set(["fire", "crash", "conflict"]);
 const read = (name) => JSON.parse(readFileSync(`${root}data/${name}.json`, "utf8"));
 const groupOf = new Map(read("same").flatMap((ids) => ids.map((id) => [id, ids[0]])));
 const cut = new Set(Object.values(read("cuts")).flat());
+const peaks = Object.entries(read("peaks")).map(([at, ft]) => ({ lon: Number(at.split(",")[0]), lat: Number(at.split(",")[1]), ft }));
+const summit = (place) => (["peak", "lookout"].includes(place.kind) ? peaks.find((p) => distance(p, place) < 0.15)?.ft : undefined);
 const merged = [];
 const RECORDS = [[/GNIS (\d+)/, "GNIS $1"], [/OSM (?:node|way|relation) (\d+)/, "OSM $1"], [/sec\. (\d+),? (T\d+N) (R\d+W)/, "$2 $3 $1"], [/Landmark (\d+)/, "CHL $1"], [/1915/, "Map 1915"], [/CAL FIRE/, "CAL FIRE"], [/NWCG/, "NWCG"], [/BLM/, "BLM"], [/PSW-GTR-188/, "PSW-GTR-188"], [/USFS|USDA|Forest Service|campground|boundary|segment/i, "USFS"], [/Wikipedia/, "Wikipedia"]];
 const record = (basis) => {
@@ -32,6 +34,7 @@ for (const file of readdirSync(`${root}data/places`).filter((f) => f.endsWith(".
     twin.quotes.push(...place.quotes.filter((q) => !said.has(plain(q.text))));
   }
 }
+for (const place of merged) place.ft = summit(place);
 merged.sort((a, b) => b.quotes.length - a.quotes.length || a.name.localeCompare(b.name));
 writeFileSync(`${root}web/public/places.json`, JSON.stringify(merged));
 writeFileSync(`${root}web/public/oldmaps.json`, (() => { try { return readFileSync(`${root}data/oldmaps.json`, "utf8"); } catch { return "[]"; } })());
