@@ -634,7 +634,7 @@
  },
  {
   "id": "trip-reports-buck-ridge",
-  "name": "Buck Ridge Trail telephone line",
+  "name": "Telephone line",
   "altNames": [],
   "kind": "trail",
   "lon": -123.0768,
@@ -1130,7 +1130,7 @@
  },
  {
   "id": "trip-reports-fh7",
-  "name": "Forest Highway 7 (Mendocino Pass Road)",
+  "name": "Forest Highway 7",
   "altNames": [
    "FH 7",
    "Alder Springs Road"
@@ -1160,7 +1160,7 @@
  },
  {
   "id": "trip-reports-m2",
-  "name": "M2 along Yolla Bolly Wilderness",
+  "name": "M2",
   "altNames": [],
   "kind": "road",
   "lon": -122.9157,
@@ -1241,7 +1241,7 @@
  },
  {
   "id": "trip-reports-paskenta-ides",
-  "name": "Paskenta to Ides Cove road (M2, M22)",
+  "name": "M22",
   "altNames": [],
   "kind": "road",
   "lon": -122.7525,
@@ -1358,7 +1358,7 @@
  },
  {
   "id": "trip-reports-m1-elk-mountain",
-  "name": "Elk Mountain Road (M1)",
+  "name": "Elk Mountain Road",
   "altNames": [],
   "kind": "road",
   "lon": -122.9378,
@@ -1397,7 +1397,7 @@
  },
  {
   "id": "trip-reports-m10-west",
-  "name": "M10 from M1 to Letts Lake",
+  "name": "M10 west",
   "altNames": [],
   "kind": "road",
   "lon": -122.8531,
@@ -1546,7 +1546,7 @@
  },
  {
   "id": "trip-reports-m10-snow",
-  "name": "M10 to Snow Mountain",
+  "name": "M10 east",
   "altNames": [
    "Fouts Springs Road"
   ],

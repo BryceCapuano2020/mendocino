@@ -52,7 +52,7 @@
  },
  {
   "id": "fires-memorials-rattlesnake-white-cross",
-  "name": "Rattlesnake Fire crosses",
+  "name": "Rattlesnake crosses",
   "altNames": [],
   "kind": "memorial",
   "lon": -122.61187,
@@ -776,7 +776,7 @@
  },
  {
   "id": "fires-memorials-chl-427",
-  "name": "Battle of Bloody Island, California Historical Landmark 427",
+  "name": "Bloody Island",
   "altNames": [],
   "kind": "landmark",
   "lon": -122.88776,
@@ -896,7 +896,7 @@
  },
  {
   "id": "fires-memorials-chl-674",
-  "name": "Round Valley, California Historical Landmark 674",
+  "name": "Round Valley",
   "altNames": [],
   "kind": "landmark",
   "lon": -123.25197,

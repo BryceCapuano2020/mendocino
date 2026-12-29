@@ -9,13 +9,18 @@ const read = (name) => JSON.parse(readFileSync(`${root}data/${name}.json`, "utf8
 const groupOf = new Map(read("same").flatMap((ids) => ids.map((id) => [id, ids[0]])));
 const cut = new Set(Object.values(read("cuts")).flat());
 const merged = [];
+const RECORDS = [[/GNIS (\d+)/, "GNIS $1"], [/OSM (?:node|way|relation) (\d+)/, "OSM $1"], [/sec\. (\d+),? (T\d+N) (R\d+W)/, "$2 $3 $1"], [/Landmark (\d+)/, "CHL $1"], [/1915/, "Map 1915"], [/CAL FIRE/, "CAL FIRE"], [/NWCG/, "NWCG"], [/BLM/, "BLM"], [/PSW-GTR-188/, "PSW-GTR-188"], [/USFS|USDA|Forest Service|campground|boundary|segment/i, "USFS"], [/Wikipedia/, "Wikipedia"]];
+const record = (basis) => {
+  const hit = RECORDS.find(([pattern]) => pattern.test(basis));
+  return hit ? basis.match(hit[0])[0].replace(hit[0], hit[1]) : "Source";
+};
 
 const ORDER = ["native", "settlers", "forest-service", "industry", "fires-memorials", "nature", "trip-reports"];
 for (const file of readdirSync(`${root}data/places`).filter((f) => f.endsWith(".json")).sort((a, b) => ORDER.indexOf(a.replace(".json", "")) - ORDER.indexOf(b.replace(".json", "")))) {
   const subject = file.replace(".json", "");
   for (const raw of JSON.parse(readFileSync(`${root}data/places/${file}`, "utf8"))) {
     if (cut.has(raw.id)) continue;
-    const place = { ...raw, altNames: raw.altNames ?? [], subjects: [subject], quotes: raw.quotes.map(({ capture, ...q }) => q) };
+    const place = { ...raw, altNames: raw.altNames ?? [], locationBasis: record(raw.locationBasis), subjects: [subject], quotes: raw.quotes.map(({ capture, ...q }) => q) };
     const twin = merged.find((p) => (groupOf.has(place.id) && groupOf.get(place.id) === groupOf.get(p.id)) || plain(p.name) === plain(place.name) && distance(p, place) < 1.5 && EVENTS.has(p.kind) === EVENTS.has(place.kind) && (p.kind === place.kind || !EVENTS.has(p.kind)));
     if (!twin) { merged.push(place); continue; }
     if (groupOf.get(place.id) === place.id) Object.assign(twin, { name: place.name, kind: place.kind, id: place.id });

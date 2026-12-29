@@ -29,14 +29,14 @@ export const LAND_LAYERS = ["land", "land-line", "nocamp", "nocamp-line"];
 export const TOGGLES: Toggle[] = [
   { id: "roads", label: "Roads", on: true, layers: ["road-case", "road-paved", "road-gravel", "road-dirt", "road-track", "road-label"] },
   { id: "closed", label: "Closed roads", on: true, layers: ["road-closed"] },
-  { id: "vehicles", label: "Motor vehicle map", on: false, layers: ["road-vehicles"] },
+  { id: "vehicles", label: "Vehicle access", on: false, layers: ["road-vehicles"] },
   { id: "trails", label: "Trails", on: true, layers: ["trail", "trail-label"] },
   { id: "contours", label: "Contours", on: true, layers: ["contour", "contour-index", "contour-label"] },
   { id: "relief", label: "Relief", on: true, layers: ["relief"] },
-  { id: "cover", label: "Tree cover, 2021", on: true, layers: ["cover"] },
+  { id: "cover", label: "Trees 2021", on: true, layers: ["cover"] },
   { id: "wilderness", label: "Wilderness", on: true, layers: ["wilderness", "wilderness-line", "wilderness-label"] },
   { id: "plss", label: "Townships", on: false, layers: ["plss", "plss-label"] },
-  { id: "sites", label: "Gates and fords", on: true, layers: ["site"] },
+  { id: "sites", label: "Gates, fords", on: true, layers: ["site"] },
   { id: "fires", label: "Fire perimeters", on: false, layers: ["fire-fill", "fire-line", "fire-label"] },
 ];
 

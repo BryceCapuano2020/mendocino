@@ -31,7 +31,7 @@
    },
    {
     "text": "The Round Valley Indian Reservation began in 1856 as the Nome Cult Farm,",
-    "source": "Round Valley Indian Tribes of the Round Valley Reservation (Wikipedia)",
+    "source": "Round Valley Indian Tribes of the Round Valley Reservation",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -97,9 +97,9 @@
    },
    {
     "text": "about 150 sick Indians were scattered along the trail for 50 miles … dying at the rate of 2 or 3 a day. They had nothing to eat … and the wild hogs were eating them up either before or after they were dead.",
-    "source": "James Short, quoted in The Nome Cult Trail, California Trail Interpretive Center",
+    "source": "The Nome Cult Trail",
     "author": "James Short",
-    "publisher": "Office of Indian Affairs; quoted by California Trail Interpretive Center",
+    "publisher": "Office of Indian Affairs; California Trail Interpretive Center",
     "year": 1863,
     "page": null,
     "url": "https://californiatrailcenter.org/the-nome-cult-trail/",
@@ -109,7 +109,7 @@
    },
    {
     "text": "many of them became very sick with chills [probably malaria as well as the flu] and when the time came for us to go back to Nome-Cult they were so weak that they could scarcely walk, and many died on the trail, lying down sick and dying all the way from Chico",
-    "source": "Tom-ya-yem, letter to Lieutenant Tassin, quoted in Nome Cult Trail (Wikipedia)",
+    "source": "Nome Cult Trail",
     "author": "Tom-ya-yem",
     "publisher": "Wikipedia",
     "year": 2026,
@@ -121,9 +121,9 @@
    },
    {
     "text": "When they took the Indians to Covelo … they drove them like stock.",
-    "source": "Andrew Freeman's account, in Walter Goldschmidt, Nomlaki Ethnography",
+    "source": "Nomlaki Ethnography",
     "author": "Andrew Freeman",
-    "publisher": "University of California Press",
+    "publisher": "Walter Goldschmidt, University of California Press",
     "year": 1951,
     "page": 313,
     "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
@@ -135,7 +135,7 @@
  },
  {
   "id": "native-nct-newville",
-  "name": "Newville Cemetery, Nome Cult Walk stop",
+  "name": "Newville Cemetery",
   "altNames": [],
   "kind": "trail-of-removal",
   "lon": -122.4858278,
@@ -175,7 +175,7 @@
   "quotes": [
    {
     "text": "On 16 September their only wagon was abandoned at Log Springs. The group continued on foot and many struggled to continue the trip during the ten mile ascent into the mountains to Log Cabin, now known as \"Government Camp\" camping area.",
-    "source": "Nome Cult Trail (Wikipedia)",
+    "source": "Nome Cult Trail",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -216,7 +216,7 @@
   "quotes": [
    {
     "text": "The group continued on foot and many struggled to continue the trip during the ten mile ascent into the mountains to Log Cabin, now known as \"Government Camp\" camping area.",
-    "source": "Nome Cult Trail (Wikipedia)",
+    "source": "Nome Cult Trail",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -230,7 +230,7 @@
  },
  {
   "id": "native-nct-wells-cabin",
-  "name": "Wells Cabin, Nome Cult Walk stop",
+  "name": "Wells Cabin",
   "altNames": [],
   "kind": "trail-of-removal",
   "lon": -122.9497898,
@@ -243,9 +243,9 @@
   "quotes": [
    {
     "text": "Thursday, Sept. 15, Walk to Wells Cabin",
-    "source": "USDA Forest Service announcement, in Annual Nome Cult walk from Chico to Round Valley (The Mendocino Voice)",
+    "source": "Annual Nome Cult walk from Chico to Round Valley",
     "author": null,
-    "publisher": "USDA Forest Service",
+    "publisher": "USDA Forest Service; The Mendocino Voice",
     "year": 2022,
     "page": null,
     "url": "https://mendovoice.com/2022/09/annual-nome-cult-walk-from-chico-to-round-valley-happening-sept-11-17/",
@@ -299,7 +299,7 @@
   "quotes": [
    {
     "text": "They left behind 150 Maidu who were too ill from malnourishment and the hardship of the journey, with only enough food supplies for a month.",
-    "source": "Nome Cult Trail (Wikipedia)",
+    "source": "Nome Cult Trail",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -311,9 +311,9 @@
    },
    {
     "text": "I passed over sixty sick Indians and squaws at the different watering places, who had been left at the “Mountains House” by Captain Starr, on his passage with the Indians from Sutter County to the reservation",
-    "source": "E. Steele, letter to the Commissioner of Indian Affairs, 31 October 1863, quoted in Walter Goldschmidt, Nomlaki Ethnography",
+    "source": "Nomlaki Ethnography",
     "author": "E. Steele",
-    "publisher": "Office of Indian Affairs",
+    "publisher": "Office of Indian Affairs; Walter Goldschmidt, 1951",
     "year": 1863,
     "page": 311,
     "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
@@ -338,9 +338,9 @@
   "quotes": [
    {
     "text": "Another group of whites came to Mountain House … They killed many of the Indians.",
-    "source": "Andrew Freeman's account of early white contact, in Walter Goldschmidt, Nomlaki Ethnography",
+    "source": "Nomlaki Ethnography",
     "author": "Andrew Freeman",
-    "publisher": "University of California Press",
+    "publisher": "Walter Goldschmidt, University of California Press",
     "year": 1951,
     "page": 312,
     "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
@@ -408,7 +408,7 @@
   "quotes": [
    {
     "text": "Fort Wright was then established in December 1862, on the western edge of the Valley.",
-    "source": "Round Valley Indian Tribes of the Round Valley Reservation (Wikipedia)",
+    "source": "Round Valley Indian Tribes of the Round Valley Reservation",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -420,7 +420,7 @@
    },
    {
     "text": "Originally the soldiers were to protect the Indians from white attacks but soon, as part of the Bald Hills War, were deployed to capture Indians throughout the area and bring them to confinement on the reservation.",
-    "source": "Round Valley Indian Tribes of the Round Valley Reservation (Wikipedia)",
+    "source": "Round Valley Indian Tribes of the Round Valley Reservation",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -459,7 +459,7 @@
    },
    {
     "text": "The Asbill massacre refers to the murder of 40 Yuki people in Round Valley in 1854 by a band of six White explorers from Missouri.",
-    "source": "Asbill massacre (Wikipedia)",
+    "source": "Asbill massacre",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -486,7 +486,7 @@
   "quotes": [
    {
     "text": "More than 1,000 Yuki are estimated to have been killed; many others were enslaved and only 300 survived.",
-    "source": "Round Valley Settler Massacres of 1856–1859 (Wikipedia)",
+    "source": "Round Valley Settler Massacres of 1856–1859",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -498,9 +498,9 @@
    },
    {
     "text": "The number of Indians which I suppose to have been killed by white men in this vicinity since I came here from what I have heard in this valley is about 300 or 400. I base this estimate on what parties who have been out after Indians have told me.",
-    "source": "Deposition of Lawrence Battaile, 28 February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of Lawrence Battaile",
     "author": "Lawrence Battaile",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -510,9 +510,9 @@
    },
    {
     "text": "Within the last four months, more Indians have been killed by our people than during the century of Spanish and Mexican domination.",
-    "source": "Majority Report of the Special Joint Committee on the Mendocino War, quoted in Kimberly Johnston-Dodds, Early California Laws and Policies Related to California Indians (2002)",
+    "source": "Majority Report of the Special Joint Committee on the Mendocino War",
     "author": "O'Farrell, Dickinson, Maxon and Phelps",
-    "publisher": "California Legislature; excerpted by California Research Bureau",
+    "publisher": "California Legislature; California Research Bureau, 2002",
     "year": 1860,
     "page": null,
     "url": "https://tribalaffairs.ca.gov/wp-content/uploads/sites/10/2024/11/2002-Early-California-Laws-and-Policies-Related-to-California-I.pdf",
@@ -522,9 +522,9 @@
    },
    {
     "text": "I expressed myself very freely in regard to what I regarded indiscriminate killing of Indians",
-    "source": "Deposition of Lt. Edward Dillon, 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of Lt. Edward Dillon",
     "author": "Lt. Edward Dillon",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -536,7 +536,7 @@
  },
  {
   "id": "native-nome-cult-farm-shooting",
-  "name": "Shooting at Nome Cult Farm",
+  "name": "Nome Cult Farm shooting",
   "altNames": [],
   "kind": "conflict",
   "lon": -123.2278,
@@ -549,9 +549,9 @@
   "quotes": [
    {
     "text": "In November 1858 some settlers came to the farm and told Capt. Storms … then commenced firing on those running. We afterwards found (8) Eight dead bodies, one of the 4 or 5 who were stopped was hung",
-    "source": "Deposition of Lawrence Battaile, 28 February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of Lawrence Battaile",
     "author": "Lawrence Battaile",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -576,9 +576,9 @@
   "quotes": [
    {
     "text": "I did not see any killed nor did I kill any of them. … I think all the squaws were killed because they refused to go further. We took one boy into the valley and the infants were put out of their misery and a girl 10 years of age was killed for stubbornness.",
-    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of H. L. Hall",
     "author": "H. L. Hall",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -588,9 +588,9 @@
    },
    {
     "text": "we killed 10 or 12 of them and one woman – after the fight we found the flesh of the 2 horses in their camp, which we burned, the meat we poisoned with Strychnine",
-    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of H. L. Hall",
     "author": "H. L. Hall",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -600,9 +600,9 @@
    },
    {
     "text": "my son a young man of 16 years of age informed me that Mr. Hall had been out the morning previous to my arrival there and killed 14 male Indians, in whose camp we found the remains of horses, this fact was concealed from me by Mr. Hall.",
-    "source": "Deposition of S. C. Hastings, 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of S. C. Hastings",
     "author": "S. C. Hastings",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -612,9 +612,9 @@
    },
    {
     "text": "some told me that the Indians in Eden Valley would kill Mr. Halls stock in Eden Valley because Hall killed the Indians their women and children this was last spring.",
-    "source": "Deposition of Lawrence Battaile, 28 February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of Lawrence Battaile",
     "author": "Lawrence Battaile",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -639,9 +639,9 @@
   "quotes": [
    {
     "text": "we formed a company with Mr. Jarboe as Captain. Jarboe told Hastings he would act as Captain. Captain Jarboe formed a company of 8 or 10 men, myself among the number, whom I think signed a roll. We then went to work against the Indians.",
-    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of H. L. Hall",
     "author": "H. L. Hall",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -651,9 +651,9 @@
    },
    {
     "text": "Captain Jarboe was wounded, 10 or 12 Indian killed and 8 were taken prisoner – four women, 3 children and one man. This male Indian was court-martialed and shot.",
-    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of H. L. Hall",
     "author": "H. L. Hall",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -663,7 +663,7 @@
    },
    {
     "text": "By the time the Eel River Rangers were disbanded in 1860, Jarboe and his men had killed 283 warriors, captured 292, killed countless women and children, and only suffered 5 casualties themselves in just 23 engagements.",
-    "source": "Mendocino War (Wikipedia)",
+    "source": "Mendocino War",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -690,9 +690,9 @@
   "quotes": [
    {
     "text": "to the forks of Eel River where two Indians were killed by the scouting party.",
-    "source": "Deposition of H. L. Hall, February 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of H. L. Hall",
     "author": "H. L. Hall",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -717,9 +717,9 @@
   "quotes": [
    {
     "text": "In relation to the recent difficulty between the whites and Indians in Mendocino County, your committee desire to say that no war, or a necessity for a war, has existed, or at the present time does exist. We are unwilling to attempt to dignify, by the term “war” as slaughter of beings, who at least possess human form, and who make no resistance, and make no attacks, either on the person or residence of the citizen.",
-    "source": "Majority Report of the Special Joint Committee on the Mendocino War, quoted in Kimberly Johnston-Dodds, Early California Laws and Policies Related to California Indians (2002)",
+    "source": "Majority Report of the Special Joint Committee on the Mendocino War",
     "author": "O'Farrell, Dickinson, Maxon and Phelps",
-    "publisher": "California Legislature; excerpted by California Research Bureau",
+    "publisher": "California Legislature; California Research Bureau, 2002",
     "year": 1860,
     "page": null,
     "url": "https://tribalaffairs.ca.gov/wp-content/uploads/sites/10/2024/11/2002-Early-California-Laws-and-Policies-Related-to-California-I.pdf",
@@ -729,9 +729,9 @@
    },
    {
     "text": "for the mass of citizens engaged in this Indian warfare, I claim that they have acted from the strongest motives that govern human action—the defense of life and property.",
-    "source": "Minority Report of the Special Joint Committee on the Mendocino War, quoted in Kimberly Johnston-Dodds, Early California Laws and Policies Related to California Indians (2002)",
+    "source": "Minority Report of the Special Joint Committee on the Mendocino War",
     "author": "Joseph B. Lamar",
-    "publisher": "California Legislature; excerpted by California Research Bureau",
+    "publisher": "California Legislature; California Research Bureau, 2002",
     "year": 1860,
     "page": null,
     "url": "https://tribalaffairs.ca.gov/wp-content/uploads/sites/10/2024/11/2002-Early-California-Laws-and-Policies-Related-to-California-I.pdf",
@@ -741,7 +741,7 @@
    },
    {
     "text": "The Mendocino War was a conflict between the mainly Yuki tribes and white settlers in Mendocino County, California between July 1859 and January 18, 1860. It was caused by settler intrusion and slave raids on native lands and subsequent native retaliation, resulting in the deaths of hundreds of Yuki.",
-    "source": "Mendocino War (Wikipedia)",
+    "source": "Mendocino War",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -755,7 +755,7 @@
  },
  {
   "id": "native-long-valley-expeditions",
-  "name": "Expeditions between Round Valley and Long Valley",
+  "name": "Long Valley expeditions",
   "altNames": [],
   "kind": "conflict",
   "lon": -123.35281,
@@ -768,9 +768,9 @@
   "quotes": [
    {
     "text": "A day or two after the organization we started on our expedition across Eel River and in the mountains between Round Valley and Long Valley. We left Long Valley in the evening and traveled in the night until we saw the fire of an Indian Rancheria, which we surrounded when day was breaking and waited until near sun up before we attacked and killed 20 consisting of Bucks, Squaws and children and also took 2 squaws and one child prisoner.",
-    "source": "Deposition of William Frazier, 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of William Frazier",
     "author": "William Frazier",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -780,9 +780,9 @@
    },
    {
     "text": "About three months ago a company was organized in the valley under my command. … I think we have killed 150 or 200 Indians.",
-    "source": "Deposition of Jackson Farley, 1860, Indian War Papers F3753, transcribed in Brendan Lindsay, Serranus Clinton Hastings in Eden and Round Valleys (2021)",
+    "source": "Deposition of Jackson Farley",
     "author": "Jackson Farley",
-    "publisher": "California State Archives; transcribed in UC Law SF white paper",
+    "publisher": "Indian War Papers, California State Archives; Brendan Lindsay, 2021",
     "year": 1860,
     "page": null,
     "url": "https://www.uclawsf.edu/wp-content/uploads/2022/01/Hastings-Legacy-Review_FINAL-1.pdf",
@@ -849,7 +849,7 @@
   "quotes": [
    {
     "text": "On May 15, 1850, a contingent from the 1st U.S. Dragoons, of the United States Army under Nathaniel Lyon, then still a lieutenant, and Lieutenant J. W. Davidson tried to locate Augustine's band to punish them. When they instead came upon a group of Pomo on Badon-napoti (later called Bloody Island), they killed old men, women and children.",
-    "source": "Bloody Island massacre (Wikipedia)",
+    "source": "Bloody Island massacre",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -861,7 +861,7 @@
    },
    {
     "text": "The National Park Service has estimated the army killed 60 of 400 Pomo; other accounts say 200 were killed.",
-    "source": "Bloody Island massacre (Wikipedia)",
+    "source": "Bloody Island massacre",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -875,7 +875,7 @@
  },
  {
   "id": "native-yuki",
-  "name": "Yuki country, Round Valley",
+  "name": "Yuki",
   "altNames": [
    "Ukomno’m"
   ],
@@ -916,7 +916,7 @@
  },
  {
   "id": "native-yuki-uwit",
-  "name": "U’wit and the northwestern Round Valley towns",
+  "name": "U’wit",
   "altNames": [
    "U’wit",
    "Chochhanuk",
@@ -983,7 +983,7 @@
  },
  {
   "id": "native-yuki-titwa",
-  "name": "Titwa, Sonkash and Molkus",
+  "name": "Titwa",
   "altNames": [
    "Titwa",
    "Onaⁿs",
@@ -1015,7 +1015,7 @@
  },
  {
   "id": "native-yuki-eden-valley",
-  "name": "Witukomno’m, Eden Valley",
+  "name": "Witukomno’m",
   "altNames": [
    "Witukomno’m"
   ],
@@ -1044,7 +1044,7 @@
  },
  {
   "id": "native-yuki-poormans-valley",
-  "name": "Ukachimno’m, Poorman's Valley",
+  "name": "Ukachimno’m",
   "altNames": [
    "Ukachimno’m"
   ],
@@ -1073,7 +1073,7 @@
  },
  {
   "id": "native-yuki-gravelly-valley",
-  "name": "Onkolukomno’m, Gravelly Valley",
+  "name": "Onkolukomno’m",
   "altNames": [
    "Onkolukomno’m",
    "Nuichukom",
@@ -1104,7 +1104,7 @@
  },
  {
   "id": "native-huchnom",
-  "name": "Huchnom country, South Eel River",
+  "name": "Huchnom",
   "altNames": [
    "Huchnom",
    "Tatu",
@@ -1205,7 +1205,7 @@
  },
  {
   "id": "native-huchnom-mumemel",
-  "name": "Mumemel, forks at Hullville",
+  "name": "Mumemel",
   "altNames": [
    "Mumemel"
   ],
@@ -1264,7 +1264,7 @@
    },
    {
     "text": "The Wailaki (Wintun term meaning \"north language.\") or in their own language Kinist'ee (\"the people\") lived in northwestern California, along the Eel River south of Kekawaka Creek and the North Fork Eel River in three main subdivisions:",
-    "source": "Eel River Athapaskan peoples (Wikipedia)",
+    "source": "Eel River Athapaskan peoples",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -1278,7 +1278,7 @@
  },
  {
   "id": "native-lassik-soldier-basin",
-  "name": "Soldier Basin, Lassik country",
+  "name": "Lassik",
   "altNames": [
    "Lassik"
   ],
@@ -1344,7 +1344,7 @@
    },
    {
     "text": "The Paskenta Band of Nomlaki Indians, or in their own language Nomlāqa Bōda, is a federally recognized tribe of Nomlaki people.",
-    "source": "Paskenta Band of Nomlaki Indians (Wikipedia)",
+    "source": "Paskenta Band of Nomlaki Indians",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -1373,7 +1373,7 @@
   "quotes": [
    {
     "text": "The Paskenta Rancheria was created, along with other Wintu Rancherias, in 1906 and 1909. In 1920, the rancheria was 260-acres. In 1959, the rancheria was terminated under the California Rancheria Termination Act, and the lands were sold to non-Native peoples.",
-    "source": "Paskenta Band of Nomlaki Indians (Wikipedia)",
+    "source": "Paskenta Band of Nomlaki Indians",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -1402,9 +1402,9 @@
   "quotes": [
    {
     "text": "The Indians had come all the way from Colusa. They killed all those whites.",
-    "source": "Andrew Freeman's account, in Walter Goldschmidt, Nomlaki Ethnography",
+    "source": "Nomlaki Ethnography",
     "author": "Andrew Freeman",
-    "publisher": "University of California Press",
+    "publisher": "Walter Goldschmidt, University of California Press",
     "year": 1951,
     "page": 312,
     "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",
@@ -1459,7 +1459,7 @@
   "quotes": [
    {
     "text": "It was founded in 1907",
-    "source": "Grindstone Indian Rancheria of Wintun-Wailaki Indians (Wikipedia)",
+    "source": "Grindstone Indian Rancheria of Wintun-Wailaki Indians",
     "author": null,
     "publisher": "Wikipedia",
     "year": 2026,
@@ -1485,7 +1485,7 @@
  },
  {
   "id": "native-salt-bed",
-  "name": "Stony Creek salt bed and tcee'tīdō",
+  "name": "tcee'tīdō",
   "altNames": [
    "tcee'tīdō"
   ],
@@ -1526,7 +1526,7 @@
  },
  {
   "id": "native-stony-creek-pomo",
-  "name": "Northeastern Pomo villages, Big Stony Creek",
+  "name": "Northeastern Pomo",
   "altNames": [
    "Salt Pomo",
    "Northeastern Pomo",
@@ -1602,7 +1602,7 @@
  },
  {
   "id": "native-salt-trail",
-  "name": "Salt trail, Potter Valley to Stony Creek",
+  "name": "Salt trail",
   "altNames": [],
   "kind": "trail",
   "lon": -122.75204,
@@ -1641,7 +1641,7 @@
  },
  {
   "id": "native-stony-creek-war",
-  "name": "Cortina Valley and Little Stony Creek feuds",
+  "name": "Cortina Valley feuds",
   "altNames": [],
   "kind": "conflict",
   "lon": -122.54417,
@@ -1742,7 +1742,7 @@
  },
  {
   "id": "native-lolsel",
-  "name": "Lol-sel, Long Valley (Lake County)",
+  "name": "Lol-sel",
   "altNames": [
    "Lol-sel"
   ],
@@ -1783,7 +1783,7 @@
  },
  {
   "id": "native-yolla-bolly-refuge",
-  "name": "Yolla Bolly Mountain refuge",
+  "name": "Yolla Bolly refuge",
   "altNames": [],
   "kind": "other",
   "lon": -122.85433,
@@ -1796,9 +1796,9 @@
   "quotes": [
    {
     "text": "he went up to Yolla Bolly Mountain with about six hundred others",
-    "source": "Andrew Freeman on his grandfather, in Walter Goldschmidt, Nomlaki Ethnography",
+    "source": "Nomlaki Ethnography",
     "author": "Andrew Freeman",
-    "publisher": "University of California Press",
+    "publisher": "Walter Goldschmidt, University of California Press",
     "year": 1951,
     "page": 312,
     "url": "https://digitalassets.lib.berkeley.edu/anthpubs/ucb/text/ucp042-005.pdf",

@@ -174,7 +174,7 @@
  },
  {
   "id": "industry-glenn-chrome-belt",
-  "name": "Chrome mines near Millsaps and Newville",
+  "name": "Chrome mines",
   "altNames": [
    "Glenn County chrome mines"
   ],
@@ -270,7 +270,7 @@
  },
  {
   "id": "industry-impassable-rock-mn",
-  "name": "Impassable Rock manganese carbonate",
+  "name": "Impassable Rock manganese",
   "altNames": [],
   "kind": "mine",
   "lon": -123.1218,
@@ -324,7 +324,7 @@
  },
  {
   "id": "industry-hyphus-smelter",
-  "name": "Smelter at the mouth of Hyphels Creek",
+  "name": "Hyphels Creek smelter",
   "altNames": [
    "Stonyford copper smelter"
   ],
@@ -431,7 +431,7 @@
  },
  {
   "id": "industry-eel-jade",
-  "name": "Eel River Jade, Mina",
+  "name": "Eel River Jade",
   "altNames": [],
   "kind": "mine",
   "lon": -123.3583,
@@ -499,7 +499,7 @@
  },
  {
   "id": "industry-fouts-mill",
-  "name": "J. F. Fouts lumber-mill",
+  "name": "Fouts mill",
   "altNames": [],
   "kind": "mill",
   "lon": -122.6649,
@@ -555,7 +555,7 @@
  },
  {
   "id": "industry-newville-mill",
-  "name": "Saw-mill on the mountains west of Newville",
+  "name": "Newville mill",
   "altNames": [],
   "kind": "mill",
   "lon": -122.5283,
@@ -583,7 +583,7 @@
  },
  {
   "id": "industry-crawford-covelo",
-  "name": "Frank Crawford lumber company mill",
+  "name": "Crawford mill",
   "altNames": [
    "F.M. Crawford Lumber Company",
    "Covelo Lumber Company"
@@ -614,7 +614,7 @@
  },
  {
   "id": "industry-howard-lake-sale",
-  "name": "Howard Lake timber sale",
+  "name": "Howard Lake timber",
   "altNames": [],
   "kind": "other",
   "lon": -122.9895,
@@ -653,7 +653,7 @@
  },
  {
   "id": "industry-log-springs-sale",
-  "name": "Log Springs Ridge timber sale",
+  "name": "Log Springs Ridge timber",
   "altNames": [],
   "kind": "other",
   "lon": -122.7602,
@@ -854,7 +854,7 @@
  },
  {
   "id": "industry-dos-rios-dam",
-  "name": "Dos Rios Dam (proposed)",
+  "name": "Dos Rios Dam",
   "altNames": [],
   "kind": "dam",
   "lon": -123.3533,
@@ -893,7 +893,7 @@
  },
  {
   "id": "industry-paskenta-newville",
-  "name": "Paskenta-Newville Reservoir (proposed)",
+  "name": "Paskenta-Newville Reservoir",
   "altNames": [],
   "kind": "dam",
   "lon": -122.5458,
@@ -921,7 +921,7 @@
  },
  {
   "id": "industry-west-side-mendocino",
-  "name": "West Side and Mendocino Railway, Fruto terminus",
+  "name": "West Side and Mendocino Railway",
   "altNames": [],
   "kind": "railroad",
   "lon": -122.4499,
@@ -949,7 +949,7 @@
  },
  {
   "id": "industry-nwp-dos-rios",
-  "name": "Northwestern Pacific Railroad, Eel River Canyon at Dos Rios",
+  "name": "Northwestern Pacific Railroad",
   "altNames": [],
   "kind": "railroad",
   "lon": -123.3533,
@@ -988,7 +988,7 @@
  },
  {
   "id": "industry-mendocino-pass-fh7",
-  "name": "Mendocino Pass, Forest Highway 7",
+  "name": "Forest Highway 7",
   "altNames": [],
   "kind": "road",
   "lon": -122.935,
@@ -1039,7 +1039,7 @@
  },
  {
   "id": "industry-covelo-road",
-  "name": "Mendocino Pass Road at Covelo",
+  "name": "Mendocino Pass Road",
   "altNames": [],
   "kind": "road",
   "lon": -123.248,
@@ -1198,7 +1198,7 @@
  },
  {
   "id": "industry-elk-creek-bridges",
-  "name": "Steel bridge at Elk Creek",
+  "name": "Elk Creek bridge",
   "altNames": [],
   "kind": "bridge",
   "lon": -122.5391,
@@ -1309,7 +1309,7 @@
  },
  {
   "id": "industry-river-road",
-  "name": "River Road, Van Arsdale to Lake Pillsbury",
+  "name": "River Road",
   "altNames": [],
   "kind": "road",
   "lon": -123.1105,
@@ -1431,7 +1431,7 @@
  },
  {
   "id": "industry-paskenta-mn",
-  "name": "Manganese deposits west of Paskenta",
+  "name": "Paskenta manganese",
   "altNames": [],
   "kind": "mine",
   "lon": -122.5458,

@@ -59,7 +59,7 @@ export function search(places: Place[], query: string): Place[] {
   const scored: [number, Place][] = [];
   for (const place of places) {
     const name = plain([place.name, ...place.altNames].join(" "));
-    const body = plain(place.quotes.map((q) => `${q.text} ${q.source}`).join(" "));
+    const body = plain(place.quotes.map((q) => `${q.text} ${q.source} ${q.author ?? ""}`).join(" "));
     if (!terms.every((t) => name.includes(t) || body.includes(t))) continue;
     const inName = terms.filter((t) => name.includes(t)).length;
     scored.push([inName * 100 + (name.startsWith(terms[0]) ? 50 : 0) + Math.min(place.quotes.length, 20), place]);
@@ -102,5 +102,5 @@ export function season(dates: string | undefined): string {
 }
 
 export function vehicles(veh: string | undefined): string {
-  return { all: "All vehicles", highway_legal: "Highway legal vehicles only", closed: "Closed to vehicles" }[veh ?? ""] ?? "";
+  return { all: "All vehicles", highway_legal: "Highway legal", closed: "Closed" }[veh ?? ""] ?? "";
 }
