@@ -5,7 +5,7 @@ export type RawPlace = Omit<Place, "subjects" | "ft" | "quotes"> & { dateBasis?:
 export type Sources = { subjects: [subject: string, places: RawPlace[]][]; same: string[][]; cuts: Record<string, string[]>; peaks: Record<string, number> };
 
 const SHARPNESS = { exact: 0, approximate: 1, area: 2 };
-const EVENTS = new Set(["fire", "crash", "conflict"]);
+const EVENTS = new Set(["fire", "crash", "conflict", "earthquake", "flood"]);
 const RECORDS: [RegExp, string][] = [[/GNIS (\d+)/, "GNIS $1"], [/OSM (?:node|way|relation) (\d+)/, "OSM $1"], [/sec\. (\d+),? (T\d+[NS]) (R\d+[EW])/, "$2 $3 $1"], [/Landmark (\d+)/, "CHL $1"], [/1915/, "Map 1915"], [/CAL FIRE/, "CAL FIRE"], [/NWCG/, "NWCG"], [/BLM/, "BLM"], [/PSW-GTR-188/, "PSW-GTR-188"], [/USFS|USDA|Forest Service|campground|boundary|segment/i, "USFS"], [/Wikipedia/, "Wikipedia"]];
 
 type At = { lon: number; lat: number };

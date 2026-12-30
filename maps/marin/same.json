@@ -1,7 +1,54 @@
 [
- ["bayside-san-quentin-ferry", "industry-san-quentin-ferry"],
- ["military-net-depot", "bayside-net-depot"],
- ["military-coaling-station", "bayside-coaling-station"],
- ["maritime-lairds-landing", "ranches-lairds-landing"],
- ["parks-steep-ravine-cabins", "nature-steep-camp"]
+ [
+  "bayside-san-quentin-ferry",
+  "industry-san-quentin-ferry"
+ ],
+ [
+  "military-net-depot",
+  "bayside-net-depot"
+ ],
+ [
+  "military-coaling-station",
+  "bayside-coaling-station"
+ ],
+ [
+  "maritime-lairds-landing",
+  "ranches-lairds-landing"
+ ],
+ [
+  "parks-steep-ravine-cabins",
+  "nature-steep-camp"
+ ],
+ [
+  "towns-woodacre",
+  "towns-valley-woodacre"
+ ],
+ [
+  "towns-san-geronimo",
+  "towns-valley-san-geronimo"
+ ],
+ [
+  "towns-forest-knolls",
+  "towns-valley-forest-knolls"
+ ],
+ [
+  "towns-lagunitas",
+  "towns-valley-lagunitas"
+ ],
+ [
+  "towns-nicasio",
+  "towns-valley-nicasio"
+ ],
+ [
+  "towns-nicasio-church",
+  "towns-valley-st-marys"
+ ],
+ [
+  "towns-nicasio-druids-hall",
+  "towns-valley-druids-hall"
+ ],
+ [
+  "towns-nicasio-school",
+  "towns-valley-schoolhouse"
+ ]
 ]

@@ -193,7 +193,7 @@
   "altNames": [
    "Point San Quentin Village"
   ],
-  "kind": "village",
+  "kind": "town",
   "lon": -122.48499,
   "lat": 37.94131,
   "precision": "exact",
@@ -408,7 +408,7 @@
   "id": "bayside-point-san-pedro-shrimpers",
   "name": "Point San Pedro fishing grounds",
   "altNames": [],
-  "kind": "village",
+  "kind": "settlement",
   "lon": -122.4628,
   "lat": 37.98589,
   "precision": "area",
@@ -450,7 +450,7 @@
   "altNames": [
    "Wa Jen Ha Lio"
   ],
-  "kind": "village",
+  "kind": "settlement",
   "lon": -122.46249,
   "lat": 38.00465,
   "precision": "approximate",
@@ -501,7 +501,7 @@
   "id": "bayside-rat-rock-cove",
   "name": "Rat Rock Cove",
   "altNames": [],
-  "kind": "village",
+  "kind": "settlement",
   "lon": -122.46388,
   "lat": 38.00326,
   "precision": "approximate",
