@@ -1,6 +1,7 @@
 # Maps
 
-[Mendocino National Forest](https://brycecapuano2020.github.io/mendocino/)
+- [Mendocino National Forest](https://brycecapuano2020.github.io/mendocino/mendocino/)
+- [Marin Coast](https://brycecapuano2020.github.io/mendocino/marin/)
 
 ```bash
 cd web
@@ -33,6 +34,8 @@ python3 -m venv .venv
 - BLM
 - CAL FIRE
 - NIFC
+- National Park Service
+- CPAD, calands.org
 - MTBS
 - US Census Bureau
 - Wikipedia, CC BY-SA 4.0

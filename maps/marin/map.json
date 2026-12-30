@@ -1,6 +1,6 @@
 {
   "title": ["Marin", "Coast"],
-  "published": false,
+  "published": true,
   "area": [-123.06, 37.805, -122.41, 38.27],
   "firstYear": 1570,
   "forests": [],
