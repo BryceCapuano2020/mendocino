@@ -1,0 +1,1347 @@
+[
+ {
+  "id": "miwok-olompali",
+  "name": "Olompali",
+  "altNames": [
+   "Olompolli",
+   "Olumpali"
+  ],
+  "kind": "village",
+  "lon": -122.57765,
+  "lat": 38.15183,
+  "precision": "area",
+  "locationBasis": "OSM way 40183685 Olompali State Historic Park",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "arrived at Olompali, now in Novato township, near the Sonoma line, where they were received by the natives, who then had a large rancheria there",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 101,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-munro.txt"
+   },
+   {
+    "text": "On San Antonio Creek—the eastern one of the two streams so named—were Olompolli and its outposts.",
+    "source": "Handbook of the Indians of California",
+    "author": "A. L. Kroeber",
+    "publisher": "Bureau of American Ethnology",
+    "year": 1925,
+    "page": 273,
+    "url": "https://archive.org/details/handbookofindian00kroe_0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-kroeber.txt"
+   },
+   {
+    "text": "This was evidently an important village and is often mentioned by early writers.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 310,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "Olompali is the site of a large village, extending from prehistoric times into the Spanish/Mexican periods, and continues today as an important historic locale.",
+    "source": "Graton Rancheria Restoration Act, House Report 106-677",
+    "author": "George Miller, additional views",
+    "publisher": "U.S. House of Representatives",
+    "year": 2000,
+    "page": null,
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-106hrpt677/html/CRPT-106hrpt677.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-house.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-rancho-olompali",
+  "name": "Rancho Olompali",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.62361,
+  "lat": 38.1652,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230025 Olompali",
+  "from": 1843,
+  "to": null,
+  "dateBasis": "In 1843 ... granted the land of Rancho Olompali",
+  "quotes": [
+   {
+    "text": "In 1843, with the helpful petition of General Vallejo, Governor Manuel Micheltorena of Alta California granted the land of Rancho Olompali to Camillo Ynitia",
+    "source": "Olompali State Historic Park",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Olompali_State_Historic_Park",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-olompali.txt"
+   },
+   {
+    "text": "Mexican and American period records show that a Coast Miwok, Camilo Ynitia, secured the land grant for Olompali near Novato within Coast Miwok homelands.",
+    "source": "Graton Rancheria Restoration Act, House Report 106-677",
+    "author": "George Miller, additional views",
+    "publisher": "U.S. House of Representatives",
+    "year": 2000,
+    "page": null,
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-106hrpt677/html/CRPT-106hrpt677.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-house.txt"
+   },
+   {
+    "text": "Ynitia held onto the Rancho Olompoli land title for nine years, but in 1852 he sold most of the land to James Black of Marin.",
+    "source": "Coast Miwok",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Coast_Miwok",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-coast.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-echa-tamal",
+  "name": "Echa-tamal",
+  "altNames": [
+   "Echatamal"
+  ],
+  "kind": "village",
+  "lon": -122.69861,
+  "lat": 38.06159,
+  "precision": "area",
+  "locationBasis": "GNIS 1659226 Nicasio; source places the village at Nicasio",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "At the present-day town of Nicasio: Echa-tamal.",
+    "source": "Coast Miwok",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Coast_Miwok",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-coast.txt"
+   },
+   {
+    "text": "evidence for placing Echatamal at the present location of Nicasio.",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 80,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-rancho-nicasio",
+  "name": "Rancho Nicasio",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.6986,
+  "lat": 38.06155,
+  "precision": "area",
+  "locationBasis": "OSM node 150935902 Nicasio",
+  "from": 1835,
+  "to": 1855,
+  "dateBasis": "granted 1835; claim rejected 1855",
+  "quotes": [
+   {
+    "text": "Near the time of secularization (1835) the Church granted the San Rafael Christian Indians 20 leagues (80,000 acres) of mission lands at Nicasio. About 500 Indians relocated to Nicasio. By 1850 they had but one league of land left.",
+    "source": "Graton Rancheria Restoration Act, House Report 106-677",
+    "author": "George Miller, additional views",
+    "publisher": "U.S. House of Representatives",
+    "year": 2000,
+    "page": null,
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-106hrpt677/html/CRPT-106hrpt677.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-house.txt"
+   },
+   {
+    "text": "The land was granted by Mexican Governor José Figueroa to the Coast Miwok of Marin County in 1835, but the Miwok claim was rejected by the Public Land Commission in 1855.",
+    "source": "Rancho Nicasio",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Rancho_Nicasio",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-nicasio.txt"
+   },
+   {
+    "text": "Land Commission turned down their petitions for the land in 1855,",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 53,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-nicasio-rancheria",
+  "name": "Nicasio Rancheria",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.69861,
+  "lat": 38.06159,
+  "precision": "area",
+  "locationBasis": "GNIS 1659226 Nicasio; source says about two miles east of town, not plotted finer",
+  "from": 1870,
+  "to": 1887,
+  "dateBasis": "In 1870, Jose Calistro ... purchased; heirs sold the last parcels in 1887",
+  "quotes": [
+   {
+    "text": "What few remain of the tribe now live upon a tract of about thirty acres, situated about two miles east of the town of Nicasio in a lovely valley, which was purchased by José Calistro, their last chief",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 288,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-munro-p288-image.txt"
+   },
+   {
+    "text": "In 1880 there were 36 Indian people at Nicasio. The population was persuaded to leave in the 1880s when Marin County curtailed funds to all Indians (except those at Marshall) who were not living at the Poor Farm",
+    "source": "Graton Rancheria Restoration Act, House Report 106-677",
+    "author": "George Miller, additional views",
+    "publisher": "U.S. House of Representatives",
+    "year": 2000,
+    "page": null,
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-106hrpt677/html/CRPT-106hrpt677.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-house.txt"
+   },
+   {
+    "text": "Calisto’s heirs sold the last parcels of his Nicasio property in 1887.",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 54,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-livaneglua",
+  "name": "Livaneglua",
+  "altNames": [
+   "Liwanelowa",
+   "Liuaneglua"
+  ],
+  "kind": "village",
+  "lon": -122.48529,
+  "lat": 37.85917,
+  "precision": "area",
+  "locationBasis": "GNIS 277597 Sausalito",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "It was located at Sausalito, according to an elderly Coast Miwok informant",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 70,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   },
+   {
+    "text": "At the present-day City of Sausalito: Liwanelowa.",
+    "source": "Coast Miwok",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Coast_Miwok",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-coast.txt"
+   },
+   {
+    "text": "once in San Francisco Bay, Sausalito and the shores of Richardson Bay were inviting.",
+    "source": "Handbook of the Indians of California",
+    "author": "A. L. Kroeber",
+    "publisher": "Bureau of American Ethnology",
+    "year": 1925,
+    "page": 273,
+    "url": "https://archive.org/details/handbookofindian00kroe_0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-kroeber.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-bolinas-bay",
+  "name": "Bolinas Bay",
+  "altNames": [
+   "Bauli-n"
+  ],
+  "kind": "village",
+  "lon": -122.68639,
+  "lat": 37.90938,
+  "precision": "area",
+  "locationBasis": "GNIS 277476 Bolinas",
+  "from": null,
+  "to": 1803,
+  "dateBasis": "By the end of 1803 ... Guaulen villages empty; Milliken places Guaulen at Bolinas Bay",
+  "quotes": [
+   {
+    "text": "At Bolinas bay is the site of an old village the name of which has been forgotten by the informant.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 307,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "1803, the Huimen, Guaulen, and Tamal Aguasto villages south of Miller Creek were empty.",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 22,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   },
+   {
+    "text": "Bolinas Bay probably had at least one village.",
+    "source": "Handbook of the Indians of California",
+    "author": "A. L. Kroeber",
+    "publisher": "Bureau of American Ethnology",
+    "year": 1925,
+    "page": 273,
+    "url": "https://archive.org/details/handbookofindian00kroe_0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-kroeber.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-awani-wi",
+  "name": "Awani-wi",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.53112,
+  "lat": 37.97362,
+  "precision": "area",
+  "locationBasis": "GNIS 1659589 San Rafael",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "at San Rafael. This site is located in the northern part of town.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 309,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "At the present-day City of San Rafael: Awani-wi.",
+    "source": "Coast Miwok",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Coast_Miwok",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-coast.txt"
+   },
+   {
+    "text": "Awani-wi, the site of Mission San Rafael",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 72,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-ewu",
+  "name": "Ewu",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.52527,
+  "lat": 38.0202,
+  "precision": "area",
+  "locationBasis": "GNIS 1658597 Gallinas; source says about three miles north of San Rafael",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "at a point about three miles north of San Rafael.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 309,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "Ewu at Gallinas Creek",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 72,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-shotomoko-cha",
+  "name": "Shotomoko-cha",
+  "altNames": [
+   "Sotomcocha"
+  ],
+  "kind": "village",
+  "lon": -122.53777,
+  "lat": 38.03826,
+  "precision": "area",
+  "locationBasis": "GNIS 255915 Marinwood; source places it on Miller Creek",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "at a point four and a half miles north of San Rafael.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 309,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "Shotomoko-cha was certainly the same place as “Sotomcocha,”",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 72,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-puyuku",
+  "name": "Puyuku",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.5386,
+  "lat": 38.0702,
+  "precision": "area",
+  "locationBasis": "GNIS 252696 Ignacio",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "at a point about a mile south of the town of Ignacio.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 309,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "Puyuku is probably the same place as “the village called Piguucu",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 72,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-chokeche",
+  "name": "Chokeche",
+  "altNames": [
+   "Tcōke’ttce"
+  ],
+  "kind": "village",
+  "lon": -122.56972,
+  "lat": 38.10742,
+  "precision": "area",
+  "locationBasis": "GNIS 277612 Novato; source says near Novato",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "at the foot of the low hills about half a mile south of the town of Novato.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 309,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "Tcōke’ttce” once lay along Novato Creek in the vicinity of Novato",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 74,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   },
+   {
+    "text": "In the region of Ignacio and Novato, hills and bay sloughs are still in proximity, and there are records of several settlements",
+    "source": "Handbook of the Indians of California",
+    "author": "A. L. Kroeber",
+    "publisher": "Bureau of American Ethnology",
+    "year": 1925,
+    "page": 273,
+    "url": "https://archive.org/details/handbookofindian00kroe_0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-kroeber.txt"
+   },
+   {
+    "text": "Near the present-day City of Novato: Chokeche",
+    "source": "Coast Miwok",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Coast_Miwok",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-coast.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-petaluma-village",
+  "name": "Petaluma",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.63667,
+  "lat": 38.23242,
+  "precision": "area",
+  "locationBasis": "GNIS 277575 Petaluma; source says a low hill east of town, not plotted finer",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "It would seem that this was a fairly large and important village.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 310,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "Petaluma Creek, from the head of tidewater up, also drew to it a number of little towns, of which Petaluma and Likatiut were perhaps the principal.",
+    "source": "Handbook of the Indians of California",
+    "author": "A. L. Kroeber",
+    "publisher": "Bureau of American Ethnology",
+    "year": 1925,
+    "page": 273,
+    "url": "https://archive.org/details/handbookofindian00kroe_0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-kroeber.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-echa-kolum",
+  "name": "Echa-kolum",
+  "altNames": [
+   "Echacolom",
+   "Etcakolum"
+  ],
+  "kind": "village",
+  "lon": -122.89418,
+  "lat": 38.16048,
+  "precision": "area",
+  "locationBasis": "GNIS 228136 Marshall; source says about two miles south of Marshall",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "on the eastern shore of Tomales bay at a point about two miles south of the town of Marshalls.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 308,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "On Tomales Bay: Echa-kolum, Shotommo-wi (near the mouth of San Antonio Creek), Sakloki (opposite Tomales Point, Dillon Beach area), Utumia (Near present-day town of Tomales.)",
+    "source": "Coast Miwok",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Coast_Miwok",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-coast.txt"
+   },
+   {
+    "text": "Etcakólum, two miles south of Marshall, is the only specific village location documented",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 82,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-cotomkowi",
+  "name": "Cotomkowi",
+  "altNames": [
+   "Seklo-ke"
+  ],
+  "kind": "village",
+  "lon": -122.90557,
+  "lat": 38.24631,
+  "precision": "area",
+  "locationBasis": "GNIS 236439 Tomales; source says south of Tomales",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "located Cotomkowi, … about two miles south of the town of Tomales",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 84,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   },
+   {
+    "text": "at a point a short distance south of the town of Tomales",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 308,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-sakloki",
+  "name": "Sakloki",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.97196,
+  "lat": 38.23242,
+  "precision": "area",
+  "locationBasis": "GNIS 232507 Sand Point",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "“Sakloki” on Sand Point at the mouth of Tomales Bay, citing Merriam.",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 84,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-olema-loke",
+  "name": "Olema-loke",
+  "altNames": [
+   "Olemaloke"
+  ],
+  "kind": "village",
+  "lon": -122.78806,
+  "lat": 38.04076,
+  "precision": "area",
+  "locationBasis": "GNIS 1659297 Olema",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Alfred Louis Kroeber … reported that a Coast Miwok village at the southern end of Tomales Bay was named Olemaloke (“Coyote Valley”).",
+    "source": "Place Names",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-names.txt"
+   },
+   {
+    "text": "near the town of Olema at the southern extremity of Tomales bay.",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 307,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   },
+   {
+    "text": "At the present-day town of Olema: Olema-loke.",
+    "source": "Coast Miwok",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Coast_Miwok",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-coast.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-toms-point",
+  "name": "Toms Point",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.95362,
+  "lat": 38.2152,
+  "precision": "approximate",
+  "locationBasis": "GNIS 236460 Toms Point",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Tom's Point: Named for George Thomas Wood … lived in a cabin on a small peninsula on the east side of Tomales Bay north of the mouth of Walker Creek in the mid-1800s. He was often referred to as \"Tom Vaquero\"",
+    "source": "Place Names",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-names.txt"
+   },
+   {
+    "text": "a man named Thomas Wood deserted from a whaling vessel … and took up his residence … with a tribe of Tomales Indians.",
+    "source": "History of Marin County, California",
+    "author": "Petaluma Argus",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 123,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-munro.txt"
+   },
+   {
+    "text": "We camped on the beach near Tom Vaquero's rancheria",
+    "source": "History of Marin County, California",
+    "author": "Petaluma Argus",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 123,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-munro.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-marshall",
+  "name": "Marshall",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.89418,
+  "lat": 38.16048,
+  "precision": "area",
+  "locationBasis": "GNIS 228136 Marshall",
+  "from": 1850,
+  "to": null,
+  "dateBasis": "By the beginning of California statehood (1850) the Marshall ... peoples",
+  "quotes": [
+   {
+    "text": "By the beginning of California statehood (1850) the Marshall, Bodega, and Sebastopol peoples, along with their Pomo and Patwin neighbors were making the best of a difficult oppressive situation, by earning their livelihoods through farm labor or fishing, within their traditional homelands.",
+    "source": "Graton Rancheria Restoration Act, House Report 106-677",
+    "author": "George Miller, additional views",
+    "publisher": "U.S. House of Representatives",
+    "year": 2000,
+    "page": null,
+    "url": "https://www.govinfo.gov/content/pkg/CRPT-106hrpt677/html/CRPT-106hrpt677.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-house.txt"
+   },
+   {
+    "text": "Isabel Kelly worked closely with … Maria Copa of Marshall to document",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 55,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "miwok-felix-cove",
+  "name": "Felix Cove",
+  "altNames": [
+   "Lairds Landing"
+  ],
+  "kind": "settlement",
+  "lon": -122.91251,
+  "lat": 38.15937,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658928 Lairds Landing",
+  "from": null,
+  "to": 1954,
+  "dateBasis": "evicted by Lundgren in 1954",
+  "quotes": [
+   {
+    "text": "Lairds Landing is also referred to as Felix Cove, named for the Felix family. The last Miwok descendant to occupy this 12-acre site, Victor Sousa, was evicted by Lundgren in 1954",
+    "source": "Place Names",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-names.txt"
+   },
+   {
+    "text": "Sousa attempted to prove that his great-grandparents, Domingo and Euphrasia Felix, had lived on the site since 1830. Euphrasia was a Coast Miwok Indian, her husband a Filipino.",
+    "source": "Place Names",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-hamlet",
+  "name": "Hamlet",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.92557,
+  "lat": 38.2077,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658702 Hamlet",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Hamlet was a small village on Tomales Bay south of the mouth of Keys Creek. It was occupied by Coast Miwok Indians for centuries",
+    "source": "Place Names",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-sacramento-landing",
+  "name": "Sacramento Landing",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.9064,
+  "lat": 38.14965,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1659566 Sacramento Landing",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Sacramento Ouse was a Mexican Yaqui Indian who settled at the location that now bears his name. He was married a Coast Miwok woman.",
+    "source": "Place Names",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-kule-loklo",
+  "name": "Kule Loklo",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.80408,
+  "lat": 38.0457,
+  "precision": "exact",
+  "locationBasis": "source gives coordinates (Wikipedia, Kule Loklo)",
+  "from": 1975,
+  "to": null,
+  "dateBasis": "In 1975 ... MAPOM collaborated with the National Park Service to build",
+  "quotes": [
+   {
+    "text": "In 1975 … MAPOM collaborated … to build an interpretive Coast Miwok Village",
+    "source": "Kule Loklo",
+    "author": null,
+    "publisher": "Miwok Archeological Preserve of Marin",
+    "year": 2025,
+    "page": null,
+    "url": "https://www.mapom.org/kuleloklo.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "miwok-mapom.txt"
+   },
+   {
+    "text": "“Kule Loklo” (meaning “Bear Valley”) is a recreated village. It stands where no village ever was, but where one might have stood.",
+    "source": "Coast Miwok at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/people_coastmiwok.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-people.txt"
+   },
+   {
+    "text": "Kule Loklo was originally created in the 1970s by the Miwok Archeological Preserve of Marin (MAPOM) as a tribute to Marin County's indigenous people, the Coast Miwoks.",
+    "source": "Kule Loklo",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Kule_Loklo",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-kule.txt"
+   },
+   {
+    "text": "In the 1970s, the National Park Service constructed a recreated Coast Miwok village as an interpretive exhibit",
+    "source": "Place Names",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-tocaloma",
+  "name": "Tocaloma",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.75945,
+  "lat": 38.05021,
+  "precision": "area",
+  "locationBasis": "GNIS 252816 Tocaloma",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Of unknown origin, but probably derived from a Coast Miwok word. … A Coast Miwok village was likely located here.",
+    "source": "Place Names",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-names.txt"
+   },
+   {
+    "text": "Probably a Coast Miwok place name.",
+    "source": "Handbook of the Indians of California",
+    "author": "A. L. Kroeber",
+    "publisher": "Bureau of American Ethnology",
+    "year": 1925,
+    "page": 897,
+    "url": "https://archive.org/details/handbookofindian00kroe_0",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-kroeber.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-tamalpais",
+  "name": "Mount Tamalpais",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.5969,
+  "lat": 37.92404,
+  "precision": "exact",
+  "locationBasis": "GNIS 235989 Mount Tamalpais",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Mount Tamalpais, which is an original Indian name for that mountain",
+    "source": "The Ethno-Geography of the Pomo and Neighboring Indians",
+    "author": "S. A. Barrett",
+    "publisher": "University of California",
+    "year": 1908,
+    "page": 308,
+    "url": "https://archive.org/details/ethnogeographyp02barrgoog",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-barrett.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-tomales-point",
+  "name": "Tomales Point",
+  "altNames": [
+   "Calupetamal"
+  ],
+  "kind": "other",
+  "lon": -122.98751,
+  "lat": 38.2327,
+  "precision": "exact",
+  "locationBasis": "GNIS 236443 Tomales Point",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Coast Miwok called Tomales Point Calupetamál (Hummingbird Coast).",
+    "source": "Place Names",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "miwok-nps-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-san-geronimo",
+  "name": "San Geronimo",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.66389,
+  "lat": 38.01326,
+  "precision": "area",
+  "locationBasis": "GNIS 232399 San Geronimo",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "San Geronimo Creek may have been a harvest area",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 79,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-woodacre",
+  "name": "Woodacre",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.64527,
+  "lat": 38.01271,
+  "precision": "area",
+  "locationBasis": "GNIS 1652657 Woodacre",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "I provisionally place the San Geronimo-Woodacre vicinity in the Nicasio sub-region",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 79,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-marin-islands",
+  "name": "Marin Islands",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.46832,
+  "lat": 37.96437,
+  "precision": "approximate",
+  "locationBasis": "GNIS 222913 East Marin Island",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Making his escape, Marin took shelter on a little island in the Bay of San Francisco, and which, being afterwards called after him, communicated its name to the adjacent mainland.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 88,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-munro-p88-image.txt"
+   },
+   {
+    "text": "Marin County and the Marin Islands are believed to be named in his honor.",
+    "source": "Chief Marin",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Chief_Marin",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-point-san-quentin",
+  "name": "Point San Quentin",
+  "altNames": [
+   "Point Quentin"
+  ],
+  "kind": "landmark",
+  "lon": -122.47943,
+  "lat": 37.94354,
+  "precision": "exact",
+  "locationBasis": "GNIS 230876 Point San Quentin",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The land on which it is situated, Point Quentin, is named after a Coast Miwok warrior named Quentín, fighting under Chief Marin, who was taken prisoner at that place.",
+    "source": "San Quentin Rehabilitation Center",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Quentin_Rehabilitation_Center",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "miwok-wiki-quentin.txt"
+   }
+  ]
+ },
+ {
+  "id": "miwok-mission-san-rafael",
+  "name": "Mission San Rafael",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.52796,
+  "lat": 37.97468,
+  "precision": "exact",
+  "locationBasis": "OSM node 358838550 Mission San Rafael Arcangel",
+  "from": 1817,
+  "to": 1834,
+  "dateBasis": "founded December 1817; secularization 1834",
+  "quotes": [
+   {
+    "text": "on the eighteenth day of December, 1817. It flourished until the year 1834",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 108,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-munro.txt"
+   },
+   {
+    "text": "San Rafael had one thousand two hundred and fifty Indians on its establishment",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 108,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-munro.txt"
+   },
+   {
+    "text": "Let us show what havoc was made in the Mission San Rafael during these short eight years. Of the twelve hundred and fifty Indians but twenty remained",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 108,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "miwok-munro.txt"
+   },
+   {
+    "text": "no Coast Miwok-speaking communities were extant south of a line from Olema to Sonoma",
+    "source": "Ethnohistory and Ethnogeography of the Coast Miwok and Their Neighbors, 1783-1840",
+    "author": "Randall Milliken",
+    "publisher": "National Park Service",
+    "year": 2009,
+    "page": 29,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/2009-Final-Coast-Miwok-Report.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "miwok-milliken.txt"
+   }
+  ]
+ }
+]

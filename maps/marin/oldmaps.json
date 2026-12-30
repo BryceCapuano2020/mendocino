@@ -1,0 +1,256 @@
+[
+ {
+  "id": "old-1897",
+  "year": 1897,
+  "yearTo": 1899,
+  "title": "USGS Topographic Quadrangles",
+  "maker": "U.S. Geological Survey",
+  "scale": "1:62,500",
+  "url": "https://ngmdb.usgs.gov/topoview/",
+  "rights": "public-domain",
+  "bounds": [
+   -122.7510166,
+   37.753344,
+   -122.3437499,
+   37.9998827
+  ],
+  "minzoom": 7,
+  "maxzoom": 14,
+  "errorMeters": 80,
+  "sheets": [
+   {
+    "name": "Tamalpais",
+    "year": 1897,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Tamalpais_298984_1897_62500_geo.tif"
+   },
+   {
+    "name": "San Francisco",
+    "year": 1899,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_San%20Francisco_298891_1899_62500_geo.tif"
+   }
+  ]
+ },
+ {
+  "id": "old-1916",
+  "year": 1916,
+  "yearTo": 1916,
+  "title": "USGS Topographic Quadrangles",
+  "maker": "U.S. Geological Survey",
+  "scale": "1:62,500",
+  "url": "https://ngmdb.usgs.gov/topoview/",
+  "rights": "public-domain",
+  "bounds": [
+   -123.0010414,
+   37.753344,
+   -122.3437499,
+   38.3244204
+  ],
+  "minzoom": 7,
+  "maxzoom": 14,
+  "errorMeters": 50,
+  "sheets": [
+   {
+    "name": "Santa Rosa",
+    "year": 1916,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Santa%20Rosa_298960_1916_62500_geo.tif"
+   },
+   {
+    "name": "Point Reyes",
+    "year": 1916,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Point%20Reyes_298599_1916_62500_geo.tif"
+   },
+   {
+    "name": "Petaluma",
+    "year": 1914,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Petaluma_298525_1914_62500_geo.tif"
+   },
+   {
+    "name": "Mare Island",
+    "year": 1916,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Mare%20Island_298116_1916_62500_geo.tif"
+   },
+   {
+    "name": "San Francisco",
+    "year": 1915,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_San%20Francisco_298897_1915_62500_geo.tif"
+   }
+  ]
+ },
+ {
+  "id": "old-1942",
+  "year": 1942,
+  "yearTo": 1944,
+  "title": "USGS Topographic Quadrangles, 15 Minute Series",
+  "maker": "U.S. Geological Survey",
+  "scale": "1:62,500",
+  "url": "https://ngmdb.usgs.gov/topoview/",
+  "rights": "public-domain",
+  "bounds": [
+   -123.0010414,
+   37.753344,
+   -122.3437499,
+   38.3244204
+  ],
+  "minzoom": 7,
+  "maxzoom": 14,
+  "errorMeters": 30,
+  "sheets": [
+   {
+    "name": "Sebastopol",
+    "year": 1942,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Sebastopol_301668_1942_62500_geo.tif"
+   },
+   {
+    "name": "Santa Rosa",
+    "year": 1944,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Santa%20Rosa_301627_1944_62500_geo.tif"
+   },
+   {
+    "name": "Sonoma",
+    "year": 1942,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Sonoma_301738_1942_62500_geo.tif"
+   },
+   {
+    "name": "Petaluma",
+    "year": 1942,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Petaluma_298526_1942_62500_geo.tif"
+   },
+   {
+    "name": "Mare Island",
+    "year": 1942,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Mare%20Island_465907_1942_62500_geo.tif"
+   },
+   {
+    "name": "Tamalpais",
+    "year": 1941,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Tamalpais_301788_1941_62500_geo.tif"
+   }
+  ]
+ },
+ {
+  "id": "old-1954",
+  "year": 1954,
+  "yearTo": 1959,
+  "title": "USGS Topographic Quadrangles, 7.5 Minute Series",
+  "maker": "U.S. Geological Survey",
+  "scale": "1:24,000",
+  "url": "https://ngmdb.usgs.gov/topoview/",
+  "rights": "public-domain",
+  "bounds": [
+   -123.0010843,
+   37.753344,
+   -122.3760223,
+   38.3244204
+  ],
+  "minzoom": 7,
+  "maxzoom": 15,
+  "errorMeters": 15,
+  "sheets": [
+   {
+    "name": "Valley Ford",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Valley%20Ford_301086_1954_24000_geo.tif"
+   },
+   {
+    "name": "Two Rock",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Two%20Rock_301038_1954_24000_geo.tif"
+   },
+   {
+    "name": "Cotati",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Cotati_289554_1954_24000_geo.tif"
+   },
+   {
+    "name": "Glen Ellen",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Glen%20Ellen_102235_1954_24000_geo.tif"
+   },
+   {
+    "name": "Sonoma",
+    "year": 1951,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Sonoma_300596_1951_24000_geo.tif"
+   },
+   {
+    "name": "Tomales",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Tomales_295485_1954_24000_geo.tif"
+   },
+   {
+    "name": "Point Reyes NE",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Point%20Reyes%20NE_294294_1954_24000_geo.tif"
+   },
+   {
+    "name": "Petaluma",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Petaluma_294063_1954_24000_geo.tif"
+   },
+   {
+    "name": "Petaluma River",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Petaluma%20River_294078_1954_24000_geo.tif"
+   },
+   {
+    "name": "Sears Point",
+    "year": 1951,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Sears%20Point_102537_1951_24000_geo.tif"
+   },
+   {
+    "name": "Drakes Bay",
+    "year": 1953,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Drakes%20Bay_290044_1953_24000_geo.tif"
+   },
+   {
+    "name": "Inverness",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Inverness_100827_1954_24000_geo.tif"
+   },
+   {
+    "name": "San Geronimo",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_San%20Geronimo_300079_1954_24000_geo.tif"
+   },
+   {
+    "name": "Novato",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Novato_293600_1954_24000_geo.tif"
+   },
+   {
+    "name": "Petaluma Point",
+    "year": 1951,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Petaluma%20Point_294067_1951_24000_geo.tif"
+   },
+   {
+    "name": "Double Point",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Double%20Point_290024_1954_24000_geo.tif"
+   },
+   {
+    "name": "Bolinas",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Bolinas_288532_1954_24000_geo.tif"
+   },
+   {
+    "name": "San Rafael",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_San%20Rafael_295044_1954_24000_geo.tif"
+   },
+   {
+    "name": "San Quentin",
+    "year": 1959,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_San%20Quentin_300199_1959_24000_geo.tif"
+   },
+   {
+    "name": "Point Bonita",
+    "year": 1954,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_Point%20Bonita_466165_1954_24000_geo.tif"
+   },
+   {
+    "name": "San Francisco North",
+    "year": 1956,
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/CA/CA_San%20Francisco%20North_300063_1956_24000_geo.tif"
+   }
+  ]
+ }
+]

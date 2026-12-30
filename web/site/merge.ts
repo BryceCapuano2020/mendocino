@@ -5,7 +5,7 @@ export type RawPlace = Omit<Place, "subjects" | "ft" | "quotes"> & { dateBasis?:
 export type Sources = { subjects: [subject: string, places: RawPlace[]][]; same: string[][]; cuts: Record<string, string[]>; peaks: Record<string, number> };
 
 const SHARPNESS = { exact: 0, approximate: 1, area: 2 };
-const EVENTS = new Set(["fire", "crash", "conflict"]);
+const EVENTS = new Set(["fire", "crash", "conflict", "earthquake", "flood"]);
 const RECORDS: [RegExp, string][] = [[/GNIS (\d+)/, "GNIS $1"], [/OSM (?:node|way|relation) (\d+)/, "OSM $1"], [/sec\. (\d+),? (T\d+[NS]) (R\d+[EW])/, "$2 $3 $1"], [/Landmark (\d+)/, "CHL $1"], [/1915/, "Map 1915"], [/CAL FIRE/, "CAL FIRE"], [/NWCG/, "NWCG"], [/BLM/, "BLM"], [/PSW-GTR-188/, "PSW-GTR-188"], [/USFS|USDA|Forest Service|campground|boundary|segment/i, "USFS"], [/Wikipedia/, "Wikipedia"]];
 
 type At = { lon: number; lat: number };
@@ -31,6 +31,7 @@ export function mergePlaces({ subjects, same, cuts, peaks }: Sources, middle: nu
     if (groupOf.get(place.id) === place.id) Object.assign(twin, { name: place.name, kind: place.kind, id: place.id });
     if (SHARPNESS[place.precision] < SHARPNESS[twin.precision]) Object.assign(twin, { lon: place.lon, lat: place.lat, precision: place.precision, locationBasis: place.locationBasis });
     if (!twin.subjects.includes(subject)) twin.subjects.push(subject);
+    if (twin.kind === "other" && place.kind !== "other" && place.quotes.length >= twin.quotes.length) Object.assign(twin, { kind: place.kind, subjects: [subject, ...twin.subjects.filter((s) => s !== subject)] });
     twin.altNames = [...new Set([...twin.altNames, ...place.altNames])];
     if (twin.from === null && twin.to === null) Object.assign(twin, { from: place.from, to: place.to, fromIs: place.fromIs });
     const said = new Set(twin.quotes.map((q) => plain(q.text)));

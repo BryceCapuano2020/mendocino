@@ -5,7 +5,9 @@ from rasterio.features import rasterize
 from rasterio.transform import Affine
 from rasterio.warp import reproject, Resampling, transform as warp_points
 import mosaic
-from usgs import OUT, RAW, fetch
+from usgs import OUT, RAW, SCANS, fetch
+
+ZOOM = {str(e['year']): e['zoom'] for e in SCANS['eras'] if 'zoom' in e}
 
 def neatline(box, step=64):
     w, s, e, n = box
@@ -40,7 +42,7 @@ if __name__ == '__main__':
     for era in chosen:
         if not chosen[era]:
             continue
-        grid = mosaic.Grid()
+        grid = mosaic.Grid(z=ZOOM.get(era, mosaic.MAXZ))
         for sheet in sorted(chosen[era], key=lambda s: (-s['scale'], s['year'])):
             add(grid, sheet)
         path = OUT / f'old-{era}.pmtiles'

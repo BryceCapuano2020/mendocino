@@ -6,6 +6,7 @@ export const LAND = [
   { id: "state", label: "State", color: "#7f9fc4" },
   { id: "federal", label: "Federal", color: "#9a8bb5" },
   { id: "local", label: "Local", color: "#b9b2a4" },
+  { id: "trust", label: "Land trust", color: "#a9bf8a" },
   { id: "private", label: "Private", color: "#fffaf0" },
   { id: "check", label: "Unclear", color: "#e58f8f" },
 ];

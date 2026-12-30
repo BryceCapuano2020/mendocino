@@ -16,6 +16,7 @@ export type Settings = {
   oldMaps: OldMap[];
   burns: Burn[];
   land: string[];
+  hide: string[];
   rules: Rule[];
 };
 

@@ -1,0 +1,9 @@
+{
+ "archive": [], "files": {}, "images": {},
+ "eras": [
+  {"year": 1897, "title": "USGS Topographic Quadrangles", "maker": "U.S. Geological Survey", "scale": "1:62,500", "url": "https://ngmdb.usgs.gov/topoview/", "errorMeters": 80, "zoom": 14, "usgs": {"scales": [62500], "years": [1890, 1902], "near": 1897}},
+  {"year": 1916, "title": "USGS Topographic Quadrangles", "maker": "U.S. Geological Survey", "scale": "1:62,500", "url": "https://ngmdb.usgs.gov/topoview/", "errorMeters": 50, "zoom": 14, "usgs": {"scales": [62500], "years": [1910, 1930], "near": 1916}},
+  {"year": 1942, "title": "USGS Topographic Quadrangles, 15 Minute Series", "maker": "U.S. Geological Survey", "scale": "1:62,500", "url": "https://ngmdb.usgs.gov/topoview/", "errorMeters": 30, "zoom": 14, "usgs": {"scales": [62500], "years": [1938, 1948], "near": 1942}},
+  {"year": 1954, "title": "USGS Topographic Quadrangles, 7.5 Minute Series", "maker": "U.S. Geological Survey", "scale": "1:24,000", "url": "https://ngmdb.usgs.gov/topoview/", "errorMeters": 15, "zoom": 15, "usgs": {"scales": [24000], "years": [1947, 1959], "near": 1954}}
+ ]
+}

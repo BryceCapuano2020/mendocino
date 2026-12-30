@@ -1,0 +1,1943 @@
+[
+ {
+  "id": "quakes-fires-shafter-cow",
+  "name": "Shafter cow",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.78806,
+  "lat": 38.04076,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1659297 Olema; source: near Olema",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 192,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "Mr. Payne J. Shafter's place is near the village of Olema. The fault-trace is close to the house and other buildings. These stand on a bed of alluvium which is probably supported by bedrock at a short distance below the surface. In the barnyard men were milking, and were thrown violently to the ground, along with the cattle. The buildings were much damaged. During the earthquake a cow fell into the fault-crack and the earth closed in on her, so that only the tail remained visible.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 72,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "at the Shafter ranch a fault crevice was momentarily so wide as to admit a cow, which fell in head first and was thus entombed. The closure which immediately followed left only the tail visible.",
+    "capture": "quakes-fires-lawson-fault.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-skinner-ranch",
+  "name": "Skinner earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.80034,
+  "lat": 38.04112,
+  "precision": "approximate",
+  "locationBasis": "OSM way 92374840 Bear Valley Visitor Center; source: 0.5 mile west of Olema",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 192,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "Mr. Skinner's ranch is 0.5 mile west of Olema and on the line of the fault. The trace passes within about 10 feet of the house",
+    "capture": "quakes-fires-lawson-marin.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 193,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "cows were assembled and several men were engaged in milking. Cows and men were all thrown to the ground, the direction of their fall being northeastward and away from the fault. This direction was also downhill.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-offset-road",
+  "name": "Offset road",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.81682,
+  "lat": 38.06293,
+  "precision": "approximate",
+  "locationBasis": "GNIS 2833259 Bear Valley Creek mouth; source: road at head of Papermill delta",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 71,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The road running southwest from Point Reyes Station and crossing the valley at the head of Papermill Creek delta was offset 20 feet.",
+    "capture": "quakes-fires-lawson-p71-image.txt"
+   },
+   {
+    "source": "How large was the offset?",
+    "author": null,
+    "publisher": "U.S. Geological Survey",
+    "year": null,
+    "page": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/events/1906calif/18april/offset.php",
+    "rights": "public-domain",
+    "type": "agency",
+    "text": "At the surface, an offset of 20 feet was observed near Point Reyes.",
+    "capture": "quakes-fires-usgs-offset.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-earthquake-trail",
+  "name": "Earthquake Trail",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.79625,
+  "lat": 38.04106,
+  "precision": "exact",
+  "locationBasis": "OSM way 28917733",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "source": "Walk the Earthquake Trail",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/thingstodo/walk-the-earthquake-trail.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "text": "A fence that was constructed half way around the trail illustrates the 16 feet (3 meters) of displacement that occurred during the infamous 1906 earthquake.",
+    "capture": "quakes-fires-nps-trail.txt"
+   },
+   {
+    "source": "Ruptured and Scarred",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/education/upload/wayside_panel_earthquake_trail_07.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "text": "Point Reyes moved northwest up to twenty feet.",
+    "capture": "quakes-fires-nps-wayside7.txt"
+   },
+   {
+    "source": "Epicenter of Geologic Study",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/education/upload/wayside_panel_earthquake_trail_08.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "text": "Tracing the rupture to Point Reyes, they encountered broken fences and shattered structures marking 16-20 feet of movement.",
+    "capture": "quakes-fires-nps-wayside8.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-overturned-train",
+  "name": "Overturned train",
+  "altNames": [
+   "Point Reyes train"
+  ],
+  "kind": "earthquake",
+  "lon": -122.80695,
+  "lat": 38.06909,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1659413 Point Reyes Station",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 194,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "An engine and three cars standing on the track were overturned toward the southwest.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-point-reyes-station",
+  "name": "Point Reyes earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.80694,
+  "lat": 38.06909,
+  "precision": "exact",
+  "locationBasis": "OSM node 150938552",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 194,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The schoolhouse, a 2-story building standing on a brick foundation wall, was shifted 2.5 feet to the south. A stone building used as a store was thrown down, the walls falling toward the southeast.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-olema",
+  "name": "Olema earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.78805,
+  "lat": 38.04076,
+  "precision": "exact",
+  "locationBasis": "OSM node 150938399",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 193,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The hotel owned by Mr. Nelson, standing on higher ground, was somewhat wracked but was not shifted. A house next door moved 2.5 feet to the northeast. A house opposite moved 2 feet to the northwest. Another house opposite fell from its supports, moving southwest.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 194,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "A church moved 3 feet to the southwest, that direction being downhill.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-inverness",
+  "name": "Inverness earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.85695,
+  "lat": 38.10104,
+  "precision": "area",
+  "locationBasis": "GNIS 1658827",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 194,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "All the houses were of wood. About half of them were shifted on their foundations.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 194,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "A large tank containing water for the village supply stood on the mesa about 0.5 mile from the shore of the bay, its foundation rising a little above the ground. It was thrown in a direction almost due west and completely demolished",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-inverness-piers",
+  "name": "Inverness piers",
+  "altNames": [
+   "Martinelli's pier",
+   "Bailey's pier"
+  ],
+  "kind": "earthquake",
+  "lon": -122.85694,
+  "lat": 38.10103,
+  "precision": "approximate",
+  "locationBasis": "OSM node 150973394 Inverness",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 79,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "Two piers at Inverness, light wooden structures, resting on piles and extending out several hundred feet from the shore, were telescoped.",
+    "capture": "quakes-fires-lawson-fault.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 80,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "there was a movement parallel to the shore which had the effect of offsetting the outer end of the pier about 25 feet toward the northwest.",
+    "capture": "quakes-fires-lawson-fault.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-bolinas",
+  "name": "Bolinas earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.68639,
+  "lat": 37.90938,
+  "precision": "area",
+  "locationBasis": "GNIS 277476",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 193,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "In the fault-sag, where the ground was much cracked, nearly all the houses were either shifted on their foundations or else thrown from their foundations.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "E. Knowlton",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 198,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "Along the main street of Bolinas stand most of the houses, not far from fifty in number and all frame. Of these about two-thirds were heaved, slid, tipt, and shattered into uninhabitable condition. No fatality occurred.",
+    "capture": "quakes-fires-lawson-p198-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-bolinas-church",
+  "name": "Bolinas church quake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.68637,
+  "lat": 37.90937,
+  "precision": "approximate",
+  "locationBasis": "OSM node 150969386 Bolinas",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "E. Knowlton",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 198,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The village church was pitched forward and downward, falling 3 feet; pews were torn loose and pitched about, with walls and ceilings cracked and shattered.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-flag-staff-inn",
+  "name": "Flag Staff quake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.6839906,
+  "lat": 37.9101087,
+  "precision": "approximate",
+  "locationBasis": "OSM way 12180142 Wharf Road; source: on the Bolinas bay shore",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "E. Knowlton",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 198,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "At the Flag Staff Inn the tipping of the house has thrown it so far east into the bay that one may sit along the upper edge of the parlor floor and fish in 4 feet of water along the opposite edge of the same room.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-bolinas-wharf",
+  "name": "Bolinas wharf quake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.684,
+  "lat": 37.9101,
+  "precision": "approximate",
+  "locationBasis": "OSM way 12180142 Wharf Road",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "Charles A. Kofoid",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 90,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The distribution of barnacles along the shore, on the piles, etc., was examined with reference to possible changes in level, near Bolinas wharf on the western side of the lagoon and on Morse's wharf on the eastern side",
+    "capture": "quakes-fires-lawson-fault.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "Charles A. Kofoid",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 90,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "on the piles of the warehouses at the landing, there was a faintly defined zone 6 to 8 inches wide in which the proportion of dead barnacles was unusually large.",
+    "capture": "quakes-fires-lawson-fault.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-stage-road-slides",
+  "name": "Stage road",
+  "altNames": [
+   "Lagoon bluffs"
+  ],
+  "kind": "earthquake",
+  "lon": -122.68639,
+  "lat": 37.92,
+  "precision": "area",
+  "locationBasis": "GNIS 277476 Bolinas; source: stage road from lagoon head",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "E. Knowlton",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 198,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The two bluffs along the stage road from the head of the lagoon to the town also broke and fell from 40 to 60 feet, completely blocking the stage road along the lagoon beach.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-pepper-island",
+  "name": "Pepper Island quake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.67861,
+  "lat": 37.91215,
+  "precision": "approximate",
+  "locationBasis": "GNIS 226520 Kent Island; USGS Open-File Report 78-802: Pepper (Kent) Island",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 66,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "the ground east of the trace is deprest about a foot, and this depression has so changed the relation of certain plants to the tides that they now find the conditions of life unfavorable and are dying out.",
+    "capture": "quakes-fires-lawson-fault.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-strain-ranch",
+  "name": "Strain earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.70639,
+  "lat": 37.94465,
+  "precision": "approximate",
+  "locationBasis": "GNIS 252839 Woodville; source: west of Woodville",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 192,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "Milking was in progress in the barnyard. Some cows were thrown down, and Mr. Strain himself was thrown to the ground, but rose and grasped a tree, of which he retained hold with much difficulty.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 70,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "On Mr. E. R. Strain's place, west of Woodville, measurements are afforded by the disturbance of two fences.",
+    "capture": "quakes-fires-lawson-fault.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-dipsea-inn",
+  "name": "Dipsea earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.64444,
+  "lat": 37.90049,
+  "precision": "approximate",
+  "locationBasis": "GNIS 235489 Stinson Beach; source: nearby on the lagoon",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 196,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "At Dipsea 2 summer cottages were moved a few inches to the southwest, or were wracked in that direction. The hotel was swayed in the same direction, but the building withstood the shock. The barn, a rather large building, was thrown from its underpinning, falling toward the lagoon.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-willow-camp",
+  "name": "Willow Camp quake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.64508,
+  "lat": 37.90081,
+  "precision": "approximate",
+  "locationBasis": "OSM node 150960330 Stinson Beach; source: east angle of Bolinas Lagoon",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 196,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "At Willow Camp all brick chimneys fell, several houses moved a few inches toward the southeast, and dishes were thrown from shelves.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-west-point",
+  "name": "West Point quake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.59381,
+  "lat": 37.91665,
+  "precision": "approximate",
+  "locationBasis": "GNIS 237510",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 196,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The buildings at West Point, on the Tamalpais Railway, did not suffer; and I was told that there was no injury from the earthquake at the hotel on the summit of the mountain.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-tamalpais-rockfall",
+  "name": "Tamalpais earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.5969,
+  "lat": 37.92404,
+  "precision": "area",
+  "locationBasis": "GNIS 235989",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 77,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "On the steep southern face of Mount Tamalpais a number of rocks were loosened and rolled down the slope, some of them being large enough to cut swaths thru the thicket which were visible for months afterward.",
+    "capture": "quakes-fires-lawson-fault.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "W. W. Thomas",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 208,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "No chimneys nor other tall structures were overthrown, but ornaments and small objects were thrown from shelves that ran north and south, or were more or less displaced",
+    "capture": "quakes-fires-lawson-towns.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-mill-valley",
+  "name": "Mill Valley earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.54501,
+  "lat": 37.90612,
+  "precision": "area",
+  "locationBasis": "GNIS 1659128",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 196,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "At Mill Valley the visible injury was chiefly to chimneys. Extended enquiries were not made; but no reports were heard of destruction to furniture. The houses were not shifted.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-ross",
+  "name": "Ross earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.55501,
+  "lat": 37.9625,
+  "precision": "area",
+  "locationBasis": "GNIS 277587",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 196,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "In the village of Ross houses were not shifted. The principal injury is to brick chimneys, of which probably more than one-half fell. A group of stone buildings on a hill lost heavy stone chimneys, and there was injury to a tower.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-san-anselmo-seminary",
+  "name": "Theological Seminary quake",
+  "altNames": [
+   "San Anselmo Seminary"
+  ],
+  "kind": "earthquake",
+  "lon": -122.5651688,
+  "lat": 37.9694143,
+  "precision": "exact",
+  "locationBasis": "OSM way 183388263",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "R. S. Holway",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 207,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "San Anselmo Theological Seminary is a stone building on a rocky knoll, not tied by rods. The tower of the library fell, part of it crashing thru the roof to the first floor.",
+    "capture": "quakes-fires-lawson-towns.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-san-rafael",
+  "name": "San Rafael earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.53112,
+  "lat": 37.97362,
+  "precision": "area",
+  "locationBasis": "GNIS 1659589",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "R. S. Holway",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 207,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "At the Hotel San Rafael 2 chimneys fell on the roof and porch. At the cemetery, 2 miles north of San Rafael, only 3 monuments and some 8 crosses fell.",
+    "capture": "quakes-fires-lawson-towns.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "Frank M. Watson",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 207,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "At the Grand Central Hotel, 720 Fourth Street, on level land, an up-and-down motion was felt, then an oscillation from east to west.",
+    "capture": "quakes-fires-lawson-towns.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-novato",
+  "name": "Novato earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.56972,
+  "lat": 38.10742,
+  "precision": "area",
+  "locationBasis": "GNIS 277612",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "F. M. Watson",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 208,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "In the grocery store canned goods were tipt south on shelves running north and south. Chimneys as a rule were not damaged, but the top of Mr. Scott's chimney moved 1 inch to the southwest. Two clocks were stopt.",
+    "capture": "quakes-fires-lawson-towns.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-sausalito",
+  "name": "Sausalito earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.48529,
+  "lat": 37.85917,
+  "precision": "area",
+  "locationBasis": "GNIS 277597",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "F. M. Watson",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 208,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "Nearly all chimneys were thrown, most of them falling about northwest. Mr. Landon's 1-story house, on a hill about 125 feet above sea-level on hard rock, was moved slightly to the west on its foundations. On this house 2 chimneys fell to the west. The earth was cracked on the low ground near the station, the fissures running north and south.",
+    "capture": "quakes-fires-lawson-towns.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-lighthouse",
+  "name": "Lighthouse earthquake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -123.02315,
+  "lat": 37.99562,
+  "precision": "exact",
+  "locationBasis": "OSM way 274178212",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 195,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "At Point Reyes Light-house the heavy mechanism controlling the light was shifted several inches on its base. A lens \"jumped\" from its ways. It was so held in place by dowel pins",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-bear-valley",
+  "name": "Bear Valley quake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.81327,
+  "lat": 37.98689,
+  "precision": "area",
+  "locationBasis": "GNIS 233470",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "G. K. Gilbert",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 195,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The most striking evidence of violence was shown by the trees. A few were thrown down, including oaks and spruces; branches were broken from others and some spruces had lost their tops.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-marshall-hotel",
+  "name": "Marshall hotel quake",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.89418,
+  "lat": 38.16048,
+  "precision": "approximate",
+  "locationBasis": "GNIS 228136 Marshall",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "R. S. Holway",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 197,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "At Marshall's a hotel and a stable built on the west side of the track and on underpinning, resting in the tidal flat, went easily and gently into the bay. The occupants of the hotel did not realize that the hotel had fallen, but at first thought the water had risen.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-cypress-grove",
+  "name": "Cypress Grove wave",
+  "altNames": [
+   "Tomales Bay wave"
+  ],
+  "kind": "earthquake",
+  "lon": -122.90056,
+  "lat": 38.16576,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658365",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "R. S. Holway",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 198,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "George H. Covert, of Cypress Grove, about 0.5 mile north of Marshall's, states that on the morning of April 18 he saw a wave 8 to 10 feet high, and white-capped, come broadside on to the east side of the bay immediately after the shock.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-hamlet-landslide",
+  "name": "Hamlet landslide",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.92557,
+  "lat": 38.2077,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658702 Hamlet",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "R. S. Holway",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 197,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "At Hamlet quite an extensive landslide has started in the hillside above the track.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   },
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "R. S. Holway",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 197,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "a trestle-work which had been filled in settled, leaving the trestle-work some 2 feet above.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-tomales",
+  "name": "Tomales church quake",
+  "altNames": [
+   "Catholic Church"
+  ],
+  "kind": "earthquake",
+  "lon": -122.90557,
+  "lat": 38.24631,
+  "precision": "approximate",
+  "locationBasis": "GNIS 236439 Tomales",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "R. S. Holway",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 198,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The Catholic Church, a fine-looking stone building, was completely wrecked … A brick chimney on the United States Hotel was pitched north and went over the porch, falling in the street.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-tomales-slide",
+  "name": "Tomales landslide",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.9054,
+  "lat": 38.24673,
+  "precision": "approximate",
+  "locationBasis": "OSM node 150941426 Tomales; source: just north of depot",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "R. S. Holway",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 198,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "Just north of the depot there was an extensive landslide along the railroad, which threw one track over the other.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-dillon-beach",
+  "name": "Dillon's Beach",
+  "altNames": [],
+  "kind": "earthquake",
+  "lon": -122.96529,
+  "lat": 38.25076,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658420",
+  "from": 1906,
+  "to": 1906,
+  "dateBasis": "earthquake of April 18, 1906",
+  "quotes": [
+   {
+    "source": "The California Earthquake of April 18, 1906. Report of the State Earthquake Investigation Commission",
+    "author": "R. S. Holway",
+    "publisher": "Carnegie Institution of Washington",
+    "year": 1908,
+    "page": 198,
+    "url": "https://archive.org/details/californiaearthq8712cali",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "Chimneys were thrown from the small cottages, but one chimney on the main building remained standing.",
+    "capture": "quakes-fires-lawson-marin.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-nicasio-1878",
+  "name": "Nicasio wildfire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.69861,
+  "lat": 38.06159,
+  "precision": "area",
+  "locationBasis": "GNIS 1659226 Nicasio",
+  "from": 1878,
+  "to": 1878,
+  "dateBasis": "1878",
+  "quotes": [
+   {
+    "source": "1878 Nicasio Wildfire",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": null,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1878-nicasio-wildfire",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "1,500 acres of timber, chaparral, and grass burned in Nicasio",
+    "capture": "quakes-fires-mfh1878.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-blithedale-1881",
+  "name": "Blithedale fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.54903,
+  "lat": 37.9245,
+  "precision": "area",
+  "locationBasis": "GNIS 219453 Blithedale Ridge",
+  "from": 1881,
+  "to": 1881,
+  "dateBasis": "1881",
+  "quotes": [
+   {
+    "source": "1881 Forest Fire Blithedale Canyon Mill Valley",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": null,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1881-forest-fire-blithedale-canyon-mill-valley",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "65,000 acres burned for seven days",
+    "capture": "quakes-fires-mfh1881.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-san-rafael-bolinas-1890",
+  "name": "Bolinas fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.61775,
+  "lat": 37.95,
+  "precision": "area",
+  "locationBasis": "GNIS 219608 Bolinas Ridge; source: San Rafael to Bolinas",
+  "from": 1890,
+  "to": 1890,
+  "dateBasis": "1890",
+  "quotes": [
+   {
+    "source": "1890 Forest Fire San Rafael to Bolinas",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": null,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1890-forest-fire-san-rafael-to-bolinas",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "More than 8,000 acres burned between san rafael and bolinas",
+    "capture": "quakes-fires-mfh1890.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-bill-williams-1891",
+  "name": "Bill William's Gulch",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.57722,
+  "lat": 37.95498,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230609 Phoenix Lake; gulch above its dam",
+  "from": 1891,
+  "to": 1891,
+  "dateBasis": "1891",
+  "quotes": [
+   {
+    "source": "San Francisco Chronicle, June 29, 1891",
+    "author": null,
+    "publisher": null,
+    "year": 1891,
+    "page": null,
+    "url": "https://marinfirehistory.org/1891-forest-fire-bill-williams-gulch.html",
+    "rights": "public-domain",
+    "type": "newspaper",
+    "text": "A fire started in Bill William's Gulch at the base of Mount Tamalpais, swept the sides of the mountains, the dense woods back of Toss [Ross] Station, those near Lagunitas, the Kent property, covering 12,000 acres. It destroyed immense quantities of timber, miles of fences, and many acres of pasture.",
+    "capture": "quakes-fires-chronicle1891.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-bolinas-ridge-1904",
+  "name": "Bolinas Ridge",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.61775,
+  "lat": 37.90804,
+  "precision": "area",
+  "locationBasis": "GNIS 219608",
+  "from": 1904,
+  "to": 1904,
+  "dateBasis": "1904",
+  "quotes": [
+   {
+    "source": "The Fire That Made History in Marin",
+    "author": "Dewey S. Livingston",
+    "publisher": "Marin County Fire History",
+    "year": 1986,
+    "page": null,
+    "url": "https://marinfirehistory.org/1945-the-mill-fire-carson-canyon.html",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "A huge fire on Bolinas Ridge in 1904 burned ranch houses",
+    "capture": "quakes-fires-livingston.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-tamalpais-1913",
+  "name": "Tamalpais fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.58854,
+  "lat": 37.92724,
+  "precision": "area",
+  "locationBasis": "GNIS 1659122 Middle Peak",
+  "from": 1913,
+  "to": 1913,
+  "dateBasis": "1913",
+  "quotes": [
+   {
+    "source": "1913 Mt. Tamalpais, Larkspur, and Muir Woods Fire",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": null,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1913-mt-tamalpais-larkspur-and-muir-woods-fire",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "Over 7,000 people fought the fire on Mount Tamalpais in 1913.",
+    "capture": "quakes-fires-mfh1913.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-inverness-ridge-1917",
+  "name": "Inverness Ridge",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.87386,
+  "lat": 38.0888,
+  "precision": "area",
+  "locationBasis": "GNIS 255199 Mount Vision",
+  "from": 1917,
+  "to": 1917,
+  "dateBasis": "1917",
+  "quotes": [
+   {
+    "source": "1917 Inverness Ridge Wildfire",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": null,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1917-inverness-ridge-wildfire",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "1917 Inverness Ridge Wildfire … 2,000 acres",
+    "capture": "quakes-fires-mfh1917.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-muir-woods-1919",
+  "name": "Muir Woods",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.5717113,
+  "lat": 37.8934361,
+  "precision": "area",
+  "locationBasis": "OSM way 125871922 Muir Woods Road",
+  "from": 1919,
+  "to": 1919,
+  "dateBasis": "1919",
+  "quotes": [
+   {
+    "source": "1919 Muir Woods and Mt. Tam",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": null,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1919-muir-woods-and-mt-tam",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "A fire in Muir Woods and on Mt. Tam burned 40 homes",
+    "capture": "quakes-fires-mfh1919.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-sausalito-1919",
+  "name": "Sausalito fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.48547,
+  "lat": 37.85903,
+  "precision": "area",
+  "locationBasis": "OSM node 150948838 Sausalito",
+  "from": 1919,
+  "to": 1919,
+  "dateBasis": "1919",
+  "quotes": [
+   {
+    "source": "Sausalito News, September 1919",
+    "author": "Walter R. Walker",
+    "publisher": "Marin County Fire History",
+    "year": 1919,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1919-sausalito-hills",
+    "rights": "public-domain",
+    "type": "newspaper",
+    "text": "My men for the twenty-four hours previous to the time the fire started up in South Sausalito yesterday afternoon, have been busy fighting the fire that started in Wildwood Glen and spread Into South Sausalito",
+    "capture": "quakes-fires-news1919.txt"
+   },
+   {
+    "source": "Sausalito News, September 1919",
+    "author": "Walter R. Walker",
+    "publisher": "Marin County Fire History",
+    "year": 1919,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1919-sausalito-hills",
+    "rights": "public-domain",
+    "type": "newspaper",
+    "text": "When we returned there the whole hillside near Sausalito Boulevard was ablaze. Trustee Manuel Flores told me that from his home he saw a mass of fire rolling down the hill and in a few minutes everything was ablaze.",
+    "capture": "quakes-fires-news1919.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-tomales-1920",
+  "name": "Tomales fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.9054,
+  "lat": 38.24673,
+  "precision": "area",
+  "locationBasis": "OSM node 150941426 Tomales",
+  "from": 1920,
+  "to": 1920,
+  "dateBasis": "1920",
+  "quotes": [
+   {
+    "source": "The Great Tomales Fire",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": null,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1920-the-great-tomales-fire",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "Fire destroyed most of the West Marin Town of Tomales in May of 1920",
+    "capture": "quakes-fires-mfh1920.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-tavern-1923",
+  "name": "Tamalpais Tavern",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.57781,
+  "lat": 37.929,
+  "precision": "approximate",
+  "locationBasis": "GNIS 222916 East Peak; source: on the summit",
+  "from": 1923,
+  "to": 1923,
+  "dateBasis": "1923",
+  "quotes": [
+   {
+    "source": "Oakland Tribune, July 1, 1923",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": 1923,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1923-tavern-of-tamalpais-burns-down",
+    "rights": "public-domain",
+    "type": "newspaper",
+    "text": "Mount Tamalpais Tavern located on the summit of the mountain of the same name, known to tourists from all over the world as one of the principal sightseeing attractions of this section of California, burned to the ground tonight on a spectacular fire which is still burning in the brush of the mountainside where it started.",
+    "capture": "quakes-fires-tavern1923.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-woodacre-1923",
+  "name": "Woodacre fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.64527,
+  "lat": 38.01271,
+  "precision": "area",
+  "locationBasis": "GNIS 1652657 Woodacre",
+  "from": 1923,
+  "to": 1923,
+  "dateBasis": "1923",
+  "quotes": [
+   {
+    "source": "Sausalito News, September 22, 1923",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": 1923,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1923-wildfires-including-ignacio-to-bolinas-ridge-fairfax",
+    "rights": "public-domain",
+    "type": "newspaper",
+    "text": "At Woodacre, only five houses out of thirty-five were left standing.",
+    "capture": "quakes-fires-news1923.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-ignacio-bolinas-1923",
+  "name": "Ignacio fire",
+  "altNames": [
+   "Ignacio to Bolinas"
+  ],
+  "kind": "fire",
+  "lon": -122.6401,
+  "lat": 38.0041,
+  "precision": "area",
+  "locationBasis": "CAL FIRE perimeter 1923",
+  "from": 1923,
+  "to": 1923,
+  "dateBasis": "1923",
+  "quotes": [
+   {
+    "source": "Sausalito News, September 22, 1923",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": 1923,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1923-wildfires-including-ignacio-to-bolinas-ridge-fairfax",
+    "rights": "public-domain",
+    "type": "newspaper",
+    "text": "The fire then went through the valley to Woodacre, burning the Hill, Bulltail, Lucchini and Dias ranches.",
+    "capture": "quakes-fires-news1923.txt"
+   },
+   {
+    "source": "Sausalito News, September 22, 1923",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": 1923,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1923-wildfires-including-ignacio-to-bolinas-ridge-fairfax",
+    "rights": "public-domain",
+    "type": "newspaper",
+    "text": "It then started going over the Fairfax ridge and the Bolinas ridge burning everything in its way.",
+    "capture": "quakes-fires-news1923.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-mill-valley-1929",
+  "name": "Mill Valley fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.5619,
+  "lat": 37.9211,
+  "precision": "area",
+  "locationBasis": "CAL FIRE perimeter 1929 MILL VALLEY",
+  "from": 1929,
+  "to": 1929,
+  "dateBasis": "1929",
+  "quotes": [
+   {
+    "source": "Mill Valley, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mill_Valley,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "text": "The Great Fire raged for several days in early July and nearly destroyed the fledgling city. It ravaged much of Mt. Tam (including the Tavern and 117 homes) and the city itself was spared only by a change in wind direction.",
+    "capture": "quakes-fires-wp-millvalley.txt"
+   },
+   {
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter and John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://npshistory.com/publications/muwo/hrs-2006.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "text": "the worst fire ever to strike burned more than 2,500 acres",
+    "capture": "quakes-fires-muwo.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-carson-1945",
+  "name": "Carson Canyon",
+  "altNames": [
+   "Mill Fire"
+  ],
+  "kind": "fire",
+  "lon": -122.6935,
+  "lat": 37.98373,
+  "precision": "area",
+  "locationBasis": "GNIS 226521 Kent Lake; source: near the dam site",
+  "from": 1945,
+  "to": 1945,
+  "dateBasis": "1945",
+  "quotes": [
+   {
+    "source": "The Fire That Made History in Marin",
+    "author": "Dewey S. Livingston",
+    "publisher": "Marin County Fire History",
+    "year": 1986,
+    "page": null,
+    "url": "https://marinfirehistory.org/1945-the-mill-fire-carson-canyon.html",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "two fires joined to produce the largest blaze in Marin County history",
+    "capture": "quakes-fires-livingston.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-vision-1995",
+  "name": "Vision Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.8688,
+  "lat": 38.0439,
+  "precision": "area",
+  "locationBasis": "CAL FIRE perimeter 1995 VISION",
+  "from": 1995,
+  "to": 1995,
+  "dateBasis": "1995",
+  "quotes": [
+   {
+    "source": "Mount Vision Fire",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mount_Vision_Fire",
+    "rights": "open",
+    "type": "wikipedia",
+    "text": "The Mount Vision Fire was a wildfire that burned 12,354 acres (4,999 ha) of land on the Point Reyes National Seashore peninsula in northern California during October 1995. The fire, which was started by an incompletely extinguished campfire, destroyed 45 homes in Inverness Park.",
+    "capture": "quakes-fires-wp-vision.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-woodward-2020",
+  "name": "Woodward Fire",
+  "altNames": [],
+  "kind": "fire",
+  "lon": -122.823,
+  "lat": 38.0244,
+  "precision": "area",
+  "locationBasis": "CAL FIRE perimeter 2020 WOODWARD",
+  "from": 2020,
+  "to": 2020,
+  "dateBasis": "2020",
+  "quotes": [
+   {
+    "source": "Woodward Fire - August 2020",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "text": "On Tuesday, August 18, a second fire, initially named the 4-6 Fire and later renamed the Woodward Fire, was found nearby and, aided by gusty winds, quickly grew in size.",
+    "capture": "quakes-fires-woodward.txt"
+   },
+   {
+    "source": "Woodward Fire - August 2020",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_woodwardfire.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "text": "By Thursday, October 1, 2020, the Woodward Fire was 100% contained at 4,929 acres in size.",
+    "capture": "quakes-fires-woodward.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-flood-1925",
+  "name": "Ross flood",
+  "altNames": [],
+  "kind": "flood",
+  "lon": -122.55498,
+  "lat": 37.96242,
+  "precision": "area",
+  "locationBasis": "OSM node 150943407 Ross",
+  "from": 1925,
+  "to": 1925,
+  "dateBasis": "1925",
+  "quotes": [
+   {
+    "source": "1925 Storm Wreaks Havoc",
+    "author": "Scott Fletcher",
+    "publisher": "Marin History Museum",
+    "year": 2022,
+    "page": null,
+    "url": "https://www.marinhistory.org/?p=873",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "more than seven inches of rain fell in the Ross Valley",
+    "capture": "quakes-fires-marinhist1925.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-flood-1955",
+  "name": "Corte Madera flood",
+  "altNames": [],
+  "kind": "flood",
+  "lon": -122.55501,
+  "lat": 37.9625,
+  "precision": "approximate",
+  "locationBasis": "GNIS 277587 Ross gage",
+  "from": 1955,
+  "to": 1955,
+  "dateBasis": "December 1955 flood",
+  "quotes": [
+   {
+    "source": "Flood of January 1982 in the San Francisco Bay Area, California",
+    "author": null,
+    "publisher": "U.S. Geological Survey",
+    "year": 1988,
+    "page": null,
+    "url": "https://pubs.usgs.gov/wri/1988/4236/report.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The December 1955 flood is maximum of record at four of the six sites, and at Corte Madera Creek at Ross it is the second highest of record.",
+    "capture": "quakes-fires-usgs-wri.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-flood-1982",
+  "name": "Ross Valley flood",
+  "altNames": [
+   "San Anselmo flood"
+  ],
+  "kind": "flood",
+  "lon": -122.56168,
+  "lat": 37.97473,
+  "precision": "area",
+  "locationBasis": "GNIS 277591",
+  "from": 1982,
+  "to": 1982,
+  "dateBasis": "January 3–5, 1982",
+  "quotes": [
+   {
+    "source": "Rainfall, Streamflow, and Flooding",
+    "author": null,
+    "publisher": "Friends of Corte Madera Creek Watershed",
+    "year": null,
+    "page": null,
+    "url": "https://friendsofcortemaderacreek.org/the-watershed/rainfall-streamflow-and-flooding/",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "The flood of January 3-5, 1982 was the largest on record",
+    "capture": "quakes-fires-cmc.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-flood-2005",
+  "name": "San Anselmo flood",
+  "altNames": [],
+  "kind": "flood",
+  "lon": -122.5615,
+  "lat": 37.97443,
+  "precision": "area",
+  "locationBasis": "OSM node 150980690 San Anselmo",
+  "from": 2005,
+  "to": 2005,
+  "dateBasis": "December 2005 storm",
+  "quotes": [
+   {
+    "source": "Insurance Journal, January 22, 2006",
+    "author": null,
+    "publisher": "Insurance Journal",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.insurancejournal.com/magazines/mag-features/2006/01/22/151316.htm",
+    "rights": "copyright",
+    "type": "newspaper",
+    "text": "In San Anselmo, 180 homes and businesses suffered approximately $40 million in damages",
+    "capture": "quakes-fires-ij2006.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-inverness-debris-1982",
+  "name": "Redwood Avenue slide",
+  "altNames": [
+   "Inverness slides"
+  ],
+  "kind": "other",
+  "lon": -122.85694,
+  "lat": 38.10103,
+  "precision": "area",
+  "locationBasis": "OSM node 150973394 Inverness",
+  "from": 1982,
+  "to": 1982,
+  "dateBasis": "January 1982 storm",
+  "quotes": [
+   {
+    "source": "Landslides, Floods, and Marine Effects of the Storm of January 3-5, 1982, in the San Francisco Bay Region, California",
+    "author": "Steven L. Reneau",
+    "publisher": "U.S. Geological Survey",
+    "year": 1988,
+    "page": null,
+    "url": "https://pubs.usgs.gov/pp/1988/1434/pp1434.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The debris torrent at Redwood Avenue continued across Sir Francis Drake Boulevard and into the bay because the canyon remains narrow to the base of the ridge.",
+    "capture": "quakes-fires-pp1434.txt"
+   },
+   {
+    "source": "Landslides, Floods, and Marine Effects of the Storm of January 3-5, 1982, in the San Francisco Bay Region, California",
+    "author": "Roberto J. Anima, Jennifer L. Bick and H. Edward Clifton",
+    "publisher": "U.S. Geological Survey",
+    "year": 1988,
+    "page": null,
+    "url": "https://pubs.usgs.gov/pp/1988/1434/pp1434.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "The only major landslide entering the bay was a log surge at Redwood Avenue",
+    "capture": "quakes-fires-pp1434.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-first-valley-1982",
+  "name": "First Valley slide",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.85695,
+  "lat": 38.10104,
+  "precision": "area",
+  "locationBasis": "GNIS 1658827 Inverness",
+  "from": 1982,
+  "to": 1982,
+  "dateBasis": "January 1982 storm",
+  "quotes": [
+   {
+    "source": "Landslides, Floods, and Marine Effects of the Storm of January 3-5, 1982, in the San Francisco Bay Region, California",
+    "author": "Steven L. Reneau",
+    "publisher": "U.S. Geological Survey",
+    "year": 1988,
+    "page": null,
+    "url": "https://pubs.usgs.gov/pp/1988/1434/pp1434.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "trees were effective in deflecting the force of the debris torrent away from most buildings",
+    "capture": "quakes-fires-pp1434.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-hurricane-gulch-1982",
+  "name": "Hurricane Gulch slide",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.48529,
+  "lat": 37.85917,
+  "precision": "area",
+  "locationBasis": "GNIS 277597 Sausalito",
+  "from": 1982,
+  "to": 1982,
+  "dateBasis": "January 1982 storm",
+  "quotes": [
+   {
+    "source": "Landslides, Floods, and Marine Effects of the Storm of January 3-5, 1982, in the San Francisco Bay Region, California",
+    "author": "Stephen D. Ellen",
+    "publisher": "U.S. Geological Survey",
+    "year": 1988,
+    "page": null,
+    "url": "https://pubs.usgs.gov/pp/1988/1434/pp1434.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "A more noteworthy exception was the event at Hurricane Gulch near Sausalito (Smith and Hart, 1982, p. 148-149), which occurred 22 hours after rainfall had ended.",
+    "capture": "quakes-fires-pp1434.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-waldo-grade-1982",
+  "name": "Waldo Grade slide",
+  "altNames": [],
+  "kind": "road",
+  "lon": -122.50358,
+  "lat": 37.87104,
+  "precision": "approximate",
+  "locationBasis": "OSM node 150938270 Waldo",
+  "from": 1982,
+  "to": 1982,
+  "dateBasis": "January 1982 storm",
+  "quotes": [
+   {
+    "source": "Landslides, Floods, and Marine Effects of the Storm of January 3-5, 1982, in the San Francisco Bay Region, California",
+    "author": "Carol Lavopa Creasey",
+    "publisher": "U.S. Geological Survey",
+    "year": 1988,
+    "page": 200,
+    "url": "https://pubs.usgs.gov/pp/1988/1434/pp1434.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "text": "U.S. Highway 101, the major route connecting Marin County to San Francisco, was closed for 24 hours as a result of a landslide on the Waldo Grade. This closure isolated Marin County from the San Francisco peninsula",
+    "capture": "quakes-fires-pp1434-p200-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-pbm-crash-1944",
+  "name": "Tamalpais crash",
+  "altNames": [
+   "Navy plane crash"
+  ],
+  "kind": "crash",
+  "lon": -122.5969,
+  "lat": 37.92404,
+  "precision": "area",
+  "locationBasis": "GNIS 235989 Mount Tamalpais; source: on the mountain",
+  "from": 1944,
+  "to": 1944,
+  "dateBasis": "1944",
+  "quotes": [
+   {
+    "source": "Mount Tamalpais",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mount_Tamalpais",
+    "rights": "open",
+    "type": "wikipedia",
+    "text": "In late November 1944, a US Navy plane crashed into the mountain after developing engine trouble shortly after takeoff from Alameda Naval Air Station. All eight aviators on board were killed.",
+    "capture": "quakes-fires-wp-tam.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-b17-crash-1946",
+  "name": "White Hill",
+  "altNames": [
+   "B-17 crash"
+  ],
+  "kind": "crash",
+  "lon": -122.62697,
+  "lat": 37.99498,
+  "precision": "approximate",
+  "locationBasis": "GNIS 237643",
+  "from": 1946,
+  "to": 1946,
+  "dateBasis": "1946",
+  "quotes": [
+   {
+    "source": "Fairfax, California B-17 crash",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Fairfax,_California_B-17_crash",
+    "rights": "open",
+    "type": "wikipedia",
+    "text": "Early on the morning of May 16, 1946, a U.S. Army B-17 Flying Fortress aircraft crashed into White Hill (a.k.a. \"White's Hill\") near Fairfax, California. Two men were killed and six seriously injured.",
+    "capture": "quakes-fires-wp-b17.txt"
+   },
+   {
+    "source": "75 years later, here's what we know about a mysterious Cold War plane crash in Marin County",
+    "author": "Wayne Freedman",
+    "publisher": "ABC7",
+    "year": 2021,
+    "page": null,
+    "url": "https://abc7news.com/post/cold-war-history-plane-crash-marin-county-whites-hill-redwood-forest/10642394/",
+    "rights": "copyright",
+    "type": "newspaper",
+    "text": "an army B-17 with nine aboard crashed into White's Hill … killing three",
+    "capture": "quakes-fires-abc-b17.txt"
+   }
+  ]
+ },
+ {
+  "id": "quakes-fires-corsair-crash-1945",
+  "name": "West Peak",
+  "altNames": [
+   "Corsair crash"
+  ],
+  "kind": "crash",
+  "lon": -122.59693,
+  "lat": 37.92407,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1660148",
+  "from": 1945,
+  "to": 1945,
+  "dateBasis": "1945",
+  "quotes": [
+   {
+    "source": "The Fire That Made History in Marin",
+    "author": "Dewey S. Livingston",
+    "publisher": "Marin County Fire History",
+    "year": 1986,
+    "page": null,
+    "url": "https://marinfirehistory.org/1945-the-mill-fire-carson-canyon.html",
+    "rights": "copyright",
+    "type": "archive",
+    "text": "two Navy F4-U Corsair planes crashed head-on above the west peak",
+    "capture": "quakes-fires-livingston.txt"
+   }
+  ]
+ }
+]

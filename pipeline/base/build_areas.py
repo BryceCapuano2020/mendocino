@@ -8,6 +8,7 @@ from shapely.geometry import LineString, Point
 
 from area import SETTINGS
 from common import RAW, load
+from sea import sea
 from geo import AREA, MILE, clipped, feature, geom, meters, parts, title
 
 
@@ -23,11 +24,22 @@ def polygons(features):
                 yield f["properties"], shaped
 
 
+SMALL = 1.5e6
+
+
+def outline(g):
+    kept = [shapely.Polygon(p.exterior, [r for r in p.interiors if meters(shapely.Polygon(r)).area > SMALL])
+            for p in parts(g, "Polygon") if meters(p).area > SMALL]
+    return shapely.union_all(kept)
+
+
 def boundary():
     out = []
-    for source, kind, key in [("usfs_forest", "forest", "forestname"), ("counties", "county", "NAME")]:
-        out += [feature(g, {"kind": kind, "name": title(p[key])}, 6)
-                for p, g in polygons(load(source))]
+    for source, kind, key in [("usfs_forest", "forest", "forestname"), ("nps_boundary", "park", "UNIT_NAME"), ("counties", "county", "NAME")]:
+        for p, g in polygons(load(source)):
+            shown = outline(g) if kind == "park" else g
+            if not shown.is_empty:
+                out.append(feature(shown, {"kind": kind, "name": title(p[key])}, 6))
     return out
 
 
@@ -43,6 +55,7 @@ def wilderness():
         if name in seen:
             continue
         out.append(feature(g, {"name": name + " Wilderness"}))
+    out += [feature(g, {"name": p["NAME"]}) for p, g in polygons(load("wilderness")) if p["Agency"] in ("NPS", "FWS")]
     return out
 
 
@@ -66,7 +79,7 @@ def rings(members, role):
 
 
 def water():
-    out = []
+    out = [feature(polygon, {}, 6) for polygon in parts(sea(), "Polygon")]
     for e in elements("water"):
         tags = e.get("tags", {})
         if tags.get("water") in ("wastewater", "basin") or "waterway" in tags:
@@ -250,7 +263,8 @@ def osm_site_kind(tags):
 
 def sites():
     forests = [g for p, g in polygons(load("usfs_forest")) if p["forestname"] in SETTINGS["forests"]]
-    forest = shapely.union_all(forests).buffer(0.05) if forests else AREA
+    public = [g for name in ("nps_boundary", "holdings") for _, g in polygons(load(name))]
+    forest = shapely.union_all(forests).buffer(0.05) if forests else shapely.union_all(public) if public else AREA
     shapely.prepare(forest)
     kept = []
     for f in load("usfs_recsite"):

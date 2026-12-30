@@ -33,6 +33,8 @@
 | `forests` | National forests whose gates and fords are shown. Empty means the whole area |
 | `rules` | Files in `rules/`. Without one, land shows only its owner |
 | `fires` | `calfire` in California, `nifc` elsewhere |
+| `holdings` | Optional. `cpad` names state, county, district and land trust land in California |
+| `hide` | Optional. Switches to leave out, by `id` in `web/src/style.ts` |
 | `peakFeet` | Optional. Four falling heights that set how early peaks appear |
 | `layers` | Any of `base fires land burn contours relief dem forest oldmaps`. `base` is required |
 | `subjects` | Legend order, labels and colors. One places file each |

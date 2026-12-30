@@ -1,0 +1,1921 @@
+[
+ {
+  "id": "ranches-home-ranch",
+  "name": "Home Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.90625,
+  "lat": 38.07241,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, \"Home Ranch\"",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "Construction of the Shafters' first ranch began in 1857; 2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With N Ranch And Home Ranch",
+  "quotes": [
+   {
+    "text": "Construction of the Shafters' first ranch began in 1857, when the house at Home Ranch near the geographic center of the peninsula was built. During the next two or three years, Home Ranch developed as an experimental ranch",
+    "source": "Ranching History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2024,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-rh"
+   },
+   {
+    "text": "Of all the Point Reyes ranches, Home Ranch is the oldest and best preserved.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 363,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p380"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-pierce-ranch",
+  "name": "Upper Pierce Ranch",
+  "altNames": [
+   "Pierce Point Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.9546,
+  "lat": 38.1899,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Tomales 1954, \"Upper Pierce Ranch\"",
+  "from": 1858,
+  "to": 1973,
+  "dateBasis": "July 1858 ... The following December Pierce purchased the Tomales Point tract; ceased operations in 1973",
+  "quotes": [
+   {
+    "text": "There is no more extensive dairy in the township than that owned by A. J. Pierce on Tomales Point, and none are better conducted",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   },
+   {
+    "text": "The Pierce Ranch on Tomales Point ceased operations in 1973. Three years later, Congress authorized creation of the wilderness area incorporating that ranch as habitat for the reintroduction of tule elk.",
+    "source": "Ranching History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2024,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-rh"
+   },
+   {
+    "text": "Since Mendoza had recruited his ranch hands in the Azores",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 463,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p482"
+   }
+  ]
+ },
+ {
+  "id": "ranches-lower-pierce",
+  "name": "Lower Pierce Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.97872,
+  "lat": 38.22358,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Tomales 1954, \"Lower Pierce Ranch\"",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "contains two thousand acres, which, for the sake of convenience, is divided into two tracts, with milk houses and other appliances",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   }
+  ]
+ },
+ {
+  "id": "ranches-elk-reserve",
+  "name": "Tule Elk Reserve",
+  "altNames": [
+   "Tomales Point"
+  ],
+  "kind": "wilderness",
+  "lon": -122.965,
+  "lat": 38.205,
+  "precision": "area",
+  "locationBasis": "Tomales Point, between the two Pierce ranches on the Tomales 1954 topo",
+  "from": 1978,
+  "to": null,
+  "dateBasis": "reintroduce ... to Tomales Point ... in 1978",
+  "quotes": [
+   {
+    "text": "ten animals (eight females and two males) were transplanted from an existing reintroduced herd in the San Luis National Wildlife Refuge near Los Baños to a 2,600-acre fenced enclosure on Tomales Point in 1978.",
+    "source": "Tule Elk",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2023,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/nature/tule_elk.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-elk"
+   },
+   {
+    "text": "The plan calls for removal of a tule elk enclosure fence and all temporary water systems installed during the most recent drought.",
+    "source": "Point Reyes issues a final decision on the Tomales Point Area Plan",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2024,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/news/newsreleases-20241202-tomales-point-area-plan-ea-finding-of-no-significant-impact.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-elkfinal"
+   }
+  ]
+ },
+ {
+  "id": "ranches-a-ranch",
+  "name": "A Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.9951,
+  "lat": 38.0002,
+  "precision": "approximate",
+  "locationBasis": "OSM Chimney Rock Road fork and buildings at BM 283, USGS 7.5-minute topo Drakes Bay 1953",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "Buell settled the extreme end of the Point in 1857; 2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With A Ranch And E Ranch",
+  "quotes": [
+   {
+    "text": "A Ranch is surrounded on three sides by the Pacific Ocean and Drakes Bay,",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 85,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p100"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-b-ranch",
+  "name": "B Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.98856,
+  "lat": 38.01557,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, ranch buildings east of highway north of Point Reyes School; Livingston description",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "Farmer and Medbury's settlement date probably was late in 1857; 2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With B Ranch",
+  "quotes": [
+   {
+    "text": "B Ranch is located near the tip of the Point Reyes Peninsula",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 101,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p116"
+   },
+   {
+    "text": "Tanner & Medbury occupy about 1,000 acres on the \"Point,\" which is all fenced, and is used for grazing of the stock and dairy use. They have 100 head of dairy stock,",
+    "source": "Warren 1862 account, in Ranching on the Point Reyes Peninsula",
+    "author": "John Quincy Adams Warren",
+    "publisher": "National Park Service",
+    "year": 1862,
+    "page": 103,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-hrs-p118"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-c-ranch",
+  "name": "C Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.9811,
+  "lat": 38.0407,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, buildings on both sides of highway; Livingston description",
+  "from": 1859,
+  "to": null,
+  "dateBasis": "Oliver Allen ... arriving in 1859; 2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With C Ranch And D Ranch",
+  "quotes": [
+   {
+    "text": "Allen may have been the first to settle at C Ranch, arriving in 1859.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 125,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p140"
+   },
+   {
+    "text": "The worker is a very simple device, and is known as the Allen patent, it having been invented by Captain Oliver Allen, of Sonoma county",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-d-ranch",
+  "name": "D Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.96249,
+  "lat": 38.03547,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, \"D Ranch\"",
+  "from": null,
+  "to": null,
+  "dateBasis": "2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With C Ranch And D Ranch",
+  "quotes": [
+   {
+    "text": "D Ranch sits on a level ridgetop on a finger of land",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 141,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p156"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-e-ranch",
+  "name": "E Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.9718,
+  "lat": 38.0581,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, buildings at BM 237; Livingston description",
+  "from": 1872,
+  "to": null,
+  "dateBasis": "completed E Ranch before the end of September 1872; 2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With A Ranch And E Ranch",
+  "quotes": [
+   {
+    "text": "completed E Ranch before the end of September 1872.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 155,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p170"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-f-ranch",
+  "name": "F Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.9573,
+  "lat": 38.08,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, head of Creamery Bay; Livingston description",
+  "from": null,
+  "to": null,
+  "dateBasis": "2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With F Ranch",
+  "quotes": [
+   {
+    "text": "F Ranch can only be listed as a historic site with no remaining structures.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 173,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p188"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-g-ranch",
+  "name": "G Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.93716,
+  "lat": 38.09558,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, buildings at highway bend; Livingston description",
+  "from": 1872,
+  "to": null,
+  "dateBasis": "Claussen lived at G Ranch, one of the first two to be completed by 1872; 2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With G Ranch",
+  "quotes": [
+   {
+    "text": "lived at G Ranch, one of the first two to be completed by 1872.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 190,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p205"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "ranches-h-ranch",
+  "name": "H Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.92625,
+  "lat": 38.11646,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, \"H Ranch\"",
+  "from": 1858,
+  "to": null,
+  "dateBasis": "He moved his remaining cows to Point Reyes in 1858 ... to become H Ranch; 2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With H Ranch",
+  "quotes": [
+   {
+    "text": "He moved his remaining cows to Point Reyes in 1858",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 252,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p268"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-i-ranch",
+  "name": "I Ranch",
+  "altNames": [
+   "McClures Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.94018,
+  "lat": 38.13462,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Tomales 1954, \"McClures Ranch\"",
+  "from": null,
+  "to": null,
+  "dateBasis": "2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With I Ranch",
+  "quotes": [
+   {
+    "text": "Apparently the first to settle at I Ranch was John Abbott",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 267,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p283"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-j-ranch",
+  "name": "J Ranch",
+  "altNames": [
+   "Kehoe Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.93797,
+  "lat": 38.15992,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Tomales 1954, \"Kehoe Ranch\"",
+  "from": null,
+  "to": null,
+  "dateBasis": "2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With J Ranch",
+  "quotes": [
+   {
+    "text": "Three generations of the Kehoe family have operated the ranch",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 283,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p299"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-lairds-landing",
+  "name": "Lairds Landing",
+  "altNames": [
+   "K Ranch"
+  ],
+  "kind": "landing",
+  "lon": -122.9113,
+  "lat": 38.1595,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Tomales 1954, \"Lairds Landing\"",
+  "from": 1858,
+  "to": null,
+  "dateBasis": "Brothers George and Charles Laird leased the future site of K Ranch ... June 1, 1858",
+  "quotes": [
+   {
+    "text": "Brothers George and Charles Laird leased the future site of K Ranch",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 295,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p311"
+   },
+   {
+    "text": "Lairds Brothers, Tomales Point, have a large and extensive cheese dairy.",
+    "source": "Warren 1862 account, in Ranching on the Point Reyes Peninsula",
+    "author": "John Quincy Adams Warren",
+    "publisher": "National Park Service",
+    "year": 1862,
+    "page": 21,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-hrs-p36"
+   }
+  ]
+ },
+ {
+  "id": "ranches-l-ranch",
+  "name": "L Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.91246,
+  "lat": 38.13522,
+  "precision": "approximate",
+  "locationBasis": "OSM L Ranch Road end",
+  "from": null,
+  "to": null,
+  "dateBasis": "2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With L Ranch",
+  "quotes": [
+   {
+    "text": "last remaining intact (unaltered) dairy ranch built solely for tenant operation.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 312,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p328"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-m-ranch",
+  "name": "M Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.90469,
+  "lat": 38.10957,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, \"M Ranch\"",
+  "from": null,
+  "to": null,
+  "dateBasis": "2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With M Ranch",
+  "quotes": [
+   {
+    "text": "M Ranch enjoys a beautiful location and is very well maintained.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 321,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p337"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-n-ranch",
+  "name": "N Ranch",
+  "altNames": [
+   "Heims Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.9131,
+  "lat": 38.0883,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, buildings north of Home Ranch; Livingston description",
+  "from": 1869,
+  "to": null,
+  "dateBasis": "Abram Huff ... came to the ranch in 1869; 2025 closure or lease: Settlement Agreement names Departing Ranchers Associated With N Ranch And Home Ranch",
+  "quotes": [
+   {
+    "text": "Earliest known occupant of N Ranch was Abram Huff",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 333,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p349"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "ranches-u-ranch",
+  "name": "U Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.85366,
+  "lat": 38.01807,
+  "precision": "approximate",
+  "locationBasis": "OSM way 233668396 Coast Campground",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The U Ranch site is situated a stone's throw from the beach",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 207,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p222"
+   }
+  ]
+ },
+ {
+  "id": "ranches-y-ranch",
+  "name": "Y Ranch",
+  "altNames": [
+   "Phillips Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.81612,
+  "lat": 37.99243,
+  "precision": "approximate",
+  "locationBasis": "GNIS 253370 Kelham Beach; Livingston places the ranch there",
+  "from": 1899,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Y Ranch appeared on no maps until 1899",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 231,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p246"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "ranches-z-ranch",
+  "name": "Z Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.82919,
+  "lat": 38.04024,
+  "precision": "approximate",
+  "locationBasis": "OSM way 858348449 Sky Campground",
+  "from": null,
+  "to": 1927,
+  "dateBasis": "about 1927 ... apparently z ranch was abandoned at that time",
+  "quotes": [
+   {
+    "text": "The Wittenbergs, probably father and son, came to Point Reyes from North Carolina.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 237,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p252"
+   }
+  ]
+ },
+ {
+  "id": "ranches-w-ranch",
+  "name": "Bear Valley Ranch",
+  "altNames": [
+   "W Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.7981,
+  "lat": 38.0442,
+  "precision": "exact",
+  "locationBasis": "USGS 7.5-minute topo Inverness 1954, \"Bear Valley Ranch\"",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The former \"W\" or Bear Valley Ranch was early on designated as the new National Seashore’s headquarters.",
+    "source": "Ranching History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2024,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-rh"
+   },
+   {
+    "text": "Given the letter W in the Shafter dairy organization of the 1860s",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ]
+ },
+ {
+  "id": "ranches-muddy-hollow",
+  "name": "Muddy Hollow Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.86973,
+  "lat": 38.0491,
+  "precision": "approximate",
+  "locationBasis": "GNIS 229279 Muddy Hollow",
+  "from": 1857,
+  "to": 1952,
+  "dateBasis": "Steele brothers came in July of 1857; buildings torn down by 1952",
+  "quotes": [
+   {
+    "text": "the accepted date of the Steeles' arrival was July of 1857",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 101,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p116"
+   },
+   {
+    "text": "James Shafter bequeathed more poetic names like Drakes Head, Muddy Hollow, Oporto, and Sunnyside.",
+    "source": "Ranching History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2024,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-rh"
+   }
+  ]
+ },
+ {
+  "id": "ranches-schooner-landing",
+  "name": "Schooner Landing",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.9376,
+  "lat": 38.0807,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Drakes Bay 1953, \"Schooner Ldg (Site)\" on Schooner Bay below F Ranch",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The F Ranch schooner landing around 1915.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 183,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p198"
+   }
+  ]
+ },
+ {
+  "id": "ranches-drakes-oyster",
+  "name": "Drakes Bay Oyster",
+  "altNames": [
+   "Johnson's Oyster Company"
+  ],
+  "kind": "other",
+  "lon": -122.93194,
+  "lat": 38.08233,
+  "precision": "exact",
+  "locationBasis": "Wikipedia coordinates 38°04'57\"N 122°55'55\"W",
+  "from": null,
+  "to": 2014,
+  "dateBasis": "the business was terminated in December 2014",
+  "quotes": [
+   {
+    "text": "In 2011, the lease for the business operation was not renewed at the direction of the United States Secretary of the Interior. After a two-year court battle, the business was terminated in December 2014",
+    "source": "Drakes Bay Oyster Company",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Drakes_Bay_Oyster_Company",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "ranches-dboc"
+   },
+   {
+    "text": "\"Doc\" MacCrae, an ex-perodontist, raised the first oysters in Drakes Estero",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 383,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p400"
+   }
+  ]
+ },
+ {
+  "id": "ranches-south-end",
+  "name": "South End Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.74662,
+  "lat": 37.93418,
+  "precision": "approximate",
+  "locationBasis": "OSM node 4514811506 Palomarin Trailhead",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "South End Ranch was the southernmost of the Shafter dairy ranches.",
+    "source": "Ranching on the Point Reyes Peninsula",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1993,
+    "page": 349,
+    "url": "https://npshistory.com/publications/pore/hrs-ranching.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-hrs-p365"
+   }
+  ]
+ },
+ {
+  "id": "ranches-wilkins",
+  "name": "Wilkins Ranch",
+  "altNames": [
+   "Rancho Baulines"
+  ],
+  "kind": "ranch",
+  "lon": -122.7,
+  "lat": 37.9365,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Bolinas 1954, farm at head of Bolinas Lagoon",
+  "from": 1869,
+  "to": null,
+  "dateBasis": "In 1869 he purchased his present homestead",
+  "quotes": [
+   {
+    "text": "In 1869 he purchased his present homestead of one thousand three hundred and ninety-seven acres, just at the head of Bolinas bay, and is now engaged in the dairy business.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   },
+   {
+    "text": "the white farmhouse and outbuildings sit on a knoll surrounded by green fields",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ]
+ },
+ {
+  "id": "ranches-teixeira",
+  "name": "Teixeira Ranch",
+  "altNames": [
+   "Strain Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.71,
+  "lat": 37.947,
+  "precision": "area",
+  "locationBasis": "Pine Gulch north of Woodville (Dogtown), Bolinas 1954 topo; Livingston description",
+  "from": 1856,
+  "to": null,
+  "dateBasis": "the Strains (1856-1920)",
+  "quotes": [
+   {
+    "text": "the Strains (1856-1920) and the Teixeiras (1920-present).",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ]
+ },
+ {
+  "id": "ranches-hagmaier",
+  "name": "Hagmaier Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.7309,
+  "lat": 37.9706,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Double Point 1954; Livingston description",
+  "from": 1856,
+  "to": null,
+  "dateBasis": "Benjamin Miller settled in the upper Olema Valley as early as 1856",
+  "quotes": [
+   {
+    "text": "Hagmaier Ranch lies in the upper, or southern, end of the Olema Valley,",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "ranches-randall",
+  "name": "Randall Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.7351,
+  "lat": 37.98,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo San Geronimo and Double Point 1954; Livingston description",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "John Nelson and Wm. Randall came to Olema in June, 1857",
+  "quotes": [
+   {
+    "text": "John Nelson and Wm. Randall came to Olema in June, 1857, and bought fourteen hundred acres from Garcia",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   },
+   {
+    "text": "On June 7, 1860, Randall's neighbor Benjamin Miller killed him",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ]
+ },
+ {
+  "id": "ranches-giacomini",
+  "name": "Giacomini Ranch",
+  "altNames": [
+   "Muscio Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.754,
+  "lat": 37.9965,
+  "precision": "approximate",
+  "locationBasis": "South end of Five Brooks, GNIS 1658542; Livingston description",
+  "from": null,
+  "to": null,
+  "dateBasis": "2025 closure or lease: Settlement Agreement names Remaining Ranchers Associated With R. Giacomini Ranch",
+  "quotes": [
+   {
+    "text": "is squeezed into a narrow valley at a major bend in Olema Creek",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   },
+   {
+    "text": "the NPS has issued 20-year leases to seven beef ranch families in the north district of Golden Gate.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-stewart",
+  "name": "Stewart Ranch",
+  "altNames": [
+   "Olds Ranch",
+   "Woodside"
+  ],
+  "kind": "ranch",
+  "lon": -122.7634,
+  "lat": 38.0078,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Inverness 1954, largest complex north of Five Brooks; Livingston description",
+  "from": 1856,
+  "to": null,
+  "dateBasis": "Garcia sold ... to Daniel and Nelson Olds on September 25, 1856",
+  "quotes": [
+   {
+    "text": "Garcia sold 4,366 acres of his rancho to Daniel and Nelson Olds",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   },
+   {
+    "text": "Subsequently, Olds purchased a league of land",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   }
+  ]
+ },
+ {
+  "id": "ranches-truttman",
+  "name": "Truttman Ranch",
+  "altNames": [
+   "Bloom Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.7772,
+  "lat": 38.0253,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Inverness 1954; Livingston description",
+  "from": 1858,
+  "to": null,
+  "dateBasis": "Successful dairy businesses operated here from at least 1858 to 1974",
+  "quotes": [
+   {
+    "text": "Successful dairy businesses operated here from at least 1858 to 1974;",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "ranches-mcfadden",
+  "name": "McFadden Ranch",
+  "altNames": [
+   "Bordessa Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.7894,
+  "lat": 38.062,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Inverness 1954, halfway Olema to Point Reyes Station; Livingston description",
+  "from": null,
+  "to": null,
+  "dateBasis": "2025 closure or lease: Settlement Agreement names Remaining Ranchers Associated With Mcfadden Ranch",
+  "quotes": [
+   {
+    "text": "The McFaddens put beef cattle on the ranch",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   },
+   {
+    "text": "the NPS has issued 20-year leases to seven beef ranch families in the north district of Golden Gate.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-cheda",
+  "name": "Cheda Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.75945,
+  "lat": 38.0502,
+  "precision": "area",
+  "locationBasis": "GNIS 252816 Tocaloma; Livingston puts it east of Tocaloma",
+  "from": 1866,
+  "to": null,
+  "dateBasis": "sold Gaudenzio Cheda and Carlo Solari 932 acres ... on January 9, 1866; 2025 closure or lease: Settlement Agreement names Remaining Ranchers Associated With Mcisaac Ranch And Cheda Ranch",
+  "quotes": [
+   {
+    "text": "sold Gaudenzio Cheda and Carlo Solari 932 acres",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   },
+   {
+    "text": "the NPS has issued 20-year leases to seven beef ranch families in the north district of Golden Gate.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-san-geronimo",
+  "name": "San Geronimo Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.66388,
+  "lat": 38.01326,
+  "precision": "area",
+  "locationBasis": "GNIS 232399 San Geronimo",
+  "from": 1856,
+  "to": 1869,
+  "dateBasis": "1856 ... began the business of dairying; in 1869 ... divided and sold",
+  "quotes": [
+   {
+    "text": "in company with his brother, David S., began the\" business of dairying and stock raising on the San Geronimo ranch.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "ranches-nicasio-dairies",
+  "name": "Nicasio Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -122.6986,
+  "lat": 38.06159,
+  "precision": "area",
+  "locationBasis": "GNIS 1659226 Nicasio",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Butter is here, as elsewhere, the product, although the … business of dairying is not conducted on quite so large a scale, by individuals, as in some other sections.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   },
+   {
+    "text": "Louis Cheda. A native of Switzerland, born November 25, 1849. Came to America in 1864",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   }
+  ]
+ },
+ {
+  "id": "ranches-lafranchi",
+  "name": "Lafranchi Dairy",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.70206,
+  "lat": 38.06591,
+  "precision": "approximate",
+  "locationBasis": "OSM way 422719498 Nicasio Valley Cheese Company",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The current generation of Lafranchi dairy farmers paid homage to their Swiss heritage",
+    "source": "Lafranchi Brothers at Nicasio Valley Cheese Company",
+    "author": null,
+    "publisher": "Visit Marin",
+    "year": 2026,
+    "page": null,
+    "url": "https://visitmarin.org/culinary/the-farmer-the-market/lafranchi-brothers-at-nicasio-valley-cheese-company",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "ranches-lafr"
+   }
+  ]
+ },
+ {
+  "id": "ranches-straus",
+  "name": "Straus Dairy Farm",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.89416,
+  "lat": 38.16048,
+  "precision": "area",
+  "locationBasis": "GNIS 228136 Marshall",
+  "from": 1941,
+  "to": null,
+  "dateBasis": "started in 1941",
+  "quotes": [
+   {
+    "text": "The Straus family legacy started in 1941",
+    "source": "Straus Dairy Farm",
+    "author": null,
+    "publisher": "Straus Family Creamery",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.strausfamilycreamery.com/farms/straus-dairy-farm",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "ranches-straus"
+   }
+  ]
+ },
+ {
+  "id": "ranches-tomales-oyster",
+  "name": "Tomales Bay Oyster Company",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.85324,
+  "lat": 38.11578,
+  "precision": "exact",
+  "locationBasis": "OSM node 5382021720",
+  "from": 1909,
+  "to": null,
+  "dateBasis": "founded in 1909",
+  "quotes": [
+   {
+    "text": "TBOC was founded in 1909, making it the oldest continuously ran oyster farm in California.",
+    "source": "Tomales Bay Oyster Company",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tomales_Bay_Oyster_Company",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "ranches-tboc"
+   },
+   {
+    "text": "Tomales Bay Oyster Company, founded in 1909, is California’s oldest continuously operating",
+    "source": "Marshall, Tomales Bay",
+    "author": null,
+    "publisher": "Coastview",
+    "year": 2023,
+    "page": null,
+    "url": "https://coastview.org/2023/11/23/marshall-tomales-bay/",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "ranches-coast"
+   }
+  ]
+ },
+ {
+  "id": "ranches-point-reyes-dairies",
+  "name": "Point Reyes",
+  "altNames": [
+   "Butter Rancho"
+  ],
+  "kind": "valley",
+  "lon": -122.93,
+  "lat": 38.07,
+  "precision": "area",
+  "locationBasis": "Point Reyes peninsula",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "During a five-year period ending in 1857; Shafter/Howard dairies from 1857",
+  "quotes": [
+   {
+    "text": "The product of Point Reyes can be summed up in one word — butter. The one great and all-absorbing industry is dairying",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "ranches-munro"
+   },
+   {
+    "text": "at one time the Shafters' butter district was considered to be the largest in the world.",
+    "source": "Ranching History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2024,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_ranching.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-rh"
+   },
+   {
+    "text": "Under these agreements, ranchers will cease operations within 15 months and surrender their leases in exchange for compensation from TNC.",
+    "source": "Revised Record of Decision and Settlement Agreement news release",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/news/newsreleases-20250108-gmp-amendment-revised-rod-and-settlement-agreement.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-closure"
+   }
+  ]
+ },
+ {
+  "id": "ranches-headlands-dairies",
+  "name": "Marin Headlands",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -122.53,
+  "lat": 37.845,
+  "precision": "area",
+  "locationBasis": "Marin Headlands; Tennessee Valley GNIS 255127",
+  "from": 1856,
+  "to": null,
+  "dateBasis": "In 1856, Samuel Throckmorton took control of Rancho Sausalito and leased the land to Portuguese dairymen",
+  "quotes": [
+   {
+    "text": "In 1856, Samuel Throckmorton took control of Rancho Sausalito and leased the land to Portuguese dairymen. By the 1880s, Marin County was California’s largest producer of fresh milk and butter.",
+    "source": "Muir Beach History",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/nature/muir-beach-history.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-muirh"
+   },
+   {
+    "text": "By the 19th century, Europeans divided the land into dozens of successful dairy farms.",
+    "source": "Marin Headlands Agriculture",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://www.nps.gov/articles/marin-headlands-agriculture.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-headag"
+   }
+  ]
+ },
+ {
+  "id": "ranches-rapozo",
+  "name": "Da Cunha Ranch",
+  "altNames": [
+   "Rapozo Ranch",
+   "Ranch A/B",
+   "Miwok Stables"
+  ],
+  "kind": "ranch",
+  "lon": -122.53413,
+  "lat": 37.85992,
+  "precision": "exact",
+  "locationBasis": "OSM way 1221668222 Miwok Livery Stables",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "example of a rare surviving Azorean Portuguese dairy",
+    "source": "Tennessee Valley Stables Cultural Resource Reports and Site Treatment",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2013,
+    "page": 8,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/TV_Stables_Combined_CR_Report_6-10-13_public_version.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-tv-p8"
+   },
+   {
+    "text": "Ranch \"B\" is one of the few remaining dairy farm buildings in the Marin Headlands",
+    "source": "Portuguese Dairy Farmers",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/portuguese-dairy-farmers.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-port"
+   }
+  ]
+ },
+ {
+  "id": "ranches-golden-gate-dairy",
+  "name": "Golden Gate Dairy",
+  "altNames": [
+   "Ranch M"
+  ],
+  "kind": "ranch",
+  "lon": -122.57461,
+  "lat": 37.86514,
+  "precision": "exact",
+  "locationBasis": "OSM node 9386477433 Golden Gate Dairy Stables",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Fresh milk was pasturized in sanitation sheds, such as this one at the Golden Gate Dairy, located near Muir Beach.",
+    "source": "Portuguese Dairy Farmers",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/portuguese-dairy-farmers.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-port"
+   },
+   {
+    "text": "only this property and Ranch M (Golden Gate Dairy) at Muir Beach, survive",
+    "source": "Tennessee Valley Stables Cultural Resource Reports and Site Treatment",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2013,
+    "page": 10,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/TV_Stables_Combined_CR_Report_6-10-13_public_version.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-tv-p10"
+   }
+  ]
+ },
+ {
+  "id": "ranches-green-gulch",
+  "name": "Green Gulch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.56675,
+  "lat": 37.86372,
+  "precision": "exact",
+  "locationBasis": "OSM way 229616218 Green Gulch Farm",
+  "from": 1945,
+  "to": null,
+  "dateBasis": "In 1945 ... Green Gulch pasture was purchased by George Wheelwright",
+  "quotes": [
+   {
+    "text": "George Wheelwright, a wealthy entrepreneur, purchased the Green Gulch pasture adjacent to Redwood Creek in 1945. He modified the creek, constructed a levee and grazed cattle here until he sold the land to the San Francisco Zen Center",
+    "source": "Farming and Culture: Muir Beach",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2025,
+    "page": null,
+    "url": "https://www.nps.gov/places/000/6-farming-and-culture-muir-beach-ad.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "ranches-muirf"
+   },
+   {
+    "text": "in the spring of 1972, the farm area was purchased from rancher George Wheelwright",
+    "source": "Green Gulch Farm Zen Center",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Green_Gulch_Farm_Zen_Center",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "ranches-gg"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "ranches-slide-ranch",
+  "name": "Slide Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.59686,
+  "lat": 37.8733,
+  "precision": "exact",
+  "locationBasis": "OSM node 9386400639 Slide Ranch",
+  "from": 1970,
+  "to": null,
+  "dateBasis": "Since 1970",
+  "quotes": [
+   {
+    "text": "Slide Ranch has been planting kids in nature since 1970.",
+    "source": "Slide Ranch",
+    "author": null,
+    "publisher": "Visit Marin",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.visitmarin.org/things-to-do/tours/farm-tours/slide-ranch/",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "ranches-vis"
+   }
+  ]
+ },
+ {
+  "id": "ranches-lupton",
+  "name": "Lupton Ranch",
+  "altNames": [
+   "Parsons Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.7486,
+  "lat": 38.001,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658542 Five Brooks; Livingston puts it half a mile east",
+  "from": 1865,
+  "to": null,
+  "dateBasis": "on October 28, 1865, Daniel Olds, Jr. sold 800 acres to Charles S. Parsons",
+  "quotes": [
+   {
+    "text": "The Lupton Ranch, historically known as the Parsons Ranch",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ]
+ },
+ {
+  "id": "ranches-rogers",
+  "name": "Rogers Ranch",
+  "altNames": [
+   "Bloom Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.7885,
+  "lat": 38.0453,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Inverness 1954, buildings at north end of Olema; Livingston description",
+  "from": 1868,
+  "to": null,
+  "dateBasis": "first a part of the Garcia family subdivision of 1868",
+  "quotes": [
+   {
+    "text": "The Rogers ranch was first a part of the Garcia family subdivision of 1868.",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ]
+ },
+ {
+  "id": "ranches-mcisaac",
+  "name": "McIsaac Ranch",
+  "altNames": [
+   "Codoni Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.75945,
+  "lat": 38.0502,
+  "precision": "approximate",
+  "locationBasis": "GNIS 252816 Tocaloma",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "Codoni and Cotta bought the 619-acre ranch at Tocaloma from Giovanni Giacomini on August 15, 1870",
+  "quotes": [
+   {
+    "text": "located at a former railroad stop called Tocaloma",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "ranches-genazzi",
+  "name": "Genazzi Ranch",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.8034,
+  "lat": 38.0631,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Inverness 1954, buildings across Lagunitas Creek from Point Reyes Station; Livingston description",
+  "from": 1919,
+  "to": null,
+  "dateBasis": "in 1919 bought the ranch property",
+  "quotes": [
+   {
+    "text": "located south across Lagunitas Creek from the town of Point Reyes Station",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "ranches-zanardi",
+  "name": "Zanardi Ranch",
+  "altNames": [
+   "Mazza Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.7662,
+  "lat": 38.0593,
+  "precision": "approximate",
+  "locationBasis": "USGS 7.5-minute topo Inverness 1954, buildings on Platform Bridge Road; Livingston description",
+  "from": 1869,
+  "to": null,
+  "dateBasis": "August 25, 1869 ... The Mazzas set to work developing their own dairy ranch",
+  "quotes": [
+   {
+    "text": "a well-preserved former dairy ranch on Platform Bridge Road",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://archive.org/details/goodlifedairyfar00livi",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-gl"
+   }
+  ]
+ },
+ {
+  "id": "ranches-dias",
+  "name": "Dias Ranch",
+  "altNames": [
+   "Hillside Ranch"
+  ],
+  "kind": "ranch",
+  "lon": -122.55724,
+  "lat": 37.89351,
+  "precision": "area",
+  "locationBasis": "OSM node 110407952, Panoramic Highway at Muir Woods Road; Auwaerter puts the ranch south and east of Redwood Canyon",
+  "from": 1898,
+  "to": null,
+  "dateBasis": "In 1898 ... the company sold Ranches P and O south and east of Redwood Canyon to its tenant, John Dias",
+  "quotes": [
+   {
+    "text": "John Dias, who operated a dairy farm known as Hillside Ranch",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": 47,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "ranches-muwo"
+   }
+  ],
+  "fromIs": "first-mention"
+ }
+]

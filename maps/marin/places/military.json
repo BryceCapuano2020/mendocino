@@ -1,0 +1,1879 @@
+[
+ {
+  "id": "military-lime-point",
+  "name": "Lime Point Military Reservation",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.47915,
+  "lat": 37.82632,
+  "precision": "area",
+  "locationBasis": "GNIS 227105 Lime Point",
+  "from": 1866,
+  "to": null,
+  "dateBasis": "acquisition by the United States in 1866",
+  "quotes": [
+   {
+    "text": "their being acquired by the United States in 1866 and established as the Lime Point Military Reservation.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "1",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "The blasting at Lime Point was the largest noncombat undertaking of its kind yet carried out by army engineers.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "21",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-fort-baker",
+  "name": "Fort Baker",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.4785,
+  "lat": 37.8345,
+  "precision": "area",
+  "locationBasis": "GNIS 1809076; OSM node 369174053",
+  "from": 1897,
+  "to": null,
+  "dateBasis": "troops arrived July 1897",
+  "quotes": [
+   {
+    "text": "When Battery I, Third Artillery, arrived at Fort Baker for \"temporary\" duty in July 1897",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "67",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc-p67-image.txt"
+   },
+   {
+    "text": "Fort Baker, in Sausalito, Marin County, became the home for the Sixth ARADCOM region (Army Air Defense Command), which commanded the operation of all 12 Bay Area nike missile sites.",
+    "source": "Cold War Era, 1952-1974",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2019,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/cold-war.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-cold.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-fort-barry",
+  "name": "Fort Barry",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.5205,
+  "lat": 37.8295,
+  "precision": "area",
+  "locationBasis": "GNIS 1809078 Fort Barry Military Reservation",
+  "from": 1904,
+  "to": null,
+  "dateBasis": "General Orders No. 194, December 27, 1904",
+  "quotes": [
+   {
+    "text": "Later that year, on December 27, General Orders No. 194, War Department, announced the establishment of Fort Barry on the western part of the Fort Baker military reservation.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "54",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "A rapid build-up of Coast Artillery units at Fort Barry in 1941 symbolized the approach of America's entry into the war.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "102",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-fort-cronkhite",
+  "name": "Fort Cronkhite",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.5352,
+  "lat": 37.8329,
+  "precision": "area",
+  "locationBasis": "OSM way 117033109; GNIS 1809079",
+  "from": 1937,
+  "to": null,
+  "dateBasis": "General Orders 9, December 17, 1937",
+  "quotes": [
+   {
+    "text": "named this new reservation Fort Cronkhite in honor of Maj. Gen. Adelbert Cronkhite, an old artilleryman who had recently died.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "312",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "A photograph taken June 24, 1941, shows the nearly-completed project and a platoon of soldiers marching on the parade ground",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "117",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "at Rodeo Beach in Fort Cronkhite, visitors can experience the preserved 1940s “mobilization barracks” complex where the coast artillery soldiers lived.",
+    "source": "Fortress San Francisco",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2015,
+    "page": null,
+    "url": "https://www.nps.gov/articles/fortresssanfran.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fort.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-gravelly-beach",
+  "name": "Gravelly Beach Battery",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.4905,
+  "lat": 37.8271,
+  "precision": "approximate",
+  "locationBasis": "Battery Kirby site, OSM way 273720758; source says Kirby was built on it",
+  "from": 1873,
+  "to": null,
+  "dateBasis": "Mendell reported the battery ready for service, fiscal year 1873",
+  "quotes": [
+   {
+    "text": "As it would turn out, this was the only Rodman mounted at Lime Point until the Spanish-American War at the end of the century.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "103",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "This work was informally named Gravelly Beach Battery.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "25",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-ridge-battery",
+  "name": "Ridge Battery",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.4848,
+  "lat": 37.8285,
+  "precision": "approximate",
+  "locationBasis": "source places it on Lime Point ridge north of Cliff Battery, by Battery Spencer",
+  "from": 1872,
+  "to": null,
+  "dateBasis": "works were completed by the fall of 1872",
+  "quotes": [
+   {
+    "text": "No guns were mounted at this time; not until 1893 were four 15-inch Rodmans transferred from Fort Point and mounted in Ridge Battery, where they remained throughout the Spanish-American War.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "25",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "By August he had commenced referring to the five 15-inch gun positions and two magazines on the point of the ridge as Cliff Battery and the four 15-inch gun positions and two magazines between them and the road as Ridge Battery. Both names were unofficial, but they stuck.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "104",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-cliff-battery",
+  "name": "Cliff Battery",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.48187,
+  "lat": 37.8279,
+  "precision": "approximate",
+  "locationBasis": "Battery Spencer was built on its site, OSM way 111530592",
+  "from": 1872,
+  "to": 1893,
+  "dateBasis": "completed by the fall of 1872; demolished February 1893",
+  "quotes": [
+   {
+    "text": "Its elevation would be greater than any other in San Francisco Bay at that time, its interior reference being no less than 473 feet.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "93",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "Work on the new construction began in February 1893, with the demolition of old Cliff Battery on Lime Point Ridge, preparatory to the construction of Battery Spencer.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "34",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-cavallo",
+  "name": "Battery Cavallo",
+  "altNames": [
+   "Cavallo Battery"
+  ],
+  "kind": "fort",
+  "lon": -122.47296,
+  "lat": 37.83529,
+  "precision": "exact",
+  "locationBasis": "OSM way 1243877574",
+  "from": 1872,
+  "to": null,
+  "dateBasis": "work began 1872, sodded February 1876",
+  "quotes": [
+   {
+    "text": "The architecturally handsome battery at Point Cavallo is the best surviving example of the San Francisco Bay fortifications built in the early 1870s.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "106",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "With the sodding of the battery in February 1876, it was considered completed.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "26",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-spencer",
+  "name": "Battery Spencer",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.48187,
+  "lat": 37.82802,
+  "precision": "exact",
+  "locationBasis": "OSM way 111530592; GNIS 1809015",
+  "from": 1897,
+  "to": null,
+  "dateBasis": "turned over to the Artillery, September 1897",
+  "quotes": [
+   {
+    "text": "Constructed on the site of Cliff Battery on Lime Point Ridge.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "32",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "Its location limited both its range to seaward and its direct fire to the Main Channel.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "321",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "This battery was named in GO 16, February 14, 1902, in honor of Maj. Gen. Joseph Spencer, Continental Army, 1775-1778, who died in 1789.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "208",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-kirby",
+  "name": "Battery Kirby",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.49027,
+  "lat": 37.82728,
+  "precision": "exact",
+  "locationBasis": "OSM way 273720758",
+  "from": 1900,
+  "to": null,
+  "dateBasis": "turned over to artillery troops August 5, 1900",
+  "quotes": [
+   {
+    "text": "Two 12-inch gun emplacements designed for disappearing carriages. Completed on July 5, 1900, and turned over to artillery troops on August 5, 1900.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "70",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "in honor of Lt. Edmund Kirby, who died on May 28, 1863, from wounds received on May 3 at the Battle of Chancellorsville, Virginia.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "208",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-duncan",
+  "name": "Battery Duncan",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.47576,
+  "lat": 37.83847,
+  "precision": "exact",
+  "locationBasis": "OSM way 886611864",
+  "from": 1900,
+  "to": 1917,
+  "dateBasis": "turned over May 5, 1900; guns dismounted 1917",
+  "quotes": [
+   {
+    "text": "Constructed on top of a hill at Yellow Bluff",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "32",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "Battery Duncan's two 8-inch guns were dismounted in 1917 and shipped back East for use on railroad mounts. The carriages were sold as junk in San Francisco.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "58",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-wagner",
+  "name": "Battery Orlando Wagner",
+  "altNames": [
+   "Battery Wagner"
+  ],
+  "kind": "fort",
+  "lon": -122.48603,
+  "lat": 37.82741,
+  "precision": "exact",
+  "locationBasis": "OSM way 886611859 Battery Wagner",
+  "from": 1901,
+  "to": 1917,
+  "dateBasis": "turned over August 21, 1901; guns shipped to Ohio",
+  "quotes": [
+   {
+    "text": "The battery was reported completed on July 3, 1901; when it was named, it was called Orlando Wagner.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "192",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "Likewise, Battery Orlando Wagner's two 5-inch guns were dismounted and shipped to Ohio.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "58",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-yates",
+  "name": "Battery Yates",
+  "altNames": [
+   "Battery George Yates"
+  ],
+  "kind": "fort",
+  "lon": -122.47328,
+  "lat": 37.83357,
+  "precision": "exact",
+  "locationBasis": "OSM way 291686827",
+  "from": 1905,
+  "to": null,
+  "dateBasis": "turned over to the Artillery June 6, 1905",
+  "quotes": [
+   {
+    "text": "Constructed on Cavallo Point, south of old Cavallo Battery. It was turned over to the Artillery on June 6, 1905.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "33",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "Battery Yates (six 3-inch guns) was directly under harbor defense; its function now was to cover the submarine net across the entrance.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "319",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-mine-depot",
+  "name": "Fort Baker Mine Depot",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.478,
+  "lat": 37.8326,
+  "precision": "exact",
+  "locationBasis": "OSM nodes 8048129889-92 and way 288804521",
+  "from": 1941,
+  "to": null,
+  "dateBasis": "buildings constructed 1941",
+  "quotes": [
+   {
+    "text": "Mine Explosives Magazine. ( FB-410). Constructed 1941.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "73",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "Mine Loading Rooms. (FB-412). Constructed 1941. … In recent times this structure served as enlisted men's quarters and as an office for the harbor master.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "73",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-baker-barry-tunnel",
+  "name": "Baker-Barry Tunnel",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.48957,
+  "lat": 37.84044,
+  "precision": "exact",
+  "locationBasis": "OSM way 1011850821",
+  "from": 1918,
+  "to": null,
+  "dateBasis": "pushed through to completion in 1918",
+  "quotes": [
+   {
+    "text": "It was pushed through to completion in 1918. Its length was approximately 2,200 feet.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "55",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-mendell",
+  "name": "Battery Mendell",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.53147,
+  "lat": 37.82198,
+  "precision": "exact",
+  "locationBasis": "OSM way 373356989",
+  "from": 1905,
+  "to": 1943,
+  "dateBasis": "turned over June 8, 1905; guns salvaged 1943",
+  "quotes": [
+   {
+    "text": "It was the first gun battery to be constructed at Point Bonita. Its guns were salvaged in 1943.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "97",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "in honor of Col. George H. Mendell, Corps of Engineers, who had more to do with the defenses of San Francisco than any other engineer officer.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "210",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-alexander",
+  "name": "Battery Alexander",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.52951,
+  "lat": 37.82608,
+  "precision": "exact",
+  "locationBasis": "OSM way 968885033",
+  "from": 1905,
+  "to": 1943,
+  "dateBasis": "turned over June 8, 1905; armament salvaged 1943",
+  "quotes": [
+   {
+    "text": "It was the only mortar battery located north of the Golden Gate. Its armament was dismounted and salvaged in 1943. Thereafter, its magazines stored mine explosives.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "97",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "For example, Battery Alexander adjacent to the launcher area intermittently served a multitude of uses.",
+    "source": "What We Have We Shall Defend",
+    "author": "John A. Martini and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1998,
+    "page": "74",
+    "url": "http://npshistory.com/publications/goga/fort_barry.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-nike.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-smith-guthrie",
+  "name": "Battery Smith-Guthrie",
+  "altNames": [
+   "Battery Edwin Guthrie",
+   "Battery Hamilton A. Smith"
+  ],
+  "kind": "fort",
+  "lon": -122.53192,
+  "lat": 37.82714,
+  "precision": "exact",
+  "locationBasis": "OSM way 968885030",
+  "from": 1905,
+  "to": null,
+  "dateBasis": "turned over June 8, 1905; disarmed after World War II",
+  "quotes": [
+   {
+    "text": "Originally one battery (Guthrie) having four 6-inch guns. Because of its mission to cover the submarine mine fields it was one of the last batteries to be disarmed",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "97",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "the two guns on the left flank becoming Battery Hamilton A. Smith",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "210",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-ororke",
+  "name": "Battery O'Rorke",
+  "altNames": [
+   "Battery Patrick O'Rorke"
+  ],
+  "kind": "fort",
+  "lon": -122.53253,
+  "lat": 37.82823,
+  "precision": "exact",
+  "locationBasis": "OSM way 968875048",
+  "from": 1905,
+  "to": 1946,
+  "dateBasis": "turned over June 8, 1905; salvaged April 1946",
+  "quotes": [
+   {
+    "text": "Its mission included covering the mine fields and the beach at Rodeo Cove. The battery was salvaged in April 1946.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "98",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "who was killed at the battle of Gettysburg, Pennsylvania, in July 1863.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "211",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-rathbone-mcindoe",
+  "name": "Battery Rathbone-McIndoe",
+  "altNames": [
+   "Battery Samuel Rathbone"
+  ],
+  "kind": "fort",
+  "lon": -122.51805,
+  "lat": 37.82672,
+  "precision": "exact",
+  "locationBasis": "OSM way 422270508; GNIS 1809065",
+  "from": 1905,
+  "to": null,
+  "dateBasis": "turned over June 8, 1905; disarmed late 1940s",
+  "quotes": [
+   {
+    "text": "Because of its mission to cover the submarine mine fields it too was one of the last batteries to be disarmed",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "98",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "This battery was located toward the eastern end of Bonita Cove, its guns facing generally to the south in the direction of Point Lobos.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "34",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-wallace",
+  "name": "Battery Wallace",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.52832,
+  "lat": 37.82459,
+  "precision": "exact",
+  "locationBasis": "OSM way 1560306148; GNIS 1809066",
+  "from": 1917,
+  "to": null,
+  "dateBasis": "platforms nearly completed May 1917",
+  "quotes": [
+   {
+    "text": "He selected a site on a flat, sandy hill about 400 feet southeast of Battery Alexander.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "267",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "It was considered obsolete by 1948.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "98",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "Numerous rooms within Battery Wallace, for example, bear stenciled signs indicating their TNT capacities and other storage uses,",
+    "source": "What We Have We Shall Defend",
+    "author": "John A. Martini and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1998,
+    "page": "71",
+    "url": "http://npshistory.com/publications/goga/fort_barry.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-nike.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-129",
+  "name": "Battery Construction 129",
+  "altNames": [
+   "Battery 129"
+  ],
+  "kind": "fort",
+  "lon": -122.5005,
+  "lat": 37.8275,
+  "precision": "exact",
+  "locationBasis": "OSM nodes 800188328 and 364860922",
+  "from": 1942,
+  "to": 1943,
+  "dateBasis": "construction began 1942, suspended 1943",
+  "quotes": [
+   {
+    "text": "of all the American heavy-caliber seacoast batteries, it had the greatest elevation above sea level, being at more than 800 feet.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "366",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "Construction began on the casemated emplacements in 1942, but was suspended in 1943, when nearly 100 percent complete. The gun tubes arrived, but not their carriages. The battery was never armed.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "98",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-balloon-hangar",
+  "name": "Fort Barry Balloon Hangar",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.51541,
+  "lat": 37.83022,
+  "precision": "exact",
+  "locationBasis": "OSM way 108408317",
+  "from": 1921,
+  "to": null,
+  "dateBasis": "constructed in 1921",
+  "quotes": [
+   {
+    "text": "These helium-filled balloons were used for observation purposes in the firing of the larger coastal guns.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "472",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-rifle-range",
+  "name": "Departmental Rifle Range",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.50902,
+  "lat": 37.83137,
+  "precision": "approximate",
+  "locationBasis": "OSM node 843202934 range; source places it east of the post",
+  "from": 1904,
+  "to": null,
+  "dateBasis": "military prisoners began construction November 1904",
+  "quotes": [
+   {
+    "text": "Then, on November 13, fifty military prisoners arrived from Alcatraz, via Fort Baker, to begin construction on a permanent range.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "94",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "Their first task was to construct a barbed wire stockade for themselves and to erect ten conical wall tents within it.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "94",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-mining-casemate",
+  "name": "Mining Casemate",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.53147,
+  "lat": 37.82198,
+  "precision": "approximate",
+  "locationBasis": "source: on Point Bonita near Battery Mendell (HRS Seacoast Fortifications p. 349), OSM way 373356989",
+  "from": 1908,
+  "to": null,
+  "dateBasis": "constructed in 1908",
+  "quotes": [
+   {
+    "text": "It was the first casemate designed and located for mining the waters outside the Golden Gate.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "98",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "It was made bombproof in 1918.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "98",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-battery-townsley",
+  "name": "Battery Townsley",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.5435,
+  "lat": 37.83586,
+  "precision": "exact",
+  "locationBasis": "OSM node 267988638",
+  "from": 1940,
+  "to": 1948,
+  "dateBasis": "completed 1940; guns scrapped late 1948",
+  "quotes": [
+   {
+    "text": "Battery Townsley was a casemated battery that mounted two 16-inch caliber guns, each capable of shooting a 2,100 pound projectile 25 miles out to sea. Completed in 1940",
+    "source": "Battery Townsley",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/battery-townsley.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-town.txt"
+   },
+   {
+    "text": "During World War II, over a hundred soldiers lived within the battery, ready to fire on five minutes warning. They fired Townsley's guns nearly 100 times each, but only in practice.",
+    "source": "Battery Townsley",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/battery-townsley.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-town.txt"
+   },
+   {
+    "text": "And on July 1, 1940, the first 16-inch round ever fired from the Pacific Coast of the continental United States was fired here.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "315",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-wolf-ridge-guns",
+  "name": "Antiaircraft Battery No. 1",
+  "altNames": [
+   "AA Battery No. 1"
+  ],
+  "kind": "fort",
+  "lon": -122.5418,
+  "lat": 37.8422,
+  "precision": "exact",
+  "locationBasis": "OSM military nodes 9708114127-29 on Wolf Ridge",
+  "from": 1940,
+  "to": null,
+  "dateBasis": "completed August 26, 1940",
+  "quotes": [
+   {
+    "text": "The battery, designated AA Battery No. 1, was completed on August 26, 1940.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "116",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "Even the aboveground passageways between the guns and the other structures were covered with simulated rocks.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "118",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-wolf-ridge-stations",
+  "name": "Wolf Ridge fire control stations",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.5452,
+  "lat": 37.83985,
+  "precision": "exact",
+  "locationBasis": "OSM military nodes 11059486971-72",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Above Battery Townsley on Wolf Ridge stands a collection of five modern concrete stations, all camouflaged with rock and vegetation.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "400",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-wolf-ridge-radar",
+  "name": "Wolf Ridge radar",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.53931,
+  "lat": 37.84296,
+  "precision": "approximate",
+  "locationBasis": "GNIS 238096 Wolf Ridge",
+  "from": 1943,
+  "to": null,
+  "dateBasis": "sets authorized by October 1943",
+  "quotes": [
+   {
+    "text": "Set 2 stood near the crest of Wolf Ridge at an elevation of 880 feet, Fort Cronkhite.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "401",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "Each radar set required a tower, usually 25- or 50-feet high and set on concrete pylons",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "401",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "military-sf-88",
+  "name": "Nike Site SF-88",
+  "altNames": [
+   "SF-88L"
+  ],
+  "kind": "fort",
+  "lon": -122.52797,
+  "lat": 37.82751,
+  "precision": "exact",
+  "locationBasis": "OSM relation 21411865; GNIS 2087356",
+  "from": 1954,
+  "to": 1974,
+  "dateBasis": "temporary battery mid-1954; inactivated 1974",
+  "quotes": [
+   {
+    "text": "Basically, we were going to fight and die in the same spot.",
+    "source": "What We Have We Shall Defend",
+    "author": "CWO Terry Abel",
+    "publisher": "National Park Service",
+    "year": 1998,
+    "page": "22",
+    "url": "http://npshistory.com/publications/goga/fort_barry.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "military-nike.txt"
+   },
+   {
+    "text": "According to retired Chief Warrant Officer Peter Bohan, the first nuclear-armed Nike Hercules in the San Francisco Area Defenses was assembled at SF-88L in early 1959.",
+    "source": "What We Have We Shall Defend",
+    "author": "John A. Martini and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1998,
+    "page": "77",
+    "url": "http://npshistory.com/publications/goga/fort_barry.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-nike.txt"
+   },
+   {
+    "text": "However protocols also made provision for each power to retain one missile site for historical purposes. Nike site SF-88 was chosen for this distinction.",
+    "source": "What We Have We Shall Defend",
+    "author": "John A. Martini and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1998,
+    "page": "58",
+    "url": "http://npshistory.com/publications/goga/fort_barry.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-nike.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-sf-88c",
+  "name": "Nike Site SF-88C",
+  "altNames": [
+   "Hill 88"
+  ],
+  "kind": "fort",
+  "lon": -122.53196,
+  "lat": 37.84195,
+  "precision": "exact",
+  "locationBasis": "GNIS 2087355",
+  "from": 1954,
+  "to": 1974,
+  "dateBasis": "control site opened with the field launchers, 1954; site inactivated 1974",
+  "quotes": [
+   {
+    "text": "The control site atop Wolf Ridge went into operation simultaneously with completion of the field launcher emplacements.",
+    "source": "What We Have We Shall Defend",
+    "author": "John A. Martini and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1998,
+    "page": "70",
+    "url": "http://npshistory.com/publications/goga/fort_barry.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-nike.txt"
+   },
+   {
+    "text": "Only one-way traffic was permitted on the road during these conditions, and soldiers had to telephone ahead and make their intentions known before driving up or down \"Hill 88.\"",
+    "source": "What We Have We Shall Defend",
+    "author": "John A. Martini and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1998,
+    "page": "74",
+    "url": "http://npshistory.com/publications/goga/fort_barry.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-nike.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-sf-87",
+  "name": "Nike Site SF-87L",
+  "altNames": [
+   "SF-87"
+  ],
+  "kind": "fort",
+  "lon": -122.53112,
+  "lat": 37.835,
+  "precision": "exact",
+  "locationBasis": "GNIS 2087354 Nike Site SF-87L",
+  "from": 1955,
+  "to": 1971,
+  "dateBasis": "What We Have We Shall Defend p. 138: B/9th (/55-9/58), B/2/51st (9/58-6/71)",
+  "quotes": [
+   {
+    "text": "Nike Launch Area (San Francisco 87-L). Two batteries, two assembly shops, and a warhead building.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "125",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   },
+   {
+    "text": "Across the valley at Fort Cronkhite, an identical evolutionary process took place during the planning for Site SF-87L.",
+    "source": "What We Have We Shall Defend",
+    "author": "John A. Martini and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1998,
+    "page": "72",
+    "url": "http://npshistory.com/publications/goga/fort_barry.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-nike-p72-image.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "military-sf-93",
+  "name": "San Rafael Nike site",
+  "altNames": [
+   "Nike Site SF-93",
+   "SF-93L",
+   "SF-93C"
+  ],
+  "kind": "fort",
+  "lon": -122.52112,
+  "lat": 38.02389,
+  "precision": "exact",
+  "locationBasis": "GNIS 2087361 Nike Site SF-93L; control area GNIS 2087360",
+  "from": 1956,
+  "to": 1971,
+  "fromIs": "first-mention",
+  "dateBasis": "What We Have We Shall Defend p. 140: C/9th (/56-9/58), C/2/51st (9/58-6/71)",
+  "quotes": [
+   {
+    "text": "to the north of the Golden Gate, the army constructed sites at Fort Cronkhite, Fort Barry, Angel Island and San Rafael",
+    "source": "Cold War Era, 1952-1974",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2019,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/cold-war.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-cold.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-frank-valley",
+  "name": "Frank Valley Military Reservation",
+  "altNames": [
+   "Muir Beach Overlook"
+  ],
+  "kind": "fort",
+  "lon": -122.58572,
+  "lat": 37.86281,
+  "precision": "exact",
+  "locationBasis": "OSM node 4252751969 Muir Beach Overlook; source says it overlooks Muir Beach",
+  "from": null,
+  "to": null,
+  "dateBasis": "World War II",
+  "quotes": [
+   {
+    "text": "Overlooking Muir Beach, Frank Valley served as the location of four fire control stations.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "468",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "after the war someone, possibly the army, removed all four front steel sections leaving only the concrete portions.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "468",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-hill-640",
+  "name": "Hill 640 Military Reservation",
+  "altNames": [
+   "Hill 640"
+  ],
+  "kind": "fort",
+  "lon": -122.625,
+  "lat": 37.885,
+  "precision": "approximate",
+  "locationBasis": "source: a short distance above Rocky Point, GNIS 231777",
+  "from": null,
+  "to": null,
+  "dateBasis": "World War II",
+  "quotes": [
+   {
+    "text": "Hill 640 Military Reservation, a short distance above Rocky Point, was the location of five fire control stations",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "400",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "This is a most pleasant site overlooking the Pacific Ocean and Stinson Beach.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "468",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "Also, there is a dug-in concrete splinterproof that was associated with the radar.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "473",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-wildcat",
+  "name": "Wildcat Military Reservation",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.8,
+  "lat": 37.97,
+  "precision": "area",
+  "locationBasis": "source: Wildcat Ranch on the Point Reyes Peninsula, Bear Valley area",
+  "from": 1943,
+  "to": null,
+  "fromIs": "first-mention",
+  "dateBasis": "radar set authorized October 1943",
+  "quotes": [
+   {
+    "text": "Wildcat Military Reservation on the Francis S. Blair Wildcat Ranch, 155 acres consisting of both government-owned and leased land that contained two fire control stations, a radar unit, and two coastal searchlights",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "391",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   },
+   {
+    "text": "These were the most northerly of all the stations in the harbor defenses of San Francisco.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "469",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-point-reyes-radar",
+  "name": "Point Reyes radar",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -123.016,
+  "lat": 37.9962,
+  "precision": "approximate",
+  "locationBasis": "source: a knoll about 2,000 feet east of the lighthouse, OSM way 274178212",
+  "from": 1943,
+  "to": 1952,
+  "dateBasis": "Army permit May 7, 1943; property returned 1952",
+  "quotes": [
+   {
+    "text": "granted a permit to the Army to temporarily occupy part of Point Reyes light station.",
+    "source": "Historic Resource Study: A Civil History, Volume I",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": "268",
+    "url": "http://npshistory.com/publications/goga/hrs-civil-history-v1.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-civil.txt"
+   },
+   {
+    "text": "Set 1 was located about 2,000 feet east of the lighthouse on a knoll at Point Reyes.",
+    "source": "Historic Resource Study: Seacoast Fortifications, San Francisco Harbor",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "401",
+    "url": "http://npshistory.com/publications/goga/hrs-seacoast-fortifications.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-sea.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-rca-ranch",
+  "name": "RCA Ranch patrols",
+  "altNames": [
+   "G Ranch"
+  ],
+  "kind": "fort",
+  "lon": -122.9468,
+  "lat": 38.094,
+  "precision": "approximate",
+  "locationBasis": "RCA receiving station, OSM way 863102167 vicinity",
+  "from": 1941,
+  "to": 1945,
+  "dateBasis": "during World War II",
+  "quotes": [
+   {
+    "text": "During World War II, RCA Ranch was used by military and Coast Guard personnel who were stationed on the ranch to patrol nearby beaches.",
+    "source": "RCA Ranch and Station KPH",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2019,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/upload/sitebulletin-rca-ranch-and-station-kph.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-rca.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-lifeboat-station",
+  "name": "Point Reyes Lifeboat Station",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.97376,
+  "lat": 37.99413,
+  "precision": "exact",
+  "locationBasis": "OSM node 8664441608",
+  "from": 1941,
+  "to": 1945,
+  "dateBasis": "Navy took command 1941, World War II",
+  "quotes": [
+   {
+    "text": "At the breakout of World War II in 1941, the Navy Department took emergency command of the Point Reyes Lifeboat Station area.",
+    "source": "Maritime Life: Point Reyes Lifeboat Station Cultural Landscape",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://home.nps.gov/articles/maritime-life-point-reyes-lifeboat-station-cultural-landscape.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-life.txt"
+   },
+   {
+    "text": "The Lifeboat Station held as many as 50 men at one time, primarily for temporary military training and coastal beach defense patrols.",
+    "source": "Maritime Life: Point Reyes Lifeboat Station Cultural Landscape",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://home.nps.gov/articles/maritime-life-point-reyes-lifeboat-station-cultural-landscape.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-life.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-camp-hydle",
+  "name": "Camp Hydle",
+  "altNames": [
+   "Drakes Bay Range"
+  ],
+  "kind": "fort",
+  "lon": -122.90556,
+  "lat": 38.02882,
+  "precision": "area",
+  "locationBasis": "source: half a mile inland east of Limantour Beach; GNIS 227103 Limantour Spit",
+  "from": 1941,
+  "to": null,
+  "dateBasis": "first troops December 7, 1941",
+  "quotes": [
+   {
+    "text": "The first troops arrived at the site on December 7, 1941. The site was also used as a coast defense spot, looking out for Japanese subs and ships.",
+    "source": "Camp Hydle, Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Camp_Hydle",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-hydle.txt"
+   },
+   {
+    "text": "For gunner training planes towed targets across Drakes Bay.",
+    "source": "Camp Hydle, Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Camp_Hydle",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-hydle.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-drakes-bay-guns",
+  "name": "Drakes Bay battery",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.9617,
+  "lat": 38.02743,
+  "precision": "area",
+  "locationBasis": "GNIS 222587 Drakes Beach; source says Drakes Bay only",
+  "from": 1941,
+  "to": null,
+  "dateBasis": "moved there the day after Pearl Harbor",
+  "quotes": [
+   {
+    "text": "The day after Pearl Harbor one battery (four guns) moved into position at Tennessee Point; another battery moved into position at the west end of the parade ground; while the third traveled up the coast to Drakes Bay.",
+    "source": "Historic Resource Study: Forts Baker, Barry, Cronkhite",
+    "author": "Erwin N. Thompson",
+    "publisher": "National Park Service",
+    "year": 1979,
+    "page": "117",
+    "url": "http://npshistory.com/publications/goga/hrs-forts-baker-barry-cronkhite.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-fbc.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-mill-valley-afs",
+  "name": "Mill Valley Air Force Station",
+  "altNames": [
+   "Mount Tamalpais Air Force Station",
+   "SF-90DC"
+  ],
+  "kind": "fort",
+  "lon": -122.60168,
+  "lat": 37.92278,
+  "precision": "exact",
+  "locationBasis": "GNIS 2107694",
+  "from": 1951,
+  "to": 1980,
+  "dateBasis": "squadron activated 1951, inactivated September 30, 1980",
+  "quotes": [
+   {
+    "text": "These missile sites would receive initial targeting information from an early-warning radar station at the Mill Valley Air Force Station on Mt. Tamalpais",
+    "source": "Cold War Era, 1952-1974",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2019,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/cold-war.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-cold.txt"
+   },
+   {
+    "text": "The Mill Valley Air Force Station on Mt. Tamalpais was the location of the AADCP for the 40th Artillery Brigade, which distributed the targets and firing orders to SF-88 and other Bay Area Nike batteries",
+    "source": "What We Have We Shall Defend",
+    "author": "John A. Martini and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1998,
+    "page": "25",
+    "url": "http://npshistory.com/publications/goga/fort_barry.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-nike.txt"
+   },
+   {
+    "text": "Construction began at an upper location of the former World War II Mount Tamalpais Radar Site",
+    "source": "Ground Equipment Facility J-33, Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Ground_Equipment_Facility_J-33",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-mv.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-hamilton-field",
+  "name": "Hamilton Field",
+  "altNames": [
+   "Hamilton Army Airfield",
+   "Hamilton Air Force Base"
+  ],
+  "kind": "fort",
+  "lon": -122.51335,
+  "lat": 38.05667,
+  "precision": "exact",
+  "locationBasis": "GNIS 2087561",
+  "from": 1932,
+  "to": 1974,
+  "dateBasis": "construction commenced July 1, 1932; closed as an air base 1974",
+  "quotes": [
+   {
+    "text": "Hamilton Army Airfield, in Novato, California, was built as a bombardment base and the headquarters for the 1st Wing of the Army Air Corps, one of only three bases established for this purpose nationally.",
+    "source": "Hamilton Army Air Field Discontiguous Historic District",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/articles/hamilton-army-air-field-discontiguous-historic-district.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-ham.txt"
+   },
+   {
+    "text": "The base was named after Army Air Corps aviation pilot, First Lieutenant Lloyd Andrew Hamilton, originally from Marin County, California, killed while serving his country in World War I.",
+    "source": "Hamilton Army Air Field Discontiguous Historic District",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/articles/hamilton-army-air-field-discontiguous-historic-district.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "military-ham.txt"
+   },
+   {
+    "text": "Hamilton became a fighter base under the Air Force Combat Command in December 1940",
+    "source": "Hamilton Field (Hamilton AFB), Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Hamilton_Field_(Hamilton_AFB)",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-ham.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-marinship",
+  "name": "Marinship",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.495,
+  "lat": 37.8636,
+  "precision": "area",
+  "locationBasis": "OSM way 111826649 Marinship Machine Shop and Bay Model",
+  "from": 1942,
+  "to": 1945,
+  "dateBasis": "founded 1942; ended operations 1945",
+  "quotes": [
+   {
+    "text": "With only two weeks notice, the many residents of Pine Point, a picturesque knoll located along the edge of the bay, were forcibly evicted by 28 March 1942.",
+    "source": "Marinship, Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marinship",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-ship.txt"
+   },
+   {
+    "text": "Founded in 1942, the shipyard built 93 cargo ships and oil tankers, before ending operations in 1945.",
+    "source": "Marinship, Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marinship",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-ship.txt"
+   },
+   {
+    "text": "A total of 15 Liberty ships were launched from Marinship",
+    "source": "NHPA Evaluation of Historic Resources, Marinship Machine Shop",
+    "author": "Advance Design Consultants",
+    "publisher": "US Department of Veterans Affairs",
+    "year": 2009,
+    "page": null,
+    "url": "https://www.cfm.va.gov/realProperty/HRP/MachineShop/NHPA_Eval_of_Historic_Resrcs.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "military-va.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-net-depot",
+  "name": "Tiburon Naval Net Depot",
+  "altNames": [
+   "Navy Net Depot"
+  ],
+  "kind": "fort",
+  "lon": -122.44915,
+  "lat": 37.89409,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230849 Point Chauncey, Romberg Tiburon Campus shore",
+  "from": 1940,
+  "to": 1958,
+  "dateBasis": "Navy Net Depot from 1940 to 1958",
+  "quotes": [
+   {
+    "text": "From 1940 to 1958, it served as the Navy Net Depot, manufacturing and distributing anti-submarine and torpedo nets along the Pacific Coast.",
+    "source": "Romberg Tiburon Campus, Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Francisco_State_University_Romberg_Tiburon_Campus",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-rom.txt"
+   },
+   {
+    "text": "a military facility charged with maintaining and deploying an anti-submarine net across the Golden Gate",
+    "source": "United States Navy Net Depot Tiburon, Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/United_States_Navy_Net_Depot_Tiburon",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-net.txt"
+   }
+  ]
+ },
+ {
+  "id": "military-coaling-station",
+  "name": "Naval Coaling Station",
+  "altNames": [],
+  "kind": "fort",
+  "lon": -122.449,
+  "lat": 37.893,
+  "precision": "approximate",
+  "locationBasis": "Romberg Tiburon Campus shore, GNIS 230849 Point Chauncey",
+  "from": 1904,
+  "to": 1931,
+  "dateBasis": "purchased 1904; station operated to 1931",
+  "quotes": [
+   {
+    "text": "In 1904, the site was purchased by the U.S. Navy for $80,000 to build a coaling station.",
+    "source": "Romberg Tiburon Campus, Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Francisco_State_University_Romberg_Tiburon_Campus",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-rom.txt"
+   },
+   {
+    "text": "The coaling station operated to 1931, with construction of coal hoisting towers, storage bunkers, and a cable railway system.",
+    "source": "Romberg Tiburon Campus, Wikipedia",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Francisco_State_University_Romberg_Tiburon_Campus",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "military-w-rom.txt"
+   }
+  ]
+ }
+]

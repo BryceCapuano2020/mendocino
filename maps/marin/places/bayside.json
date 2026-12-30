@@ -1,0 +1,1651 @@
+[
+ {
+  "id": "bayside-san-quentin-prison",
+  "name": "San Quentin Prison",
+  "altNames": [
+   "San Quentin State Prison",
+   "San Quentin Rehabilitation Center"
+  ],
+  "kind": "prison",
+  "lon": -122.48995,
+  "lat": 37.93987,
+  "precision": "exact",
+  "locationBasis": "OSM way 304320226 San Quentin State Prison",
+  "from": 1852,
+  "to": null,
+  "dateBasis": "Established in 1852",
+  "quotes": [
+   {
+    "text": "Established in 1852, and opening in 1854, San Quentin is the oldest prison in California.",
+    "source": "San Quentin Rehabilitation Center",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Quentin_Rehabilitation_Center",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wiki-san-quentin-rehabilitation-center.txt"
+   },
+   {
+    "text": "The wall is about twenty feet in height, the lower half being built of stone and the upper of brick",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 349,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   },
+   {
+    "text": "In the basement is the dungeon of the prison, which contains fourteen cells, seven on each side of the passage way, each cell eleven and a half by six feet, and nine feet high; near the entrance to the dungeon stands the whipping post.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 349,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-waban",
+  "name": "Waban prison ship",
+  "altNames": [],
+  "kind": "prison",
+  "lon": -122.47943,
+  "lat": 37.94354,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230876 Point San Quentin",
+  "from": 1852,
+  "to": null,
+  "dateBasis": "In 1852, they moved the Waban to Point San Quentin",
+  "quotes": [
+   {
+    "text": "In 1852, they moved the Waban to Point San Quentin.",
+    "source": "San Quentin: Evolution through the years",
+    "author": null,
+    "publisher": "CDCR",
+    "year": 2024,
+    "page": null,
+    "url": "https://www.cdcr.ca.gov/insidecdcr/2024/02/27/san-quentin-evolution-through-the-years",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "bayside-cdcr-evo.txt"
+   },
+   {
+    "text": "In 1851, California's first prison opened; it was a 268-ton wooden ship named the Waban, anchored in San Francisco Bay and outfitted to hold 30 inmates.",
+    "source": "San Quentin Rehabilitation Center",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Quentin_Rehabilitation_Center",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wiki-san-quentin-rehabilitation-center.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-stones-dungeon",
+  "name": "The Stones",
+  "altNames": [],
+  "kind": "prison",
+  "lon": -122.48995,
+  "lat": 37.93987,
+  "precision": "approximate",
+  "locationBasis": "OSM way 304320226 San Quentin State Prison",
+  "from": 1854,
+  "to": null,
+  "dateBasis": "opened its first cell block, nicknamed \"the Stones\", in 1854",
+  "quotes": [
+   {
+    "text": "opened its first cell block, nicknamed \"the Stones\", in 1854. Before being retired altogether, this initial unit would come to be used as a dungeon after newer additions were constructed atop it.",
+    "source": "San Quentin Rehabilitation Center",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Quentin_Rehabilitation_Center",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wiki-san-quentin-rehabilitation-center.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-1862-break",
+  "name": "San Quentin break",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -122.47943,
+  "lat": 37.94354,
+  "precision": "area",
+  "locationBasis": "GNIS 230876 Point San Quentin",
+  "from": 1862,
+  "to": 1862,
+  "dateBasis": "on the morning of July 22, 1862",
+  "quotes": [
+   {
+    "text": "by the arrival on horseback on the morning of July 22, 1862, of a State Prison Guard with the astounding intelligence that the convicts at San Quentin, to the number of four hundred, had made a \"break,\" captured the cannon and small arms … The story told by the guard was so extraordinary that it was doubted",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 130,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   },
+   {
+    "text": "the mass inside, to the number of about one hundred and fifty, rushed forth",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 131,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-prison-brickyard",
+  "name": "Prison brickyard",
+  "altNames": [
+   "San Quentin brickyard"
+  ],
+  "kind": "mill",
+  "lon": -122.47943,
+  "lat": 37.94354,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230876 Point San Quentin",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "brick-making in former years giving employment to a large number of prisoners.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 349,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-san-quentin-village",
+  "name": "San Quentin",
+  "altNames": [
+   "Point San Quentin Village"
+  ],
+  "kind": "town",
+  "lon": -122.48499,
+  "lat": 37.94131,
+  "precision": "exact",
+  "locationBasis": "GNIS 232465",
+  "from": 1859,
+  "to": null,
+  "dateBasis": "A post office operated at San Quentin for a time in 1859",
+  "quotes": [
+   {
+    "text": "The town was originally housing for the prison's employees and their families.",
+    "source": "San Quentin, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Quentin,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wiki-san-quentin-california.txt"
+   },
+   {
+    "text": "A post office operated at San Quentin for a time in 1859, and from 1862.",
+    "source": "San Quentin, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Quentin,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wiki-san-quentin-california.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "bayside-san-quentin-ferry",
+  "name": "San Quentin ferry",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.47943,
+  "lat": 37.94354,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230876 Point San Quentin",
+  "from": null,
+  "to": 1956,
+  "dateBasis": "Prior to the opening of the Richmond–San Rafael Bridge in 1956",
+  "quotes": [
+   {
+    "text": "Prior to the opening of the Richmond–San Rafael Bridge in 1956, the Richmond–San Rafael Ferry Company operated car ferries between here and Castro Point in Richmond.",
+    "source": "San Quentin, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Quentin,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wiki-san-quentin-california.txt"
+   },
+   {
+    "text": "the ferry boat will run direct from San Quentin to San Francisco twice a day.",
+    "source": "History of Marin County, California",
+    "author": null,
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 331,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-san-rafael-quentin-railroad",
+  "name": "San Rafael and San Quentin Railroad",
+  "altNames": [],
+  "kind": "railroad",
+  "lon": -122.485,
+  "lat": 37.9432,
+  "precision": "approximate",
+  "locationBasis": "between GNIS 232465 San Quentin and GNIS 230876 Point San Quentin",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "on Monday, March 21, 1870, the initiatory trip was made",
+  "quotes": [
+   {
+    "text": "on Monday, March 21, 1870, the initiatory trip was made, since when the line has been in working order",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 333,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   },
+   {
+    "text": "step into an elegant car, and in eight or ten minutes step off of the car on to the steamer.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 333,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-ross-landing",
+  "name": "Ross Landing",
+  "altNames": [
+   "Ross' Embarcadero"
+  ],
+  "kind": "landing",
+  "lon": -122.55724,
+  "lat": 37.95223,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658892 Kentfield",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "In 1857, James Ross (1812–1862) bought Rancho Punta de Quentin",
+  "quotes": [
+   {
+    "text": "Steamers would come up Corte Madera Creek to the landing there.",
+    "source": "Kentfield, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Kentfield,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-KentfieldCalifornia.txt"
+   },
+   {
+    "text": "a number of vessels ranging from ten to fifty tons carrying capacity may be seen daily unloading at the Embarcadero, or taking in freight for San Francisco.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 347,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-green-brae-kiln",
+  "name": "Green Brae Brick Kiln",
+  "altNames": [
+   "Remillard Brick Kiln"
+  ],
+  "kind": "mill",
+  "lon": -122.50591,
+  "lat": 37.94434,
+  "precision": "approximate",
+  "locationBasis": "OSM way 1341653170, 125 East Sir Francis Drake Boulevard in the nomination",
+  "from": 1891,
+  "to": 1915,
+  "dateBasis": "operated from 1891 to 1915",
+  "quotes": [
+   {
+    "text": "The Green Brae brickyard, encompassing some 150 acres, operated from 1891 to 1915",
+    "source": "Green Brae Brick Yard, National Register nomination",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1978,
+    "page": null,
+    "url": "https://npgallery.nps.gov/GetAsset/79fc6514-cdec-426f-a8ac-4b1a7bfb2b50",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-brick.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-corte-madera-creek",
+  "name": "Corte Madera Creek",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.50221,
+  "lat": 37.9416,
+  "precision": "area",
+  "locationBasis": "GNIS 258743",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Reed quickly took to the lumber industry, logging the area's immense supply of redwoods and shipping the lumber to San Francisco by way of Corte Madera Creek",
+    "source": "Corte Madera, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Corte_Madera,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-CorteMaderaCaliforni.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-point-san-pedro-shrimpers",
+  "name": "Point San Pedro fishing grounds",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.4628,
+  "lat": 37.98589,
+  "precision": "area",
+  "locationBasis": "OSM node 11443730749 Point San Pedro",
+  "from": 1880,
+  "to": null,
+  "dateBasis": "History of 1880",
+  "quotes": [
+   {
+    "text": "This industry is entirely … in the hands of Chinamen, who conduct a very extensive business, employing upwards of two hundred and twenty-five men. The land occupied by the fishermen is owned by McNear & Bro., and leased to Mr. Richard Bullis",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 346,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   },
+   {
+    "text": "The shrimps are dried on the hillsides, threshed, a la Chinois,",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 347,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "bayside-china-camp",
+  "name": "China Camp",
+  "altNames": [
+   "Wa Jen Ha Lio"
+  ],
+  "kind": "settlement",
+  "lon": -122.46249,
+  "lat": 38.00465,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1808935 China Camp Point",
+  "from": 1865,
+  "to": null,
+  "dateBasis": "SPECIFIC DATES 1865-1925",
+  "quotes": [
+   {
+    "text": "The 1870 census lists 77 male shrimp fishermen living in 15 \"dwelling units\"",
+    "source": "China Camp, National Register nomination",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": 1978,
+    "page": null,
+    "url": "https://npgallery.nps.gov/GetAsset/1e3a4d09-abfb-423d-8941-fbf229540e97",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-chinacamp.txt"
+   },
+   {
+    "text": "By the 1880s, Chinese Americans had established a village at China Camp of approximately 500 people, many of whom were originally from Canton, China.",
+    "source": "China Camp State Park",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/China_Camp_State_Park",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-ChinaCampStatePark.txt"
+   },
+   {
+    "text": "China Camp represents the last surviving Chinese shrimp fishing village in California.",
+    "source": "China Camp, California Historical Landmark",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/924",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "bayside-chl924.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-rat-rock-cove",
+  "name": "Rat Rock Cove",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.46388,
+  "lat": 38.00326,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1808958",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "just west of Rat Rock was one site of the historic Chinese shrimping community",
+    "source": "China Camp, National Register nomination",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": 1978,
+    "page": null,
+    "url": "https://npgallery.nps.gov/GetAsset/1e3a4d09-abfb-423d-8941-fbf229540e97",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-chinacamp.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-china-camp-shrimp-shed",
+  "name": "China Camp shrimp shed",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.46222,
+  "lat": 38.0028,
+  "precision": "approximate",
+  "locationBasis": "OSM way 630852548 China Camp Point",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "It dates from approx. 1870-90",
+  "quotes": [
+   {
+    "text": "The \"shrimp shed\" is on pine pilings over the tide line.",
+    "source": "China Camp, National Register nomination",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": 1978,
+    "page": null,
+    "url": "https://npgallery.nps.gov/GetAsset/1e3a4d09-abfb-423d-8941-fbf229540e97",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-chinacamp.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-mcnear-beach-resort",
+  "name": "McNears Beach",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.45332,
+  "lat": 37.99326,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659093",
+  "from": 1880,
+  "to": null,
+  "dateBasis": "In the 1880s, McNear and his son established a fashionable resort",
+  "quotes": [
+   {
+    "text": "In the 1880s, McNear and his son established a fashionable resort on the shore that included a hotel, gardens,",
+    "source": "McNears Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/McNears_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-McNearsBeachCaliforn.txt"
+   },
+   {
+    "text": "The McNear post office was established on the site in 1897 and discontinued in 1910.",
+    "source": "McNears Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/McNears_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-McNearsBeachCaliforn.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-mcnear-dairy",
+  "name": "McNear dairy farm",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.467,
+  "lat": 37.9877,
+  "precision": "area",
+  "locationBasis": "OSM way 12174996 McNear Brickyard Road area",
+  "from": 1859,
+  "to": null,
+  "dateBasis": "In 1859 John A. McNear purchased 700 acres at Point San Pedro",
+  "quotes": [
+   {
+    "text": "In 1859 John A. McNear purchased 700 acres at Point San Pedro from the estate of Timothy Murphy … McNear established a dairy farm",
+    "source": "McNears Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/McNears_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-McNearsBeachCaliforn.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-mcnear-brickyard",
+  "name": "McNear brickyard",
+  "altNames": [],
+  "kind": "mill",
+  "lon": -122.46659,
+  "lat": 37.98604,
+  "precision": "approximate",
+  "locationBasis": "OSM way 12174996 McNear Brickyard Road",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "established a large dairy ranch and other businesses, such as a quarry and brickyard, on the site. These businesses employed a number of Chinese immigrants",
+    "source": "China Camp State Park",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/China_Camp_State_Park",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-ChinaCampStatePark.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-west-marin-island",
+  "name": "West Marin Island",
+  "altNames": [],
+  "kind": "botanical",
+  "lon": -122.47276,
+  "lat": 37.96576,
+  "precision": "exact",
+  "locationBasis": "GNIS 237499",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "West Marin Island, elevation 26 meters (85 ft) above the bay waters, supports the largest heron and egret rookery in the San Francisco Bay Area.",
+    "source": "Marin Islands",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marin_Islands",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-MarinIslands.txt"
+   },
+   {
+    "text": "Marin Islands National Wildlife Refuge was established in 1992 to protect migratory species and a unique island ecosystem that was once a private retreat.",
+    "source": "Marin Islands National Wildlife Refuge",
+    "author": null,
+    "publisher": "U.S. Fish & Wildlife Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.fws.gov/refuge/marin-islands",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "bayside-mi-fws.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-east-marin-island",
+  "name": "East Marin Island",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.46832,
+  "lat": 37.96437,
+  "precision": "exact",
+  "locationBasis": "GNIS 222913",
+  "from": 1926,
+  "to": null,
+  "dateBasis": "bought by Thomas Crowley at auction in 1926",
+  "quotes": [
+   {
+    "text": "They had been bought by Thomas Crowley at auction in 1926 for $25,000 in the hope that they would become the western terminus of the Richmond–San Rafael Bridge.",
+    "source": "Marin Islands",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marin_Islands",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-MarinIslands.txt"
+   },
+   {
+    "text": "East Marin Island, a former vacation retreat",
+    "source": "Marin Islands",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marin_Islands",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-MarinIslands.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-chief-marin-hideout",
+  "name": "Marin Islands",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -122.4705,
+  "lat": 37.965,
+  "precision": "area",
+  "locationBasis": "GNIS 222913 and 237499",
+  "from": 1824,
+  "to": 1824,
+  "dateBasis": "being, in 1824, very closely pursued",
+  "quotes": [
+   {
+    "text": "The great Indian Chief Marin, after whom the county is named, being, in 1824, very closely pursued by Lieutenant Ignacio Martinez … sought refuge in the little islands lying near the entrance of the creek",
+    "source": "History of Marin County, California",
+    "author": "M. G. Vallejo",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 347,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "bayside-munro.txt"
+   },
+   {
+    "text": "He is thought to have hidden out there in the 1820s after escaping from Mission San Rafael",
+    "source": "Marin Islands",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marin_Islands",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-MarinIslands.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-red-rock",
+  "name": "Red Rock",
+  "altNames": [
+   "Molate Island",
+   "Golden Rock"
+  ],
+  "kind": "landmark",
+  "lon": -122.43082,
+  "lat": 37.9291,
+  "precision": "exact",
+  "locationBasis": "GNIS 231369",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Selim E. Woodworth was the first owner and resident of Red Rock Island, where in the 19th century he built a cabin and maintained a hunting preserve.",
+    "source": "Red Rock Island",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Red_Rock_Island",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-RedRockIsland.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-st-vincents",
+  "name": "St. Vincent's School",
+  "altNames": [],
+  "kind": "school",
+  "lon": -122.5255,
+  "lat": 38.0347,
+  "precision": "exact",
+  "locationBasis": "source gives coordinates",
+  "from": 1855,
+  "to": null,
+  "dateBasis": "founded in 1855",
+  "quotes": [
+   {
+    "text": "St. Vincent's School for Boys is a Catholic boys home in Marin County, California, founded in 1855 by the Daughters of Charity of Saint Vincent de Paul.",
+    "source": "St. Vincent's School for Boys",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/St._Vincent%27s_School_for_Boys",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-StVincentsSchoolforB.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-santa-venetia",
+  "name": "Santa Venetia",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.52529,
+  "lat": 37.99862,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659603",
+  "from": 1914,
+  "to": null,
+  "dateBasis": "filled in 1914",
+  "quotes": [
+   {
+    "text": "Santa Venetia is built on marshland that was filled in 1914. At that time, real estate developer Mabry McMahan envisioned a bayside luxury development modeled after Venice, Italy.",
+    "source": "Santa Venetia, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Santa_Venetia,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-SantaVenetiaCaliforn.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-tiburon-depot",
+  "name": "Peter Donahue Building",
+  "altNames": [
+   "Tiburon Railroad & Ferry Depot"
+  ],
+  "kind": "railroad",
+  "lon": -122.45216,
+  "lat": 37.87254,
+  "precision": "exact",
+  "locationBasis": "OSM way 239211805, 1920 Paradise Drive",
+  "from": 1886,
+  "to": null,
+  "dateBasis": "barged from Donahue Landing to Tiburon in the early Spring of 1886",
+  "quotes": [
+   {
+    "text": "it appears that the Donahue Building was barged from Donahue Landing to Tiburon",
+    "source": "Peter Donahue Building, National Register nomination",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/95000997_text",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-depot.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-tiburon-ferry",
+  "name": "Tiburon ferry terminal",
+  "altNames": [
+   "Point Tiburon"
+  ],
+  "kind": "landing",
+  "lon": -122.45165,
+  "lat": 37.87271,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230878 Point Tiburon",
+  "from": 1884,
+  "to": 1967,
+  "dateBasis": "last railroad-operated passenger ferry left Tiburon in 1941, but passenger and freight trains ran until 1967",
+  "quotes": [
+   {
+    "text": "Donahue brought with him the San Francisco and North Pacific Railroad (later the Northwestern Pacific Railroad). He made a deal with the Reed family for a right-of-way, blasted out the rock at Point Tiburon, and built a railroad terminal to connect with ferries",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-TiburonCalifornia.txt"
+   },
+   {
+    "text": "The last railroad-operated passenger ferry left Tiburon in 1941, but passenger and freight trains ran until 1967.",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-TiburonCalifornia.txt"
+   },
+   {
+    "text": "the establishment of a railroad line in 1884 between Tiburon Point and San Rafael",
+    "source": "Tiburon History",
+    "author": null,
+    "publisher": "Town of Tiburon",
+    "year": null,
+    "page": null,
+    "url": "https://www.townoftiburon.org/594/Tiburon-History",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "bayside-tiburon-town.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-tiburon-rail-yards",
+  "name": "Tiburon rail yards",
+  "altNames": [],
+  "kind": "railroad",
+  "lon": -122.4558,
+  "lat": 37.874,
+  "precision": "approximate",
+  "locationBasis": "OSM way 655773778 Paradise Drive by Point Tiburon",
+  "from": 1884,
+  "to": 1967,
+  "dateBasis": "ceased operating the Tiburon yard in 1967",
+  "quotes": [
+   {
+    "text": "Several of the largest San Francisco Bay ferries were built in the Tiburon yards.",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-TiburonCalifornia.txt"
+   },
+   {
+    "text": "Northwestern Pacific Railroad ceased operating the Tiburon yard in 1967",
+    "source": "Peter Donahue Building, National Register nomination",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/95000997_text",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-depot.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-tiburon-codfish-cannery",
+  "name": "Lynde & Hough",
+  "altNames": [
+   "Tiburon codfish cannery"
+  ],
+  "kind": "mill",
+  "lon": -122.44724,
+  "lat": 37.89028,
+  "precision": "approximate",
+  "locationBasis": "GNIS 2087562 Naval Net Depot Tiburon",
+  "from": 1877,
+  "to": 1904,
+  "dateBasis": "in 1877 ... until 1904",
+  "quotes": [
+   {
+    "text": "The site was commercially developed first by William Lynde and Howard Hough.",
+    "source": "Net Depot",
+    "author": null,
+    "publisher": "LocalWiki",
+    "year": null,
+    "page": null,
+    "url": "https://localwiki.org/tiburon/Net_Depot",
+    "rights": "open",
+    "type": "archive",
+    "capture": "bayside-netdepot.txt"
+   },
+   {
+    "text": "They ran one of the largest Alaskan codfish canneries of the Pacific here until 1904 when they merged with Union Fish Company.",
+    "source": "Net Depot",
+    "author": null,
+    "publisher": "LocalWiki",
+    "year": null,
+    "page": null,
+    "url": "https://localwiki.org/tiburon/Net_Depot",
+    "rights": "open",
+    "type": "archive",
+    "capture": "bayside-netdepot.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-coaling-station",
+  "name": "Navy coaling station",
+  "altNames": [
+   "California City coaling station"
+  ],
+  "kind": "other",
+  "lon": -122.44724,
+  "lat": 37.89028,
+  "precision": "approximate",
+  "locationBasis": "GNIS 2087562 Naval Net Depot Tiburon",
+  "from": 1904,
+  "to": 1931,
+  "dateBasis": "In 1904 ... Coaling service ended in 1931",
+  "quotes": [
+   {
+    "text": "In 1904, the Navy established a huge coaling station on the east shore of the peninsula on the site of one of the old fish canneries.",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-TiburonCalifornia.txt"
+   },
+   {
+    "text": "The highlight came in 1908 when Teddy Roosevelt's Great White Fleet, consisting of sixteen battleships plus support vessels, docked here to refuel",
+    "source": "Net Depot",
+    "author": null,
+    "publisher": "LocalWiki",
+    "year": null,
+    "page": null,
+    "url": "https://localwiki.org/tiburon/Net_Depot",
+    "rights": "open",
+    "type": "archive",
+    "capture": "bayside-netdepot.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-nautical-school",
+  "name": "California Maritime Academy",
+  "altNames": [],
+  "kind": "school",
+  "lon": -122.44724,
+  "lat": 37.89028,
+  "precision": "approximate",
+  "locationBasis": "GNIS 2087562 Naval Net Depot Tiburon",
+  "from": null,
+  "to": 1940,
+  "dateBasis": "remained until 1940",
+  "quotes": [
+   {
+    "text": "The first nautical training school in California was inaugurated here and remained until 1940 when the school moved to Vallejo.",
+    "source": "Net Depot",
+    "author": null,
+    "publisher": "LocalWiki",
+    "year": null,
+    "page": null,
+    "url": "https://localwiki.org/tiburon/Net_Depot",
+    "rights": "open",
+    "type": "archive",
+    "capture": "bayside-netdepot.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-net-depot",
+  "name": "Naval Net Depot",
+  "altNames": [
+   "Romberg Center"
+  ],
+  "kind": "fort",
+  "lon": -122.44724,
+  "lat": 37.89028,
+  "precision": "exact",
+  "locationBasis": "GNIS 2087562 Naval Net Depot Tiburon",
+  "from": null,
+  "to": 1958,
+  "dateBasis": "officially closed its doors in 1958",
+  "quotes": [
+   {
+    "text": "Their biggest assignment was to create and install the 7 miles of iron netting to be stretched from Sausalito to the San Francisco Marina",
+    "source": "Net Depot",
+    "author": null,
+    "publisher": "LocalWiki",
+    "year": null,
+    "page": null,
+    "url": "https://localwiki.org/tiburon/Net_Depot",
+    "rights": "open",
+    "type": "archive",
+    "capture": "bayside-netdepot.txt"
+   },
+   {
+    "text": "The Naval Net Depot continued to be used until after the Korean War and it officially closed its doors in 1958.",
+    "source": "Net Depot",
+    "author": null,
+    "publisher": "LocalWiki",
+    "year": null,
+    "page": null,
+    "url": "https://localwiki.org/tiburon/Net_Depot",
+    "rights": "open",
+    "type": "archive",
+    "capture": "bayside-netdepot.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-china-cabin",
+  "name": "China Cabin",
+  "altNames": [
+   "SS China saloon"
+  ],
+  "kind": "landmark",
+  "lon": -122.46213,
+  "lat": 37.87327,
+  "precision": "exact",
+  "locationBasis": "OSM way 253346256",
+  "from": 1886,
+  "to": null,
+  "dateBasis": "in early 1886; the social hall was removed intact, barged to the Belvedere shore",
+  "quotes": [
+   {
+    "text": "the social hall was removed intact, barged to the Belvedere shore",
+    "source": "China Cabin",
+    "author": "Dave Gotz",
+    "publisher": "Belvedere-Tiburon Landmarks Society",
+    "year": 2021,
+    "page": null,
+    "url": "https://landmarkssociety.com/wp-content/uploads/2021/06/BelvedereTiburon-94920_Jun-21-pg-12.pdf",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-china-cabin2.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-corinthian-yacht-club",
+  "name": "Corinthian Yacht Club",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.45722,
+  "lat": 37.87154,
+  "precision": "exact",
+  "locationBasis": "OSM way 968911937",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Corinthian Yacht Club, started with Donahue seed money to encourage sailing on the bay",
+    "source": "Peter Donahue Building, National Register nomination",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": null,
+    "url": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/95000997_text",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-depot.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-sf-yacht-club",
+  "name": "San Francisco Yacht Club",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.4632,
+  "lat": 37.87255,
+  "precision": "exact",
+  "locationBasis": "OSM way 968848794",
+  "from": 1934,
+  "to": null,
+  "dateBasis": "clubhouse on the Belvedere site was completed in 1934",
+  "quotes": [
+   {
+    "text": "A small clubhouse on the Belvedere site was completed in 1934 and is still part of the present building.",
+    "source": "San Francisco Yacht Club",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Francisco_Yacht_Club",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wiki-san-francisco-yacht-club.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-belvedere-arks",
+  "name": "Belvedere arks",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.46082,
+  "lat": 37.87049,
+  "precision": "area",
+  "locationBasis": "GNIS 219018 Belvedere Cove",
+  "from": 1880,
+  "to": null,
+  "dateBasis": "Starting in the 1880s",
+  "quotes": [
+   {
+    "text": "rich San Franciscans built houseboats on the waters around Belvedere and Tiburon",
+    "source": "From Arks to Anchor-Outs",
+    "author": "Ryan Levi",
+    "publisher": "KQED",
+    "year": 2019,
+    "page": null,
+    "url": "https://kqed.org/news/11739421/from-arks-to-anchor-outs-the-history-of-waterfront-living-on-richardson-bay",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "bayside-kqed.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-union-fish-codfishery",
+  "name": "Union Fish Company",
+  "altNames": [
+   "Belvedere Codfishery",
+   "Pescada Landing"
+  ],
+  "kind": "mill",
+  "lon": -122.47237,
+  "lat": 37.8737,
+  "precision": "approximate",
+  "locationBasis": "OSM way 12181577 West Shore Road",
+  "from": 1872,
+  "to": 1937,
+  "dateBasis": "originally built in 1872 ... In 1937, a roaring fire destroyed",
+  "quotes": [
+   {
+    "text": "opened its briny digs in the mid-1860s on a huge wharf",
+    "source": "The Forgotten Artists of the Belvedere Codfishery",
+    "author": "Steve Seid",
+    "publisher": "SFMOMA Open Space",
+    "year": 2019,
+    "page": null,
+    "url": "https://openspace.sfmoma.org/2019/06/the-forgotten-artists-of-the-belvedere-codfishery/",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-sfmoma.txt"
+   },
+   {
+    "text": "a roaring fire destroyed almost the entire Union Fish Company codfish processing plant",
+    "source": "1937 Belvedere, Union Fish Company Cod Plant",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": null,
+    "page": null,
+    "url": "https://www.marinfirehistory.org/1937-belvedere-union-fish-company-cod-plant.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-fire-cod1937.txt"
+   },
+   {
+    "text": "On December 10, 1917, about half of a large fish processing plant burned up",
+    "source": "1917 Belvedere Union Fish Plant",
+    "author": null,
+    "publisher": "Marin County Fire History",
+    "year": null,
+    "page": null,
+    "url": "https://marinfirehistory.org/1917-belvedere-union-fish-plant.html",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-fire-cod1917.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-lyford-house",
+  "name": "Lyford House",
+  "altNames": [],
+  "kind": "homestead",
+  "lon": -122.49723,
+  "lat": 37.89417,
+  "precision": "exact",
+  "locationBasis": "OSM way 123978409 Lyford House, GNIS 1808984",
+  "from": 1876,
+  "to": null,
+  "dateBasis": "constructed in 1876",
+  "quotes": [
+   {
+    "text": "The house was built in 1876 on Strawberry Point overlooking Richardson Bay.",
+    "source": "Lyford House, National Register nomination",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://npgallery.nps.gov/GetAsset/f6711e4c-7f2a-4e72-b1d0-94af3d5d6561",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-f67.txt"
+   },
+   {
+    "text": "formerly located on their dairy farm on Strawberry Point, is now a feature of the Audubon Society's Western Headquarters and Sanctuary",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-TiburonCalifornia.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-eagle-dairy",
+  "name": "Eagle Dairy",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.50638,
+  "lat": 37.88743,
+  "precision": "area",
+  "locationBasis": "GNIS 235587 Strawberry Point",
+  "from": 1876,
+  "to": null,
+  "dateBasis": "The house was built in 1876; originally part of the dairy",
+  "quotes": [
+   {
+    "text": "Dr. Benjamin Lyford's Hygienic Eagle Dairy",
+    "source": "Lyford House, National Register nomination",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://npgallery.nps.gov/GetAsset/f6711e4c-7f2a-4e72-b1d0-94af3d5d6561",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-f67.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "bayside-lyford-tower",
+  "name": "Lyford's Stone Tower",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.44921,
+  "lat": 37.87339,
+  "precision": "exact",
+  "locationBasis": "OSM node 368166668",
+  "from": 1889,
+  "to": null,
+  "dateBasis": "about 1889 as a gatehouse",
+  "quotes": [
+   {
+    "text": "Lyford's Stone Tower was build by Dr. Benjamin Lyford about 1889",
+    "source": "Lyford's Stone Tower, National Register nomination",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1976,
+    "page": null,
+    "url": "https://npgallery.nps.gov/GetAsset/19bec600-ebda-46b0-aca2-9e2f8d7bd35f",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-nr-lyf1.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-old-st-hilarys",
+  "name": "Old St. Hilary's",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.45612,
+  "lat": 37.87867,
+  "precision": "exact",
+  "locationBasis": "OSM way 970672380 Old Saint Hilarys Church, GNIS 1808988",
+  "from": 1888,
+  "to": null,
+  "dateBasis": "in 1888",
+  "quotes": [
+   {
+    "text": "which built the church as a place of worship for local railroad workers in 1888.",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-TiburonCalifornia.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-marinship",
+  "name": "Marinship",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.49465,
+  "lat": 37.86378,
+  "precision": "approximate",
+  "locationBasis": "OSM way 30680616 Bay Model Visitor Center, surviving Marinship Building 29",
+  "from": 1942,
+  "to": 1945,
+  "dateBasis": "Founded in 1942 ... ending operations in 1945",
+  "quotes": [
+   {
+    "text": "Founded in 1942, the shipyard built 93 cargo ships and oil tankers, before ending operations in 1945.",
+    "source": "Marinship",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marinship",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-Marinship.txt"
+   },
+   {
+    "text": "With only two weeks notice, the many residents of Pine Point, a picturesque knoll located along the edge of the bay, were forcibly evicted by 28 March 1942.",
+    "source": "Marinship",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marinship",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-Marinship.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-marin-city",
+  "name": "Marin City",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.50915,
+  "lat": 37.86854,
+  "precision": "exact",
+  "locationBasis": "GNIS 1659058",
+  "from": 1942,
+  "to": null,
+  "dateBasis": "rapidly built during 1942",
+  "quotes": [
+   {
+    "text": "Marin City was rapidly built during 1942 in order to house 6,000 of the 20,000 workers who migrated from all over the United States",
+    "source": "Marin City, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marin_City,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wk-MarinCityCalifornia.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-arques-houseboats",
+  "name": "Waldo Point",
+  "altNames": [
+   "Gates Houseboats"
+  ],
+  "kind": "settlement",
+  "lon": -122.5036,
+  "lat": 37.87104,
+  "precision": "approximate",
+  "locationBasis": "GNIS 252825 Waldo",
+  "from": 1945,
+  "to": null,
+  "dateBasis": "after World War II",
+  "quotes": [
+   {
+    "text": "A former shipyard worker, Don Arques, acquired much of the land",
+    "source": "From Arks to Anchor-Outs",
+    "author": "Ryan Levi",
+    "publisher": "KQED",
+    "year": 2019,
+    "page": null,
+    "url": "https://kqed.org/news/11739421/from-arks-to-anchor-outs-the-history-of-waterfront-living-on-richardson-bay",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "bayside-kqed.txt"
+   },
+   {
+    "text": "The roots of the houseboat community lie in the re-use of abandoned boats and material after the de-commissioning of the Marinship shipyards at the end of World War II.",
+    "source": "Sausalito, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Sausalito,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wiki-sausalito-california.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-van-damme-ferry",
+  "name": "Charles Van Damme",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.50552,
+  "lat": 37.87282,
+  "precision": "approximate",
+  "locationBasis": "OSM way 12177501 Gate 6 Road",
+  "from": 1960,
+  "to": 1983,
+  "dateBasis": "decommissioned in 1960 and was brought to Gate Six ... In 1983, the ferry was demolished",
+  "quotes": [
+   {
+    "text": "in 1960 and was brought to Gate Six … In 1983, the ferry was demolished",
+    "source": "The Houseboat Wars",
+    "author": "April Harper",
+    "publisher": "FoundSF",
+    "year": 2015,
+    "page": null,
+    "url": "https://foundsf.org/The_Houseboat_Wars:_A_Battle_of_the_Haves_and_Have-Nots",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-foundsf.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-houseboat-wars",
+  "name": "Gate 5",
+  "altNames": [
+   "Houseboat Wars"
+  ],
+  "kind": "conflict",
+  "lon": -122.50063,
+  "lat": 37.87014,
+  "precision": "approximate",
+  "locationBasis": "OSM way 12181496 Gate 5 Road",
+  "from": 1977,
+  "to": 1977,
+  "dateBasis": "On December 12th, 1977",
+  "quotes": [
+   {
+    "text": "On December 12th, 1977 … county brought in bulldozers … intention of building a parking lot",
+    "source": "The Houseboat Wars",
+    "author": "April Harper",
+    "publisher": "FoundSF",
+    "year": 2015,
+    "page": null,
+    "url": "https://foundsf.org/The_Houseboat_Wars:_A_Battle_of_the_Haves_and_Have-Nots",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-foundsf.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-sausalito-yacht-house",
+  "name": "The Trident",
+  "altNames": [
+   "San Francisco Yacht Club clubhouse"
+  ],
+  "kind": "other",
+  "lon": -122.47857,
+  "lat": 37.85358,
+  "precision": "approximate",
+  "locationBasis": "OSM node 669137812, 558 Bridgeway",
+  "from": 1897,
+  "to": null,
+  "dateBasis": "destroyed by fire in 1897. The rebuilt building",
+  "quotes": [
+   {
+    "text": "was subsequently destroyed by fire in 1897. … The rebuilt building is still standing and now houses a restaurant currently called The Trident.",
+    "source": "San Francisco Yacht Club",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Francisco_Yacht_Club",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "bayside-wiki-san-francisco-yacht-club.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "bayside-galilee-harbor",
+  "name": "Galilee Harbor",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.48869,
+  "lat": 37.86284,
+  "precision": "exact",
+  "locationBasis": "OSM node 12116738714",
+  "from": 1980,
+  "to": null,
+  "dateBasis": "In 1980",
+  "quotes": [
+   {
+    "text": "In 1980, Napa Street Pier Co-Op became incorporated as the Galilee Harbor Community Association",
+    "source": "The Houseboat Wars",
+    "author": "April Harper",
+    "publisher": "FoundSF",
+    "year": 2015,
+    "page": null,
+    "url": "https://foundsf.org/The_Houseboat_Wars:_A_Battle_of_the_Haves_and_Have-Nots",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-foundsf.txt"
+   }
+  ]
+ },
+ {
+  "id": "bayside-gates-cooperative",
+  "name": "Gates Cooperative",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.50541,
+  "lat": 37.87302,
+  "precision": "approximate",
+  "locationBasis": "OSM way 12183735 Gate 6 1/2 Road",
+  "from": 1979,
+  "to": null,
+  "dateBasis": "formed the Gates Cooperative in 1979",
+  "quotes": [
+   {
+    "text": "Gate 6 residents followed suit and formed the Gates Cooperative in 1979.",
+    "source": "The Houseboat Wars",
+    "author": "April Harper",
+    "publisher": "FoundSF",
+    "year": 2015,
+    "page": null,
+    "url": "https://foundsf.org/The_Houseboat_Wars:_A_Battle_of_the_Haves_and_Have-Nots",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "bayside-foundsf.txt"
+   }
+  ]
+ }
+]

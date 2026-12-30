@@ -1,0 +1,26 @@
+{
+  "title": ["Marin", "Coast"],
+  "published": true,
+  "area": [-123.06, 37.805, -122.41, 38.27],
+  "firstYear": 1570,
+  "forests": [],
+  "rules": [],
+  "fires": "calfire",
+  "holdings": "cpad",
+  "hide": ["plss", "vehicles", "closed", "sites"],
+  "layers": ["base", "fires", "land", "burn", "contours", "relief", "dem", "forest", "oldmaps"],
+  "subjects": [
+    { "id": "miwok", "label": "Coast Miwok", "ink": "#6d2f63" },
+    { "id": "voyages", "label": "Voyages, missions", "ink": "#8c3b52" },
+    { "id": "towns", "label": "Small towns", "ink": "#4a3b2a" },
+    { "id": "ranches", "label": "Ranches, dairies", "ink": "#9a5a2c" },
+    { "id": "maritime", "label": "Wrecks, lighthouses", "ink": "#1f5a7a" },
+    { "id": "military", "label": "Military", "ink": "#5a5f2b" },
+    { "id": "industry", "label": "Rail, industry", "ink": "#8a5b06" },
+    { "id": "bayside", "label": "Bay shore", "ink": "#39498f" },
+    { "id": "parks", "label": "Park history", "ink": "#2a5c38" },
+    { "id": "quakes-fires", "label": "Quakes, fires", "ink": "#b12a1c" },
+    { "id": "nature", "label": "Nature, trails", "ink": "#17686b" }
+  ],
+  "credits": ["OpenStreetMap contributors", "National Park Service", "CPAD", "USGS 3DEP", "NLCD", "BLM", "CAL FIRE", "MTBS"]
+}

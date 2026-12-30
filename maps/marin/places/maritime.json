@@ -1,0 +1,2183 @@
+[
+ {
+  "id": "maritime-tennessee",
+  "name": "Tennessee wreck",
+  "altNames": [
+   "SS Tennessee"
+  ],
+  "kind": "shipwreck",
+  "lon": -122.55166,
+  "lat": 37.84049,
+  "precision": "approximate",
+  "locationBasis": "GNIS 236111 Tennessee Cove",
+  "from": 1853,
+  "to": 1853,
+  "dateBasis": "March 6, 1853; Munro-Fraser says 1858",
+  "quotes": [
+   {
+    "text": "Melius had no choice but to beach the ship on the small beach of Tennessee Cove. Broadsided and hard ashore, the steamer heeled sharply to port.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "On the morning of March 6, 1853, en route from Panama, the SS Tennessee went aground after missing the entrance to San Francisco Bay due to a thick fog that covered the ocean. Thanks to the calm action of Captain Mellus and the crew, approximately 600 passengers were safely landed ashore along with mail, baggage, and provisions.",
+    "source": "Tennessee Cove",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/places/000/tennessee-cove.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nps-tennessee"
+   },
+   {
+    "text": "The steamer \" Tennessee,\" plying between San Francisco and Panama in the freight and passenger business, went ashore on a beach about two and a half miles north of Point Bonito some time during the year 1858",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-tagus",
+  "name": "Tagus wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.55166,
+  "lat": 37.84049,
+  "precision": "approximate",
+  "locationBasis": "GNIS 236111 Tennessee Cove",
+  "from": 1851,
+  "to": 1851,
+  "dateBasis": "August 2, 1851",
+  "quotes": [
+   {
+    "text": "Ultimately all of the cargo was salvaged but Tagus remained behind on the beach of small \"Potato Cove,\" which was renamed Tennessee Cove two years later when the steamer Tennessee was lost at the same spot.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "Tagus had missed the Golden Gate in the fog and had run ashore four miles north of the Gate.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-fourth-of-july",
+  "name": "Fourth of July wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.55166,
+  "lat": 37.84049,
+  "precision": "approximate",
+  "locationBasis": "GNIS 236111 Tennessee Cove",
+  "from": 1878,
+  "to": 1878,
+  "dateBasis": "February 20, 1878; Munro-Fraser says March, 1849",
+  "quotes": [
+   {
+    "text": "the mighty breakers which were running mountains high and dashing upon the beach took the vessel, as a toy in the hands of a giant, and tossed it end over end far upon the sand.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "the \" Fourth of July \" went ashore at Tennessee Valley in a heavy north-wester, three lives lost",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   },
+   {
+    "text": "In March, 1849, the schooner \" Fourth of July\" was lost at Tennessee valley.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-three-sisters",
+  "name": "Three Sisters wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.54777,
+  "lat": 37.83466,
+  "precision": "approximate",
+  "locationBasis": "GNIS 236115 Tennessee Point",
+  "from": 1929,
+  "to": 1929,
+  "dateBasis": "April 15, 1929",
+  "quotes": [
+   {
+    "text": "Three Sisters was wrecked on the rocks just south of Tennessee Cove on April 15, 1929, when she ran aground at the base of Tennessee Point in a thick fog. Two of the three-man crew were killed in the surf as they struggled to reach the shore",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-prince-alfred",
+  "name": "Prince Alfred wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.55166,
+  "lat": 37.84049,
+  "precision": "approximate",
+  "locationBasis": "GNIS 236111 Tennessee Cove; source: just north of the cove",
+  "from": 1874,
+  "to": 1874,
+  "dateBasis": "June 14, 1874",
+  "quotes": [
+   {
+    "text": "Prince Alfred was finally run aground on the rocks just north of Tennessee Cove. The passengers and crew were safely landed",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "On June 14, 1874, in a thick coastal fog, Prince Alfred struck Duxbury Reef, but the impact was so slight that the vessel continued on until the chief engineer informed the captain that water was pouring into the ship from a 10-foot-square hole punched through the side.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-elizabeth",
+  "name": "Elizabeth wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.5968568,
+  "lat": 37.8732954,
+  "precision": "approximate",
+  "locationBasis": "OSM node 9386400639 Slide Ranch",
+  "from": 1891,
+  "to": 1891,
+  "dateBasis": "February 21, 1891",
+  "quotes": [
+   {
+    "text": "Striking again at Tennessee Cove, Elizabeth drifted off again, finally going ashore seven miles north of Point Bonita at Big Slide Ranch. Going into the rocks, the ship quickly disintegrated, killing 18 of the 26-man crew.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "Scattered, mashed, and pulverized, the ship herself lined the shore--a breakwater of matchwood a third of a mile long.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "San Francisco Examiner",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-city-of-new-york",
+  "name": "City of New York",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.5286,
+  "lat": 37.81604,
+  "precision": "approximate",
+  "locationBasis": "GNIS 253767 Point Bonita",
+  "from": 1893,
+  "to": 1893,
+  "dateBasis": "October 26, 1893",
+  "quotes": [
+   {
+    "text": "Now off course to the north without anyone's knowledge, the vessel struck gently on submerged rocks about 100 yards offshore, to the southeast of Point Bonita. Then a large roller picked up the vessel and deposited her on top of the jagged rocks, bursting the bottom plates, and flooding the hold with eight feet of water.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "the lifesaving crew from the Fort Point Lifesaving Station took all the passengers off and transferred them to waiting rescue craft.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-san-francisco",
+  "name": "San Francisco wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.51776,
+  "lat": 37.82216,
+  "precision": "approximate",
+  "locationBasis": "GNIS 219638 Bonita Cove",
+  "from": 1854,
+  "to": 1854,
+  "dateBasis": "cleared New York on October 25, 1853, a 106-day passage",
+  "quotes": [
+   {
+    "text": "she cleared New York on October 25, 1853",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "Passing close by Point Bonita, she was caught in an eddy and missed stays coming about. She hit the rocks near the Point, and lost her jibboom, bowsprit, head, and cutwater. Drifting clear, she anchored in Bonita Cove, and flooded.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "multitude of plunderers hastened to the wreck and proceeded to help themselves, owner's and agent's representatives vainly attempting to drive them away.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "Octavius T. Howe and Frederick C. Matthews",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-samson",
+  "name": "Samson wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.51776,
+  "lat": 37.82216,
+  "precision": "approximate",
+  "locationBasis": "GNIS 219638 Bonita Cove",
+  "from": 1895,
+  "to": 1895,
+  "dateBasis": "January 3, 1895",
+  "quotes": [
+   {
+    "text": "Before dawn, Samson went ashore in Bonita Cove at the height of the storm, and the watchman fell overboard and drowned.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-zenobia",
+  "name": "Zenobia wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.5286,
+  "lat": 37.81604,
+  "precision": "approximate",
+  "locationBasis": "GNIS 253767 Point Bonita",
+  "from": 1858,
+  "to": 1858,
+  "dateBasis": "San Francisco Daily Alta California, May 1, 1858",
+  "quotes": [
+   {
+    "text": "depositing her \"upon the outer rock which forms the extreme point of the North Head.\"",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "San Francisco Daily Alta California",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "Bound into San Francisco Bay from Sitka, Alaska, with a load of ice from the American Russian Ice Company valued at $30,000, her captain refused the assistance of the pilot boats Daniel Webster and Golden Gate.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-rescue",
+  "name": "Rescue wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.5286,
+  "lat": 37.81604,
+  "precision": "approximate",
+  "locationBasis": "GNIS 253767 Point Bonita",
+  "from": 1874,
+  "to": 1874,
+  "dateBasis": "October 3, 1874",
+  "quotes": [
+   {
+    "text": "At 11:00 p.m. on October 3, 1874, she ran ashore and was wrecked at Point Bonita while returning to San Francisco after towing the bark Cleta to sea.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "\"No signal was given from the fog bell nor from the lighthouse\" because they were undergoing repairs at the time",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "San Francisco Daily Alta California",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-pathfinder",
+  "name": "Pathfinder wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.49999,
+  "lat": 37.82049,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230851 Point Diablo",
+  "from": 1914,
+  "to": 1914,
+  "dateBasis": "pilotboat Pathfinder, wrecked at Point Diablo in 1914",
+  "quotes": [
+   {
+    "text": "While bound into San Francisco harbor on the night of this date in a dense fog, the 86-ton pilot boat Pathfinder, carrying a crew of five persons, got off her course and ran on the rocks at Point Diablo, 2 miles west of the Fort Point Station.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-petersburg",
+  "name": "Petersburg wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.53721,
+  "lat": 37.8291,
+  "precision": "approximate",
+  "locationBasis": "GNIS 234585 Rodeo Cove",
+  "from": 1852,
+  "to": 1852,
+  "dateBasis": "August 23, 1852",
+  "quotes": [
+   {
+    "text": "Monday, August 23, 1852, Petersburg went ashore in the fog, wrecking one mile north of Point Bonita in Rodeo Cove",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-kona",
+  "name": "Kona wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.5286,
+  "lat": 37.81604,
+  "precision": "area",
+  "locationBasis": "GNIS 253767 Point Bonita; source: between the point and Bird Rock",
+  "from": 1980,
+  "to": 1980,
+  "dateBasis": "New Year's Day 1980",
+  "quotes": [
+   {
+    "text": "At 4:00 a.m. the wire towline to Kona parted and the barge went adrift, to smash upon the rocky shore of Point Bonita between the point and Bird Rock.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "The barge Kona was a total loss at Bird Rock, near Rodeo Lagoon, on New Year's Day 1980.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-samuel-s-lewis",
+  "name": "Samuel S. Lewis",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.71083,
+  "lat": 37.89743,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1723232 Agate Beach",
+  "from": 1853,
+  "to": 1853,
+  "dateBasis": "April 9, 1853",
+  "quotes": [
+   {
+    "text": "In the early morning of April 9, 1853, SS Lewis ran aground on Duxbury Reef, north of the point and close to Agate Beach.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "The first vessel to be wrecked on this reef was the propeller steamer \" S. S. Lewis,\" bound from Panama to San Francisco with freight and passengers, there being four hundred of the latter on board.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-western-shore",
+  "name": "Western Shore wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.69833,
+  "lat": 37.88826,
+  "precision": "approximate",
+  "locationBasis": "GNIS 253699 Duxbury Reef",
+  "from": 1878,
+  "to": 1878,
+  "dateBasis": "July 9, 1878",
+  "quotes": [
+   {
+    "text": "On the evening of July 9, while under full sail at a speed of 10 knots, the ship struck Duxbury Reef. Within three hours she had sunk, lying head on, listing to port, with only the masts (all sails still set) protruding from the water.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-claus-spreckels",
+  "name": "Claus Spreckels wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.69833,
+  "lat": 37.88826,
+  "precision": "approximate",
+  "locationBasis": "GNIS 253699 Duxbury Reef",
+  "from": 1888,
+  "to": 1888,
+  "dateBasis": "January 22, 1888",
+  "quotes": [
+   {
+    "text": "Claus Spreckels was wrecked on Duxbury Reef on January 22, 1888, when bound for San Francisco with a sugar cargo valued at $40,000.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-hanalei",
+  "name": "Hanalei wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.69833,
+  "lat": 37.88826,
+  "precision": "approximate",
+  "locationBasis": "GNIS 253699 Duxbury Reef; source: opposite the Bolinas Marconi station",
+  "from": 1914,
+  "to": 1914,
+  "dateBasis": "November 23, 1914",
+  "quotes": [
+   {
+    "text": "The schooner ran aground on Duxbury Reef opposite the Marconi Wireless Station in Bolinas around noon on Monday, November 23. Thick fog obscured the water, and the steamer struck the rocks without warning",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "23 passengers and crew members died as they struggled to reach the shore.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-esperanza",
+  "name": "Esperanza wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.69833,
+  "lat": 37.88826,
+  "precision": "approximate",
+  "locationBasis": "GNIS 253699 Duxbury Reef",
+  "from": 1892,
+  "to": 1892,
+  "dateBasis": "September 26, 1892",
+  "quotes": [
+   {
+    "text": "Esperanza carried butter and other dairy items from Olema Valley and Bolinas ranches to market in the city.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "On September 26, 1892, Esperanza sailed from Bolinas with five passengers and \"freight,\" presumably butter. Sailing from Bolinas lagoon, she passed the end of Duxbury Reef. The incoming tide caught the tiny vessel and she was \"carried against the reef.\"",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-polaris",
+  "name": "Polaris wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.72722,
+  "lat": 37.90354,
+  "precision": "approximate",
+  "locationBasis": "GNIS 219606 Bolinas Point",
+  "from": 1914,
+  "to": 1914,
+  "dateBasis": "Friday, January 16, 1914",
+  "quotes": [
+   {
+    "text": "drifted north with the storm before crashing onto the rocks of Duxbury Reef at Bolinas Point.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-r-d-inman",
+  "name": "R. D. Inman",
+  "altNames": [
+   "R. P. Inman"
+  ],
+  "kind": "shipwreck",
+  "lon": -122.72722,
+  "lat": 37.90354,
+  "precision": "approximate",
+  "locationBasis": "GNIS 219606 Bolinas Point",
+  "from": 1909,
+  "to": 1909,
+  "dateBasis": "March 20, 1909",
+  "quotes": [
+   {
+    "text": "mistook a bonfire on the beach for the signal of another ship in distress.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "R. P. Inman came to rest parallel to the shore, 500 feet from the beach, washing over the reef into a shallow basin and listing heavily to starboard.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-witzemann",
+  "name": "Wm. F. Witzemann",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.72722,
+  "lat": 37.90354,
+  "precision": "area",
+  "locationBasis": "GNIS 219606 Bolinas Point; sources say Duxbury Reef, three miles north of Duxbury Point",
+  "from": 1907,
+  "to": 1907,
+  "dateBasis": "February 6, 1907",
+  "quotes": [
+   {
+    "text": "wrecked three miles north of Duxbury Point on February 6, 1907.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "crashed into the rocks of Duxbury Reef in a thick fog.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-h-c-almy",
+  "name": "H. C. Almy",
+  "altNames": [
+   "Joseph Almy"
+  ],
+  "kind": "shipwreck",
+  "lon": -122.64444,
+  "lat": 37.90049,
+  "precision": "approximate",
+  "locationBasis": "GNIS 235489 Stinson Beach",
+  "from": 1879,
+  "to": 1879,
+  "dateBasis": "March 30, 1879; Munro-Fraser says 1878",
+  "quotes": [
+   {
+    "text": "H. C. Almy sailed from San Francisco on Sunday, March 30, 1879, with a party of \"twelve gentlemen, bound to the Farallons on a pleasure trip.\"",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "In 1878, while in the vicinity of Bolinas bay, a storm overtook her … The men on board were saved, but the schooner was stranded on the beach within a hundred yards of where she had been launched",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-san-domenico",
+  "name": "San Domenico wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.74528,
+  "lat": 37.93021,
+  "precision": "area",
+  "locationBasis": "source: four miles north of Bolinas; GNIS 1946001 Palomarin Beach",
+  "from": 1935,
+  "to": 1935,
+  "dateBasis": "December 27, 1935",
+  "quotes": [
+   {
+    "text": "San Domenico was wrecked four miles north of Bolinas when she ran aground in the heavy fog on the evening of December 27, 1935.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-warrior-queen",
+  "name": "Warrior Queen wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.97584,
+  "lat": 38.07715,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1723226 North Beach; source: five miles north of Point Reyes",
+  "from": 1874,
+  "to": 1874,
+  "dateBasis": "July 19, 1874; Munro-Fraser says August, 1875",
+  "quotes": [
+   {
+    "text": "On July 19, 1874, Warrior Queen was lost when she went ashore in the fog five miles north of Point Reyes on Ten-Mile Beach just below Capt. Peter Claussen's \"E\" Ranch.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "Near the close of a very murky, foggy day in August, 1875, the ship \" Warrior Queen\" came ashore on the beach about three miles north of the point.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-sea-nymph",
+  "name": "Sea Nymph wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.98834,
+  "lat": 38.04993,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1723227 South Beach; source: three miles north of Point Reyes",
+  "from": 1861,
+  "to": 1861,
+  "dateBasis": "May 4, 1861",
+  "quotes": [
+   {
+    "text": "On May 4, 1861, Sea Nymph was bound for San Francisco with 1,778 tons of general merchandise. Sailing through thick fog, the ship was driving along at 10 knots when she struck Ten-Mile Beach three miles north of Point Reyes.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "It is related that at the time the \" Sea Nymph \" went ashore several of the men, including the captain, attempted to land in a small boat, but were capsized in the breakers.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-novick",
+  "name": "Novick wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.97334,
+  "lat": 38.08326,
+  "precision": "area",
+  "locationBasis": "GNIS 253774 Point Reyes Beach",
+  "from": 1863,
+  "to": 1863,
+  "dateBasis": "September 26, 1863; Munro-Fraser says 1864",
+  "quotes": [
+   {
+    "text": "On the morning of September 26, the corvette was off Point Reyes when she ran aground on Ten-Mile Beach.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "on a dark and foggy night in 1864. … The officers stated that their reckoning showed that they were very close to San Francisco bay",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-haddingtonshire",
+  "name": "Haddingtonshire wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.98834,
+  "lat": 38.04993,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1723227 South Beach; source: two and a half miles north of the Point",
+  "from": 1885,
+  "to": 1885,
+  "dateBasis": "August 29, 1885",
+  "quotes": [
+   {
+    "text": "the British ship Haddingtonshire. Captain Mackenzie, had gone ashore three miles above Point Reyes, Marin County, and that 18 lives had been lost",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-rachel",
+  "name": "Rachel wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.98834,
+  "lat": 38.04993,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1723227 South Beach; source: three miles north of Point Reyes light",
+  "from": 1895,
+  "to": 1895,
+  "dateBasis": "June 21, 1895",
+  "quotes": [
+   {
+    "text": "Rachel stranded three miles north of the Point Reyes light when she was sailed ashore in the heavy fog just before dawn.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-samoa",
+  "name": "Samoa wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.98834,
+  "lat": 38.04993,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1723227 South Beach; source: 600 yards south of the life-saving station",
+  "from": 1913,
+  "to": 1913,
+  "dateBasis": "January 28, 1913",
+  "quotes": [
+   {
+    "text": "The wreck of the steamer Samoa on January 28, 1913, provided the surfmen at Point Reyes with their greatest rescue, one that became known as among the most effective breeches buoy rescues in USLSS history.",
+    "source": "Shipwrecks at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_shipwrecks.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nps-shipwrecks"
+   },
+   {
+    "text": "By 8:30 am, they had located the Samoa, despite the dense fog, \"with her bow in for the beach, in the breakers with the sea going over her.\"",
+    "source": "Shipwrecks at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_shipwrecks.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nps-shipwrecks"
+   }
+  ]
+ },
+ {
+  "id": "maritime-erins-star",
+  "name": "Erin's Star",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.98834,
+  "lat": 38.04993,
+  "precision": "area",
+  "locationBasis": "GNIS 1723227 South Beach; sources say three or eight miles north",
+  "from": 1880,
+  "to": 1880,
+  "dateBasis": "September 13, 1880",
+  "quotes": [
+   {
+    "text": "At 4:35 Erin's Star very lightly touched ashore. There was a perfect stillness all about.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "places the location of the wreck only three miles north of the Point, just south of the lifesaving station.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-copper-queen",
+  "name": "Copper Queen wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.97334,
+  "lat": 38.08326,
+  "precision": "area",
+  "locationBasis": "GNIS 253774 Point Reyes Beach",
+  "from": 1903,
+  "to": 1903,
+  "dateBasis": "August 6, 1903",
+  "quotes": [
+   {
+    "text": "She stranded at 1:30 a.m. on August 6, 1903, on Point Reyes Beach, seven miles north of the lifesaving station.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-albert",
+  "name": "Albert wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.97334,
+  "lat": 38.08326,
+  "precision": "area",
+  "locationBasis": "GNIS 253774 Point Reyes Beach",
+  "from": 1919,
+  "to": 1919,
+  "dateBasis": "April 2, 1919",
+  "quotes": [
+   {
+    "text": "was off Point Reyes Beach early on the morning of April 2, when she went aground.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "Her crew of 11 men made it safely ashore with the assistance of the men from the nearby Coast Guard Station, but Capt. H. Ulburg (or H. O. Ulleberg) had broken his leg, was washed overboard, and was lost.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-francois-coppee",
+  "name": "Francois Coppee wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.99446,
+  "lat": 38.22992,
+  "precision": "approximate",
+  "locationBasis": "GNIS 219317 Bird Rock",
+  "from": 1903,
+  "to": 1903,
+  "dateBasis": "November 20, 1903",
+  "quotes": [
+   {
+    "text": "November 20, 1903, she went ashore on Bird Rock at the northern end of the Point Reyes peninsula. The event, with the loss of a dozen lives",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-oxford",
+  "name": "Oxford wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.97196,
+  "lat": 38.23242,
+  "precision": "area",
+  "locationBasis": "GNIS 232507 Sand Point",
+  "from": 1852,
+  "to": 1852,
+  "dateBasis": "July 12, 1852; Munro-Fraser says 1858",
+  "quotes": [
+   {
+    "text": "On July 12, the fog cleared, and Capt. McLane, spotting the promontory of land at Tomales Head, mistook it for the Golden Gate.",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   },
+   {
+    "text": "One morning in 1858 the few people who then lived on Tomales bay were greatly surprised to see a large ship … \" Oxford \" still lies where it lay that early morning over twenty years ago.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-ayacucho",
+  "name": "Ayacucho wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.90556,
+  "lat": 38.02882,
+  "precision": "approximate",
+  "locationBasis": "GNIS 227103 Limantour Spit",
+  "from": 1841,
+  "to": 1841,
+  "dateBasis": "November, 1841",
+  "quotes": [
+   {
+    "text": "there are no reported wrecks until the brig Ayacucho was lost on Limantour Spit in November, 1841.",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   },
+   {
+    "text": "Thus Drakes Bay claimed its second recorded victim",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   }
+  ]
+ },
+ {
+  "id": "maritime-pomo",
+  "name": "Pomo wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.90556,
+  "lat": 38.02882,
+  "precision": "approximate",
+  "locationBasis": "GNIS 227103 Limantour Spit",
+  "from": 1914,
+  "to": 1914,
+  "dateBasis": "January 2, 1914",
+  "quotes": [
+   {
+    "text": "served on the coast in the lumber trade for 10 years before meeting her end in Drakes Bay on January 2, 1914.",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   },
+   {
+    "text": "sailed from Albion on the Mendocino coast with a cargo of rare blue-butt redwood on December 30, 1913.",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   }
+  ]
+ },
+ {
+  "id": "maritime-colonel-baker",
+  "name": "Colonel Baker wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.90556,
+  "lat": 38.02882,
+  "precision": "approximate",
+  "locationBasis": "GNIS 227103 Limantour Spit; source: half mile east of the estero entrance",
+  "from": 1913,
+  "to": 1913,
+  "dateBasis": "November 6, 1913",
+  "quotes": [
+   {
+    "text": "On November 6, 1913, while being towed across the bar into Drakes Estero by the gasoline boat Seven Bells, Colonel Baker went ashore when the tow rope parted approximately 1/2 mile east of the estero entrance.",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   }
+  ]
+ },
+ {
+  "id": "maritime-hartwood",
+  "name": "Hartwood wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.99668,
+  "lat": 37.99604,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1723228 Point Reyes Headlands",
+  "from": 1929,
+  "to": 1929,
+  "dateBasis": "June 27, 1929",
+  "quotes": [
+   {
+    "text": "Passing through the Golden Gate, Hartwood experienced heavy seas, a stiff northeast wind, and a thick fog. Four hours later, around 9 p.m., Hartwood ran aground",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   },
+   {
+    "text": "three men were hauled to safety. The breeches buoy was abandoned after the third came ashore, however, as the increasing swell was cracking the cable like a whip.",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   }
+  ]
+ },
+ {
+  "id": "maritime-richfield",
+  "name": "Richfield wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.9639,
+  "lat": 37.98966,
+  "precision": "approximate",
+  "locationBasis": "GNIS 221003 Chimney Rock",
+  "from": 1930,
+  "to": 1930,
+  "dateBasis": "May 8, 1930",
+  "quotes": [
+   {
+    "text": "Around noon, the Richfield struck a submerged reef about 500 yards off Chimney Rock and began to spill gasoline into the sea.",
+    "source": "Shipwrecks at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_shipwrecks.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nps-shipwrecks"
+   },
+   {
+    "text": "The vessel was lost on May 8, 1930, while enroute to Portland, Oregon, with 25,000 barrels of high-grade gasoline.",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   }
+  ]
+ },
+ {
+  "id": "maritime-munleon",
+  "name": "Munleon wreck",
+  "altNames": [],
+  "kind": "shipwreck",
+  "lon": -122.99668,
+  "lat": 37.99604,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1723228 Point Reyes Headlands",
+  "from": 1931,
+  "to": 1931,
+  "dateBasis": "November 7, 1931",
+  "quotes": [
+   {
+    "text": "crashed head-on into the rocks of the Point Reyes Headlands at full speed",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   }
+  ]
+ },
+ {
+  "id": "maritime-point-reyes-light",
+  "name": "Point Reyes Lighthouse",
+  "altNames": [
+   "Point Reyes Light Station"
+  ],
+  "kind": "lighthouse",
+  "lon": -123.02315,
+  "lat": 37.99562,
+  "precision": "exact",
+  "locationBasis": "OSM way 274178212",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "first shone on December 1, 1870",
+  "quotes": [
+   {
+    "text": "Finally, after many years of tedious political pressure, transport of materials and difficult construction, the Point Reyes Light first shone on December 1, 1870.",
+    "source": "Lighthouse History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nps-lighthouse"
+   },
+   {
+    "text": "The light-house was established in 1870, and is located on the pitch of the western head of Point Reyes",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   },
+   {
+    "text": "Point Reyes also received a steam fog signal in 1871. Providing water for the fog signal became a chronic problem.",
+    "source": "Historic Resource Study: A Civil History of Golden Gate National Recreation Area and Point Reyes National Seashore, Volume II",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/hrs-civil-history-v2.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-toogood-v2"
+   }
+  ]
+ },
+ {
+  "id": "maritime-point-bonita-light",
+  "name": "Point Bonita Lighthouse",
+  "altNames": [
+   "Point Bonito"
+  ],
+  "kind": "lighthouse",
+  "lon": -122.52955,
+  "lat": 37.81559,
+  "precision": "exact",
+  "locationBasis": "OSM way 423023928",
+  "from": 1855,
+  "to": null,
+  "dateBasis": "completed and lit in 1855",
+  "quotes": [
+   {
+    "text": "Authorized in 1853, the Point Bonita Lighthouse was completed and lit in 1855 as one of the first aids to navigation on the West Coast. Its location high on the Marin headlands obscured the light during heavy fogs,",
+    "source": "Historic Resource Study: A Civil History of Golden Gate National Recreation Area and Point Reyes National Seashore, Volume II",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/hrs-civil-history-v2.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-toogood-v2"
+   },
+   {
+    "text": "In 1855 Point Bonita light station acquired the first fog signal on the West Coast; a twenty-four pounder cannon from the Benicia Arsenal",
+    "source": "Historic Resource Study: A Civil History of Golden Gate National Recreation Area and Point Reyes National Seashore, Volume II",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/hrs-civil-history-v2.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-toogood-v2"
+   },
+   {
+    "text": "The siren at this place is the only one on the Pacific coast, all the other fog signals being simply gigantic steam whistles.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-lime-point-light",
+  "name": "Lime Point Lighthouse",
+  "altNames": [],
+  "kind": "lighthouse",
+  "lon": -122.47834,
+  "lat": 37.82548,
+  "precision": "exact",
+  "locationBasis": "OSM node 1243877573",
+  "from": 1883,
+  "to": null,
+  "dateBasis": "built in 1883",
+  "quotes": [
+   {
+    "text": "The brick structure for the Lime Point Lighthouse was built in 1883 as a fog-bell signaling station.",
+    "source": "Lime Point Light",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lime_Point_Light",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "maritime-wiki-lime-point"
+   },
+   {
+    "text": "On June 3, 1960, the cargo ship India Bear rammed the lighthouse station in heavy fog.",
+    "source": "Lime Point Light",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lime_Point_Light",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "maritime-wiki-lime-point"
+   }
+  ]
+ },
+ {
+  "id": "maritime-point-reyes-life-saving",
+  "name": "Point Reyes Life-Saving Station",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.98834,
+  "lat": 38.04993,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1723227 South Beach; source: Ten Mile Beach, windward of the point",
+  "from": 1889,
+  "to": 1927,
+  "dateBasis": "built 1889, relocated to Drakes Bay 1927",
+  "quotes": [
+   {
+    "text": "the Point Reyes Life-Saving Station was built the following year on August 20, 1889.",
+    "source": "Cultural Landscape Inventory: United States Coast Guard Point Reyes Lifeboat Station Historic District",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/cli-uscg-lifeboat-station-hd.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-cli-lifeboat"
+   },
+   {
+    "text": "The surfmen patrolled the beaches of Point Reyes with an ever-vigilant eye, looking for shipwrecks and their desperate crews.",
+    "source": "Lifeboat Station History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lifeboatstation.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nps-lifeboat"
+   }
+  ]
+ },
+ {
+  "id": "maritime-point-reyes-lifeboat",
+  "name": "Point Reyes Lifeboat Station",
+  "altNames": [
+   "Drakes Bay"
+  ],
+  "kind": "landing",
+  "lon": -122.97785,
+  "lat": 37.99483,
+  "precision": "exact",
+  "locationBasis": "OSM way 305495660",
+  "from": 1927,
+  "to": 1968,
+  "dateBasis": "built in 1927; decommissioned December 16, 1968",
+  "quotes": [
+   {
+    "text": "The Point Reyes Lifeboat Station was built to rescue seamen whose misfortune it was to wreck on the treacherous shores of the Point Reyes peninsula,",
+    "source": "Point Reyes Lifeboat Station, National Register of Historic Places Registration Form",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/nr-point-reyes-lifeboat-station.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nhl-lifeboat"
+   },
+   {
+    "text": "The size and weight of these boats meant that they had to be launched using a pier and a marine railway that descended from the boathouse to the water.",
+    "source": "Lifeboat Station History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lifeboatstation.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nps-lifeboat"
+   },
+   {
+    "text": "On December 16, 1968, the Point Reyes Lifeboat Station was decommissioned and transferred to the National Park Service in 1969.",
+    "source": "Lifeboat Station History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lifeboatstation.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nps-lifeboat"
+   }
+  ]
+ },
+ {
+  "id": "maritime-point-bonita-life-saving",
+  "name": "Point Bonita Life-Saving Station",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.51776,
+  "lat": 37.82216,
+  "precision": "approximate",
+  "locationBasis": "GNIS 219638 Bonita Cove; source: station in the cove",
+  "from": 1899,
+  "to": 1946,
+  "dateBasis": "built in 1899; closed in 1946",
+  "quotes": [
+   {
+    "text": "the Point Bonita Lifeboat Station, which was built in 1899 on the north side of the bay entrance … the Point Bonita station closed in 1946",
+    "source": "Cultural Landscape Inventory: United States Coast Guard Fort Point Station Historic District",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/cli-uscg-fort-point-stn.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-cli-fort-point"
+   },
+   {
+    "text": "Only ruins of the wharf, the marine railway, concrete foundations of the boathouse",
+    "source": "Historic Resource Study: A Civil History of Golden Gate National Recreation Area and Point Reyes National Seashore, Volume II",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/hrs-civil-history-v2.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-toogood-v2"
+   },
+   {
+    "text": "the power lifeboat went on her way and soon afterwards spoke the revenue cutter Golden Gate,",
+    "source": "Submerged Cultural Resources Assessment: Golden Gate National Recreation Area, Gulf of the Farallones National Marine Sanctuary and Point Reyes National Seashore",
+    "author": "James P. Delgado and Stephen A. Haller",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00delg",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-delgado-haller"
+   }
+  ]
+ },
+ {
+  "id": "maritime-lairds-landing",
+  "name": "Laird's Landing",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.91251,
+  "lat": 38.15937,
+  "precision": "exact",
+  "locationBasis": "GNIS 1658928",
+  "from": 1862,
+  "to": null,
+  "dateBasis": "1862 Coast Survey shows Laird's Landing",
+  "quotes": [
+   {
+    "text": "U.S. Coast Survey, \"Part of Tamales Bay California 1862\" by David Kerr, Aid U.S. C. S., shows \"Laird's Landing\" and the nearby ranch connected by a wagon road.",
+    "source": "Historic Resource Study: A Civil History of Golden Gate National Recreation Area and Point Reyes National Seashore, Volume I",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/hrs-civil-history-v1.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-toogood-v1"
+   },
+   {
+    "text": "had use of a convenient wharf at Laird's Landing opposite.",
+    "source": "Hamlet: 1844-1988, A History of \"Jensen's Oyster Beds\"",
+    "author": "Dewey Livingston",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/hrs-hamlet.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "maritime-livingston-hamlet"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "maritime-white-gulch-wharf",
+  "name": "White Gulch wharf",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.9487,
+  "lat": 38.1944,
+  "precision": "approximate",
+  "locationBasis": "GNIS 237641 White Gulch",
+  "from": 1878,
+  "to": null,
+  "dateBasis": "Marin County Journal, 1878",
+  "quotes": [
+   {
+    "text": "In 1919 a map of the ranch showed a road running from Upper Pierce ranch down to White Gulch, and a wharf constructed into the water from the gulch's southwest shore.",
+    "source": "Historic Resource Study: A Civil History of Golden Gate National Recreation Area and Point Reyes National Seashore, Volume I",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/hrs-civil-history-v1.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-toogood-v1"
+   },
+   {
+    "text": "The Pierce ranch across Tomales Bay shipped dairy products",
+    "source": "Hamlet: 1844-1988, A History of \"Jensen's Oyster Beds\"",
+    "author": "Dewey Livingston",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/hrs-hamlet.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "maritime-livingston-hamlet"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "maritime-hamlet-wharf",
+  "name": "Hamlet wharf",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.92557,
+  "lat": 38.2077,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1658702 Hamlet",
+  "from": 1875,
+  "to": 1906,
+  "dateBasis": "constructing a wharf, 1874-75; destroyed by the 1906 earthquake",
+  "quotes": [
+   {
+    "text": "Dutton built a wharf and station buildings",
+    "source": "Hamlet: 1844-1988, A History of \"Jensen's Oyster Beds\"",
+    "author": "Dewey Livingston",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/hrs-hamlet.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "maritime-livingston-hamlet"
+   }
+  ]
+ },
+ {
+  "id": "maritime-prestons-point-landing",
+  "name": "Preston's Landing",
+  "altNames": [
+   "Preston Point"
+  ],
+  "kind": "landing",
+  "lon": -122.93501,
+  "lat": 38.21242,
+  "precision": "approximate",
+  "locationBasis": "GNIS 231044 Preston Point",
+  "from": 1862,
+  "to": null,
+  "dateBasis": "described 1862",
+  "quotes": [
+   {
+    "text": "\"a good wharf with eleven feet of water alongside",
+    "source": "Hamlet: 1844-1988, A History of \"Jensen's Oyster Beds\"",
+    "author": "Dewey Livingston",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/hrs-hamlet.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "maritime-livingston-hamlet"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "maritime-ocean-roar-wharf",
+  "name": "Ocean Roar wharf",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.92501,
+  "lat": 38.21604,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1659281 Ocean Roar",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "in 1870 his syndicate built a wharf",
+  "quotes": [
+   {
+    "text": "in 1870 his syndicate built a 350 foot wharf",
+    "source": "Hamlet: 1844-1988, A History of \"Jensen's Oyster Beds\"",
+    "author": "Dewey Livingston",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/hrs-hamlet.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "maritime-livingston-hamlet"
+   }
+  ]
+ },
+ {
+  "id": "maritime-marshalls-wharf",
+  "name": "Marshall's wharf",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.89418,
+  "lat": 38.16048,
+  "precision": "approximate",
+  "locationBasis": "GNIS 228136 Marshall",
+  "from": 1868,
+  "to": null,
+  "dateBasis": "road to the wharf established November 5, 1868",
+  "quotes": [
+   {
+    "text": "A much-needed road to Marshall's warehouse and wharf",
+    "source": "Hamlet: 1844-1988, A History of \"Jensen's Oyster Beds\"",
+    "author": "Dewey Livingston",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/hrs-hamlet.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "maritime-livingston-hamlet"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "maritime-millerton-wharf",
+  "name": "Millerton wharf",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.84556,
+  "lat": 38.10909,
+  "precision": "approximate",
+  "locationBasis": "GNIS 252740 Millerton",
+  "from": 1875,
+  "to": null,
+  "dateBasis": "one of the wharves before 1875",
+  "quotes": [
+   {
+    "text": "James Miller built a wharf here and planned a town",
+    "source": "Hamlet: 1844-1988, A History of \"Jensen's Oyster Beds\"",
+    "author": "Dewey Livingston",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/hrs-hamlet.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "maritime-livingston-hamlet"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "maritime-drakes-bay-landings",
+  "name": "Drakes Bay landings",
+  "altNames": [
+   "Schooner Landing"
+  ],
+  "kind": "landing",
+  "lon": -122.94223,
+  "lat": 38.04743,
+  "precision": "area",
+  "locationBasis": "source: landings in Drakes Estero; GNIS 222588 Drakes Estero",
+  "from": 1874,
+  "to": null,
+  "dateBasis": "in 1874 tenant ranchers still shipped by schooner",
+  "quotes": [
+   {
+    "text": "the accessibility of the Drakes Bay landings to the ranches outweighed the long wagon ride to Point Reyes Station,",
+    "source": "Historic Resource Study: A Civil History of Golden Gate National Recreation Area and Point Reyes National Seashore, Volume I",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/hrs-civil-history-v1.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-toogood-v1"
+   },
+   {
+    "text": "Schooner landings were built in the protected waters of Drakes Estero. These small, shallow draft schooners (Plate 15) could load their goods there, cross the bar of the estero at Limantour Spit, and then sail along the 40 miles to the Golden Gate.",
+    "source": "Submerged Cultural Resources Survey: Point Reyes National Seashore and Point Reyes-Farallon Islands National Marine Sanctuary",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 1984,
+    "page": null,
+    "url": "https://archive.org/details/submergedcultura00murp",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-murphy"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "maritime-lighthouse-landing",
+  "name": "Lighthouse landing",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.9639,
+  "lat": 37.98966,
+  "precision": "area",
+  "locationBasis": "source: landing on Drakes Bay three miles from the light; near GNIS 221003 Chimney Rock",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "light parts landed before December 1, 1870",
+  "quotes": [
+   {
+    "text": "The parts from France and the parts for the cast iron tower were transferred to a second ship, which then sailed to a landing on Drakes Bay. The parts were loaded onto ox-drawn carts and hauled three miles over the headlands to near the tip of Point Reyes,",
+    "source": "Lighthouse History at Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/stories_maritime_lighthouse.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-nps-lighthouse"
+   }
+  ]
+ },
+ {
+  "id": "maritime-booth-fish-wharf",
+  "name": "Booth wharf",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.9639,
+  "lat": 37.98966,
+  "precision": "area",
+  "locationBasis": "source: Drakes Bay; near GNIS 221003 Chimney Rock",
+  "from": 1921,
+  "to": null,
+  "dateBasis": "fishing pier, constructed c. 1921",
+  "quotes": [
+   {
+    "text": "F.E. Booth Company also built a wharf and fish house in Drakes Bay",
+    "source": "Hamlet: 1844-1988, A History of \"Jensen's Oyster Beds\"",
+    "author": "Dewey Livingston",
+    "publisher": "National Park Service",
+    "year": 1989,
+    "page": null,
+    "url": "https://npshistory.com/publications/pore/hrs-hamlet.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "maritime-livingston-hamlet"
+   },
+   {
+    "text": "Lighthouse landing and warehouse, F. E. Booth Company fishing pier, constructed c. 1921",
+    "source": "Historic Resource Study: A Civil History of Golden Gate National Recreation Area and Point Reyes National Seashore, Volume II",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/hrs-civil-history-v2.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-toogood-v2"
+   }
+  ]
+ },
+ {
+  "id": "maritime-bolinas-embarcadero",
+  "name": "Bolinas lightering wharf",
+  "altNames": [
+   "Bolinas embarcadero"
+  ],
+  "kind": "landing",
+  "lon": -122.68111,
+  "lat": 37.91826,
+  "precision": "area",
+  "locationBasis": "GNIS 219605 Bolinas Lagoon; California Historical Landmark site",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The State of California has made a historic landmark of the site of the Bolinas lightering wharf, where thousands of feet of lumber, quantities of cord wood, and tons of agricultural and poultry products were taken out to ocean going ships in lighters for their trip to San Francisco.",
+    "source": "Historic Resource Study: A Civil History of Golden Gate National Recreation Area and Point Reyes National Seashore, Volume II",
+    "author": "Anna Coxe Toogood",
+    "publisher": "National Park Service",
+    "year": 1980,
+    "page": null,
+    "url": "https://npshistory.com/publications/goga/hrs-civil-history-v2.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "maritime-toogood-v2"
+   },
+   {
+    "text": "The transportation of this lumber required from six to eight vessels ranging in carrying capacity from eight thousand to one hundred and twenty thousand feet each.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "maritime-johnson-shipyard",
+  "name": "Johnson brothers shipyard",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.66396,
+  "lat": 37.91348,
+  "precision": "area",
+  "locationBasis": "source: near McKennon, east side of the bay; GNIS 228412 McKinnan Gulch",
+  "from": 1852,
+  "to": null,
+  "dateBasis": "came to this place in 1852",
+  "quotes": [
+   {
+    "text": "they came to this place in 1852, and at once began operations at their business.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   },
+   {
+    "text": "This makes a total of ten vessels, all of which were schooners",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   },
+   {
+    "text": "was near where Mr. H. McKennon now resides, on the east side of the bay.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "maritime-munro-fraser"
+   }
+  ]
+ }
+]

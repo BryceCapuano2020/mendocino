@@ -7,6 +7,7 @@ from shapely.geometry import Point, box, mapping, shape
 from shapely.ops import transform, unary_union
 
 from area import BBOX, HOME, METERS, OUT, RAW, RULES
+from sea import sea
 
 BASE, WORK = RAW / "base", RAW / "land"
 MILE, ACRE, GAP = 1609.344, 4046.86, 15
@@ -20,6 +21,7 @@ AGENCY = {
     "USAF": ("federal", "Air Force"), "NAVY": ("federal", "Navy"), "USMC": ("federal", "Marine Corps"),
     "DOE": ("federal", "Department of Energy"), "LG": ("local", None),
 }
+HOLDERS = {"State": "state", "County": "local", "City": "local", "Special District": "local", "Non Profit": "trust", "Federal": "federal", "Private": "trust"}
 PRIVATE = {"PVT", "UND"}
 FOREST = "USFS"
 
@@ -46,6 +48,11 @@ def developed_sites(rule):
                 yield Point(to_meters(p["lon"], p["lat"]))
 
 
+def plain_name(holder):
+    first, _, rest = holder.removeprefix("United States ").partition(", ")
+    return f"{rest} {first}" if rest.endswith(" of") else first if not rest else holder
+
+
 def by_state(ground):
     for state, g in sorted(grouped("counties", lambda p: p["STATE"]).items()):
         yield state, ground.intersection(g)
@@ -53,7 +60,8 @@ def by_state(ground):
 
 def ownership():
     nothing = shapely.Polygon()
-    country = unary_union(list(grouped("counties", lambda p: p["STATE"]).values()))
+    water = transform(to_meters, sea())
+    country = unary_union(list(grouped("counties", lambda p: p["STATE"]).values())).difference(water)
     forest = grouped("usfs_ownership", lambda p: (p["ownerclassification"] == "USDA FOREST SERVICE", p["forestname"]))
     survey = grouped("blm_sma", lambda p: p["ADMIN_AGENCY_CODE"])
     covered = unary_union(list(survey.values()))
@@ -63,17 +71,32 @@ def ownership():
     all_forest, second_opinion = unary_union(list(owned.values())), survey.get(FOREST, nothing)
     land = [("nfs", name, g.intersection(second_opinion)) for name, g in owned.items()]
     land.append(("check", None, all_forest.symmetric_difference(second_opinion)))
-    taken = unary_union([all_forest, second_opinion])
+    taken, later = unary_union([all_forest, second_opinion]), []
     for code in [*AGENCY, *sorted(set(survey) - set(AGENCY) - PRIVATE - {FOREST})]:
         if code in survey:
             kind, name = AGENCY.get(code, ("check", None))
-            land.append((kind, name, survey[code].difference(taken)))
+            mine = survey[code].difference(taken)
+            if code == "NPS":
+                for unit, g in sorted(grouped("nps_boundary", lambda p: p["UNIT_NAME"]).items(), key=lambda i: i[1].area):
+                    land.append((kind, unit, mine.intersection(g)))
+                    mine = mine.difference(g)
+            if code not in ("ST", "LG"):
+                land.append((kind, name, mine))
+            else:
+                later.append((kind, name, mine))
+                continue
             taken = unary_union([taken, survey[code]])
+    for (level, holder), g in sorted(grouped("holdings", lambda p: (p["AGNCY_LEV"], p["AGNCY_NAME"])).items()):
+        land.append(("nps" if holder == "United States National Park Service" else HOLDERS.get(level, "check"), plain_name(holder), g.difference(taken)))
+        taken = unary_union([taken, g])
+    for kind, name, mine in later:
+        land.append((kind, name, mine.difference(taken)))
+        taken = unary_union([taken, mine])
     private = unary_union([survey[code] for code in PRIVATE if code in survey]).difference(taken)
     land.append(("private", None, private))
     gaps = country.difference(unary_union([taken, private]))
     land.append(("check", None, gaps.buffer(-GAP).buffer(GAP).intersection(gaps)))
-    return owned, [entry for entry in land if entry[2].area > ACRE]
+    return owned, [(kind, name, g.difference(water)) for kind, name, g in land if g.difference(water).area > ACRE]
 
 
 def main():

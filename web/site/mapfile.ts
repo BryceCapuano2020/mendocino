@@ -14,6 +14,8 @@ export type MapFile = {
   forests: string[];
   rules: string[];
   fires: "calfire" | "nifc";
+  holdings?: "cpad";
+  hide?: string[];
   peakFeet?: number[];
   layers: string[];
   subjects: Subject[];
@@ -24,7 +26,7 @@ export const LAYER_TILES: Record<string, string[]> = {
   base: ["base"], fires: ["fires"], land: ["land"], burn: [], contours: ["contours"], relief: ["relief"], dem: ["dem"], forest: ["forest"], oldmaps: [],
 };
 const RESERVED = new Set(["assets", "data", "tiles", "glyphs", "home", "main", "index"]);
-const FIELDS = new Set(["title", "published", "area", "firstYear", "forests", "rules", "fires", "peakFeet", "layers", "subjects", "credits"]);
+const FIELDS = new Set(["title", "published", "area", "firstYear", "forests", "rules", "fires", "holdings", "hide", "peakFeet", "layers", "subjects", "credits"]);
 const KINDS = new Set(LAND.map((l) => l.id));
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const words = (text: string) => (text.match(/[A-Za-z][A-Za-z'’]+/g) ?? []).length;
@@ -56,6 +58,7 @@ export function mapFileErrors(id: string, file: MapFile): string[] {
   need(texts(file.forests), "forests is a list of names");
   need(texts(file.rules), "rules is a list of files in rules/");
   need(["calfire", "nifc"].includes(file.fires), "fires is calfire or nifc");
+  need(file.holdings === undefined || file.holdings === "cpad", "holdings is cpad, for California");
   need(file.peakFeet === undefined || file.peakFeet.length === 4 && file.peakFeet.every((ft, i, all) => i === 0 || ft < all[i - 1]), "peakFeet is four falling heights");
   need(texts(file.layers) && file.layers.includes("base"), "layers needs base");
   for (const layer of texts(file.layers) ? file.layers : []) need(layer in LAYER_TILES, `unknown layer ${layer}`);

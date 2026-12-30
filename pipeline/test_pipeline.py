@@ -14,6 +14,7 @@ from shapely.geometry import LineString, box, mapping
 import build
 from firedata import distinct, nifc
 from geo import Corridor
+from sea import sea_from
 from match import Index, split
 
 
@@ -30,6 +31,14 @@ class Areas(unittest.TestCase):
         square, inside, far = (mapping(box(*b)) for b in ((0, 0, 2, 2), (0, 0, 1, 1), (9, 9, 10, 10)))
         kept = list(distinct([(fire("BLACK", 10), inside), (fire("BLACK", 40), square), (fire("BLACK", 5), far), (fire(None, 3), inside), (fire(None, 3), inside)]))
         self.assertEqual([f["acres"] for f, _ in kept], [40, 5, 3, 3])
+
+    def test_the_sea_lies_to_the_right_of_the_coastline(self):
+        area = box(0, 0, 10, 10)
+        coast = LineString([(4, 12), (4, -2)])
+        island = LineString([(1, 5), (2, 5), (2, 6), (1, 6), (1, 5)])
+        self.assertAlmostEqual(sea_from([coast], area).area, 40)
+        self.assertAlmostEqual(sea_from([coast, island], area).area, 39)
+        self.assertEqual(sea_from([], area).area, 0)
 
     def test_a_missing_name_or_year_stays_missing(self):
         read = nifc({"INCIDENT": "Unknown", "FIRE_YEAR_INT": 0, "GIS_ACRES": None})

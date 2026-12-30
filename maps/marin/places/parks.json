@@ -1,0 +1,1208 @@
+[
+ {
+  "id": "parks-muir-woods",
+  "name": "Muir Woods",
+  "altNames": [
+   "Muir Woods National Monument",
+   "Redwood Canyon"
+  ],
+  "kind": "memorial",
+  "lon": -122.58022,
+  "lat": 37.89639,
+  "precision": "exact",
+  "locationBasis": "OSM relation 6229828",
+  "from": 1908,
+  "to": null,
+  "dateBasis": "January 9, 1908",
+  "quotes": [
+   {
+    "text": "WHEREAS, William Kent and his wife, Elizabeth Thatcher Kent, of the City of Chicago",
+    "source": "Proclamation, January 9, 1908, Muir Woods National Monument",
+    "author": null,
+    "publisher": "U.S. Government Printing Office",
+    "year": 1908,
+    "page": 2174,
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-35/pdf/STATUTE-35-Pg2174.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-proc"
+   },
+   {
+    "text": "This is the best tree-lover's monument that could be found in all the forests in the world. You have done me great honor and I am proud of it.",
+    "source": "Parks for the People - Marin County Stories",
+    "author": "John Muir",
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/parks-for-the-people-marin-county-story-panel.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-goga-parkspeople"
+   },
+   {
+    "text": "To quickly prevent the reservoir construction from moving forward, William Kent donated 298 acres to the government.",
+    "source": "Parks for the People - Marin County Stories",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/parks-for-the-people-marin-county-story-panel.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-goga-parkspeople"
+   },
+   {
+    "text": "Muir Woods becomes the 7th National Monument, and the first created from land donated by a private individual. William Kent requested that it be named for conservationist John Muir.",
+    "source": "Timeline of Muir Woods",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/muwo/learn/historyculture/historyofmuirwoods.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-muwo-history"
+   }
+  ]
+ },
+ {
+  "id": "parks-cathedral-grove",
+  "name": "Cathedral Grove",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -122.57555,
+  "lat": 37.8991,
+  "precision": "exact",
+  "locationBasis": "GNIS 1800647",
+  "from": 1945,
+  "to": null,
+  "dateBasis": "May 19, 1945",
+  "quotes": [
+   {
+    "text": "\"Here in this grove of enduring redwoods, preserved for posterity, members of the United Nations Conference on International Organization met on May 19, 1945, to honor the memory of Franklin Delano Roosevelt, thirty-first President of the United States, chief architect of the United Nations, and apostle of lasting peace for all mankind.\"",
+    "source": "The United Nations Memorial Service at Muir Woods",
+    "author": "Memorial plaque in Cathedral Grove",
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/articles/the-united-nations-memorial-service-at-muir-woods.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-muwo-un"
+   },
+   {
+    "text": "On May 19, 1945, over five hundred UNCIO delegates representing 46 different nations, took time off from the peace conference and traveled to Muir Woods to remember and honor the recently deceased President Franklin Delano Roosevelt.",
+    "source": "The United Nations Memorial Service at Muir Woods",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/articles/the-united-nations-memorial-service-at-muir-woods.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-muwo-un"
+   }
+  ]
+ },
+ {
+  "id": "parks-kent-memorial",
+  "name": "Kent Memorial",
+  "altNames": [
+   "Kent Tree"
+  ],
+  "kind": "memorial",
+  "lon": -122.57832,
+  "lat": 37.90049,
+  "precision": "approximate",
+  "locationBasis": "GNIS 223455, Fern Creek",
+  "from": 1928,
+  "to": null,
+  "dateBasis": "December 1928",
+  "quotes": [
+   {
+    "text": "December 1928: The Kent Memorial is erected at the Kent Tree in Fern Canyon, along present-day Fern Creek.",
+    "source": "Timeline of Muir Woods",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/muwo/learn/historyculture/historyofmuirwoods.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-muwo-history"
+   },
+   {
+    "text": "WILLIAM KENT WHO GAVE THESE WOODS AND OTHER NATURAL BEAUTY SITES TO PERPETUATE THEM FOR PEOPLE WHO LOVE THE OUT-OF-DOORS",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "Tamalpais Conservation Club",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "public-domain",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-pinchot-memorial",
+  "name": "Pinchot Memorial",
+  "altNames": [],
+  "kind": "memorial",
+  "lon": -122.57413,
+  "lat": 37.89375,
+  "precision": "approximate",
+  "locationBasis": "OSM node 981394462, Founders Grove",
+  "from": 1910,
+  "to": null,
+  "dateBasis": "May 1, 1910",
+  "quotes": [
+   {
+    "text": "May 1, 1910: A commemorative plaque is placed and a redwood tree is dedicated to Gifford Pinchot, Head of the U.S. Forest Service and one of the people instrumental in the founding of Muir Woods National Monument. Pinchot is not present for the dedication ceremony. The plaque can be found at Founder’s Grove.",
+    "source": "Timeline of Muir Woods",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/muwo/learn/historyculture/historyofmuirwoods.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-muwo-history"
+   },
+   {
+    "text": "The club selected a large redwood near the Emerson tree",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-emerson-memorial",
+  "name": "Emerson memorial",
+  "altNames": [
+   "Emerson tree"
+  ],
+  "kind": "memorial",
+  "lon": -122.57413,
+  "lat": 37.89375,
+  "precision": "approximate",
+  "locationBasis": "OSM node 981394462, Founders Grove; source: Pinchot's redwood near the Emerson tree",
+  "from": 1903,
+  "to": null,
+  "dateBasis": "in 1903",
+  "quotes": [
+   {
+    "text": "the Emerson tree near the south entrance and memorialized in 1903",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-mount-tamalpais-state-park",
+  "name": "Mount Tamalpais State Park",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.60374,
+  "lat": 37.90374,
+  "precision": "area",
+  "locationBasis": "OSM way 435403853, Pantoll Ranger Station",
+  "from": 1930,
+  "to": null,
+  "dateBasis": "established in 1930",
+  "quotes": [
+   {
+    "text": "donated 200 acres of land in Steep Ravine to help create Mount Tamalpais",
+    "source": "Mount Tamalpais State Park",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": 2016,
+    "page": null,
+    "url": "https://demo2.parks.ca.gov/pages/471/files/MountTamalpaisSPFinalWebLayout110816.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "parks-smp-steep"
+   },
+   {
+    "text": "Mount Tamalpais State Park, established in 1930.",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-tamalpais-conservation-club",
+  "name": "Tamalpais Conservation Club",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.59381,
+  "lat": 37.91665,
+  "precision": "approximate",
+  "locationBasis": "GNIS 237510, West Point, early headquarters",
+  "from": 1912,
+  "to": null,
+  "dateBasis": "founded in 1912",
+  "quotes": [
+   {
+    "text": "With its first meeting sponsored by William Kent and held at Kentfield",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   },
+   {
+    "text": "The oldest of these citizen groups is the Tamalpais Conservation Club, organized in 1912.",
+    "source": "Mount Tamalpais State Park",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": 2016,
+    "page": null,
+    "url": "https://demo2.parks.ca.gov/pages/471/files/MountTamalpaisSPFinalWebLayout110816.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "parks-smp-steep"
+   }
+  ]
+ },
+ {
+  "id": "parks-mountain-theater",
+  "name": "Mountain Theater",
+  "altNames": [
+   "Cushing Memorial Amphitheatre"
+  ],
+  "kind": "landmark",
+  "lon": -122.6087,
+  "lat": 37.9123,
+  "precision": "exact",
+  "locationBasis": "National Register form coordinates",
+  "from": 1913,
+  "to": null,
+  "dateBasis": "May 4, 1913",
+  "quotes": [
+   {
+    "text": "estimated 1,200 hikers climbed the mountain to view the first Mountain Play",
+    "source": "Mount Tamalpais Mountain Theater, National Register of Historic Places Registration Form",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2015,
+    "page": null,
+    "url": "https://npgallery.nps.gov/GetAsset/b6821c34-21e6-4a4c-a879-c5176abcb104/",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-nr-theater"
+   },
+   {
+    "text": "in 1933, the Civilian Conservation Corps began construction of a 4,000-seat stone amphitheater",
+    "source": "Cushing Memorial Amphitheatre",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Cushing_Memorial_Amphitheatre",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "parks-wiki-mountain-theatre"
+   },
+   {
+    "text": "The stone seating accommodates 4,000 people",
+    "source": "Mount Tamalpais State Park CCC Features",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": null,
+    "page": null,
+    "url": "https://parks.ca.gov/?page_id=24889",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "parks-smp-ccc"
+   }
+  ]
+ },
+ {
+  "id": "parks-camp-alice-eastwood",
+  "name": "Camp Alice Eastwood",
+  "altNames": [
+   "Muir Woods Camp",
+   "Mount Tamalpais Camp"
+  ],
+  "kind": "ccc-camp",
+  "lon": -122.58096,
+  "lat": 37.90426,
+  "precision": "exact",
+  "locationBasis": "OSM way 1094031221, Alice Eastwood Group Campground",
+  "from": 1933,
+  "to": 1941,
+  "dateBasis": "October 1933; CCC last project May 1941",
+  "quotes": [
+   {
+    "text": "October 1933: Often called the \"busiest month\" in the history of Muir Woods, this month saw the arrival of the Civilian Conservation Corps, or the CCC, to the park. Up to 200 men were stationed at this new camp, initially called Muir Woods Camp NM-3",
+    "source": "Timeline of Muir Woods",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/muwo/learn/historyculture/historyofmuirwoods.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-muwo-history"
+   },
+   {
+    "text": "build Mount Tamalpais Camp in April 1934 on the site of Camp Alice Eastwood",
+    "source": "Mount Tamalpais Mountain Theater, National Register of Historic Places Registration Form",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2015,
+    "page": null,
+    "url": "https://npgallery.nps.gov/GetAsset/b6821c34-21e6-4a4c-a879-c5176abcb104/",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-nr-theater"
+   }
+  ]
+ },
+ {
+  "id": "parks-camp-alpine-lake",
+  "name": "Camp Alpine Lake",
+  "altNames": [],
+  "kind": "ccc-camp",
+  "lon": -122.63622,
+  "lat": 37.93471,
+  "precision": "area",
+  "locationBasis": "OSM way 25448520, Alpine Lake",
+  "from": 1935,
+  "to": null,
+  "dateBasis": "In 1935",
+  "quotes": [
+   {
+    "text": "a second camp was established at Alpine Lake on the water district lands",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-dipsea-race",
+  "name": "Dipsea Race",
+  "altNames": [
+   "Dipsea Trail"
+  ],
+  "kind": "trail",
+  "lon": -122.54782,
+  "lat": 37.90609,
+  "precision": "exact",
+  "locationBasis": "OSM way 629196670, Mill Valley Depot, race start",
+  "from": 1905,
+  "to": null,
+  "dateBasis": "November 19, 1905",
+  "quotes": [
+   {
+    "text": "On November 19, 1905, the first Dipsea Race was held by members of the San Francisco Olympic Club. It took place on a 7.4-mile course, with 110 runners racing from the Mill Valley train depot to the then-new Dipsea Inn",
+    "source": "Dipsea Race",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Dipsea_Race",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "parks-wiki-dipsea"
+   },
+   {
+    "text": "the site of the finish line for the Dipsea race",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-west-point-inn",
+  "name": "West Point Inn",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.59386,
+  "lat": 37.91666,
+  "precision": "exact",
+  "locationBasis": "OSM way 112075691",
+  "from": 1904,
+  "to": null,
+  "dateBasis": "built in 1904",
+  "quotes": [
+   {
+    "text": "established its headquarters at the West Point Inn, owned by the mountain railway.",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-tourist-club",
+  "name": "Tourist Club",
+  "altNames": [
+   "German Club"
+  ],
+  "kind": "resort",
+  "lon": -122.56995,
+  "lat": 37.8984,
+  "precision": "exact",
+  "locationBasis": "OSM way 237171361",
+  "from": 1912,
+  "to": null,
+  "dateBasis": "built its clubhouse in 1912",
+  "quotes": [
+   {
+    "text": "built its clubhouse … on Throckmorton Ridge overlooking Muir Woods in 1912",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-california-alpine-club",
+  "name": "California Alpine Club",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.57467,
+  "lat": 37.9073,
+  "precision": "exact",
+  "locationBasis": "OSM way 899659929",
+  "from": 1925,
+  "to": null,
+  "dateBasis": "in 1925, the California Alpine Club built their clubhouse",
+  "quotes": [
+   {
+    "text": "in 1925, the California Alpine Club built their clubhouse a short distance",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-mountain-home-inn",
+  "name": "Mountain Home Inn",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.57678,
+  "lat": 37.91008,
+  "precision": "exact",
+  "locationBasis": "OSM way 479510668",
+  "from": 1912,
+  "to": null,
+  "dateBasis": "opened 1912",
+  "quotes": [
+   {
+    "text": "the Mountain Home Inn, opened on Throckmorton Ridge … in 1912 by a Swiss couple",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-steep-ravine-park",
+  "name": "Steep Ravine",
+  "altNames": [],
+  "kind": "botanical",
+  "lon": -122.62869,
+  "lat": 37.88527,
+  "precision": "area",
+  "locationBasis": "GNIS 235432",
+  "from": 1928,
+  "to": null,
+  "dateBasis": "March 1928",
+  "quotes": [
+   {
+    "text": "in March 1928 … he gave Steep Ravine to the state of California",
+    "source": "Historic Resource Study for Muir Woods National Monument",
+    "author": "John Auwaerter, John F. Sears",
+    "publisher": "National Park Service",
+    "year": 2006,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/upload/MuirWoodsHistoricResourceStudy2006.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-muwo-hrs2"
+   }
+  ]
+ },
+ {
+  "id": "parks-steep-ravine-cabins",
+  "name": "Steep Ravine cabins",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.62648,
+  "lat": 37.88249,
+  "precision": "exact",
+  "locationBasis": "OSM way 721942617",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "In 1930 William Kent Jr. razed their shacks and built 13 rustic cabins",
+    "source": "Steep Ravine",
+    "author": null,
+    "publisher": "Stinson Beach Historical Society",
+    "year": null,
+    "page": null,
+    "url": "https://stinsonbeachhistoricalsociety.org/ve/vex53/index.htm",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "parks-sbhs-steep"
+   },
+   {
+    "text": "has seven primitive sites and nine rustic cabins.",
+    "source": "Mount Tamalpais State Park",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": 2016,
+    "page": null,
+    "url": "https://demo2.parks.ca.gov/pages/471/files/MountTamalpaisSPFinalWebLayout110816.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "parks-smp-steep"
+   }
+  ]
+ },
+ {
+  "id": "parks-samuel-p-taylor",
+  "name": "Samuel P. Taylor State Park",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.73023,
+  "lat": 38.01908,
+  "precision": "exact",
+  "locationBasis": "OSM node 368166647, park office",
+  "from": 1945,
+  "to": null,
+  "dateBasis": "in 1945",
+  "quotes": [
+   {
+    "text": "The mill burned down in 1916, and in 1945 the State of California took possession of the property for non-payment of taxes.",
+    "source": "Samuel P. Taylor State Park",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Samuel_P._Taylor_State_Park",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "parks-wiki-spt"
+   },
+   {
+    "text": "1980 March 5 - Public Law 96-199 added lands in Marin County to GGNRA by extending park boundaries eight miles north to include Samuel P. Taylor State Park",
+    "source": "Golden Gate National Recreation Area Agency Timeline",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/agency-timeline.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-goga-timeline"
+   }
+  ]
+ },
+ {
+  "id": "parks-tomales-bay-state-park",
+  "name": "Tomales Bay State Park",
+  "altNames": [],
+  "kind": "botanical",
+  "lon": -122.89334,
+  "lat": 38.1327,
+  "precision": "area",
+  "locationBasis": "GNIS 225101, Hearts Desire",
+  "from": 1952,
+  "to": null,
+  "dateBasis": "In 1952, formally dedicated",
+  "quotes": [
+   {
+    "text": "In 1952, Tomales Bay State Park was formally dedicated and opened to the public.",
+    "source": "Tomales Bay State Park",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": null,
+    "page": null,
+    "url": "https://www.parks.ca.gov/?page_id=470",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "parks-smp-tomales"
+   },
+   {
+    "text": "these parcels became part of Tomales Bay State Park, dedicated in 1951",
+    "source": "Managing a Land in Motion: An Administrative History of Point Reyes National Seashore",
+    "author": "Paul Sadin",
+    "publisher": "Historical Research Associates",
+    "year": 2007,
+    "page": null,
+    "url": "https://www.npshistory.com/publications/pore/adhi.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-pore-admin"
+   }
+  ]
+ },
+ {
+  "id": "parks-point-reyes-seashore",
+  "name": "Point Reyes National Seashore",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.80034,
+  "lat": 38.04112,
+  "precision": "area",
+  "locationBasis": "OSM way 92374840, Bear Valley Visitor Center",
+  "from": 1962,
+  "to": null,
+  "dateBasis": "September 13, 1962",
+  "quotes": [
+   {
+    "text": "save and preserve, for purposes of public recreation, benefit, and inspiration, a portion of the diminishing seashore of the United States that remains undeveloped",
+    "source": "Public Law 87-657",
+    "author": null,
+    "publisher": "U.S. Government Printing Office",
+    "year": 1962,
+    "page": null,
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg538.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-pl1962-p538-image"
+   },
+   {
+    "text": "Clem Miller, a U.S. Congressman from Marin County, wrote and introduced the bill for the establishment of Point Reyes National Seashore in 1962",
+    "source": "Point Reyes National Seashore",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Point_Reyes_National_Seashore",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "parks-wiki-pore"
+   },
+   {
+    "text": "community groups worked tirelessly to secure the appropriations needed to complete the seashore",
+    "source": "Managing a Land in Motion: An Administrative History of Point Reyes National Seashore",
+    "author": "Paul Sadin",
+    "publisher": "Historical Research Associates",
+    "year": 2007,
+    "page": null,
+    "url": "https://www.npshistory.com/publications/pore/adhi.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-pore-admin"
+   }
+  ]
+ },
+ {
+  "id": "parks-drakes-beach-estates",
+  "name": "Drakes Beach Estates",
+  "altNames": [
+   "Drakes Bay Estates"
+  ],
+  "kind": "settlement",
+  "lon": -122.91149,
+  "lat": 38.03447,
+  "precision": "area",
+  "locationBasis": "GNIS 223255, Estero De Limantour",
+  "from": 1960,
+  "to": null,
+  "dateBasis": "began subdividing land in 1960",
+  "quotes": [
+   {
+    "text": "Drakes Beach Estates … began subdividing land in 1960 along Drakes Bay and Limantour Estero",
+    "source": "Managing a Land in Motion: An Administrative History of Point Reyes National Seashore",
+    "author": "Paul Sadin",
+    "publisher": "Historical Research Associates",
+    "year": 2007,
+    "page": null,
+    "url": "https://www.npshistory.com/publications/pore/adhi.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-pore-admin"
+   }
+  ]
+ },
+ {
+  "id": "parks-limantour-spit",
+  "name": "Limantour Spit",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.90556,
+  "lat": 38.02882,
+  "precision": "area",
+  "locationBasis": "GNIS 227103",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The most expansive, expensive, and controversial piece of the Limantour development involved a plan",
+    "source": "Managing a Land in Motion: An Administrative History of Point Reyes National Seashore",
+    "author": "Paul Sadin",
+    "publisher": "Historical Research Associates",
+    "year": 2007,
+    "page": null,
+    "url": "https://www.npshistory.com/publications/pore/adhi.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-pore-admin"
+   }
+  ]
+ },
+ {
+  "id": "parks-phillip-burton-wilderness",
+  "name": "Phillip Burton Wilderness",
+  "altNames": [
+   "Point Reyes Wilderness"
+  ],
+  "kind": "wilderness",
+  "lon": -122.86743,
+  "lat": 38.08573,
+  "precision": "area",
+  "locationBasis": "OSM relation 6229747",
+  "from": 1976,
+  "to": null,
+  "dateBasis": "October 18, 1976",
+  "quotes": [
+   {
+    "text": "On October 18, 1976 … which designated a 25,370-acre wilderness area",
+    "source": "Managing a Land in Motion: An Administrative History of Point Reyes National Seashore",
+    "author": "Paul Sadin",
+    "publisher": "Historical Research Associates",
+    "year": 2007,
+    "page": null,
+    "url": "https://www.npshistory.com/publications/pore/adhi.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-pore-admin"
+   }
+  ]
+ },
+ {
+  "id": "parks-drakes-estero",
+  "name": "Drakes Estero",
+  "altNames": [
+   "Drakes Bay Oyster"
+  ],
+  "kind": "conflict",
+  "lon": -122.94223,
+  "lat": 38.04743,
+  "precision": "area",
+  "locationBasis": "GNIS 222588",
+  "from": 2012,
+  "to": 2012,
+  "dateBasis": "November 2012",
+  "quotes": [
+   {
+    "text": "I have directed the National Park Service to allow the permit for the Drakes Bay Oyster Company to expire at the end of its current term and to return the Drakes Estero to the state of wilderness that Congress designated for it in 1976.",
+    "source": "Secretary Salazar Issues Decision on Point Reyes National Seashore Permit",
+    "author": "Ken Salazar",
+    "publisher": "U.S. Department of the Interior",
+    "year": 2012,
+    "page": null,
+    "url": "https://www.doi.gov/news/pressreleases/secretary-salazar-issues-decision-on-point-reyes-national-seashore-permit",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-doi-salazar"
+   },
+   {
+    "text": "In 1972, the National Park Service purchased the land that housed the oyster operation and the owner reserved a 40-year right to continue its activities through November 30, 2012.",
+    "source": "Secretary Salazar Issues Decision on Point Reyes National Seashore Permit",
+    "author": null,
+    "publisher": "U.S. Department of the Interior",
+    "year": 2012,
+    "page": null,
+    "url": "https://www.doi.gov/news/pressreleases/secretary-salazar-issues-decision-on-point-reyes-national-seashore-permit",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-doi-salazar"
+   }
+  ]
+ },
+ {
+  "id": "parks-audubon-canyon-ranch",
+  "name": "Audubon Canyon Ranch",
+  "altNames": [
+   "Martin Griffin Preserve"
+  ],
+  "kind": "botanical",
+  "lon": -122.68278,
+  "lat": 37.92998,
+  "precision": "exact",
+  "locationBasis": "OSM relation 10162135",
+  "from": 1962,
+  "to": null,
+  "dateBasis": "in 1962 … to form Audubon Canyon Ranch, Inc.",
+  "quotes": [
+   {
+    "text": "if we could purchase the ranch containing a large colony of nesting egrets",
+    "source": "Saving the Marin-Sonoma Coast",
+    "author": "L. Martin Griffin",
+    "publisher": "Sweetwater Springs Press",
+    "year": 2000,
+    "page": null,
+    "url": "https://advancement.marin.edu/sites/default/files/Saving-The-Marin-Sonoma-Coast-Chapter2.pdf",
+    "rights": "copyright",
+    "type": "book",
+    "capture": "parks-moc-ch2"
+   }
+  ]
+ },
+ {
+  "id": "parks-kent-island",
+  "name": "Kent Island",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -122.67861,
+  "lat": 37.91215,
+  "precision": "area",
+  "locationBasis": "GNIS 226520",
+  "from": 1967,
+  "to": 1967,
+  "dateBasis": "In 1967, remaining acres purchased",
+  "quotes": [
+   {
+    "text": "In 1967 … 111 acres of Kent Island were purchased … and donated to the County",
+    "source": "Saving the Marin-Sonoma Coast",
+    "author": "L. Martin Griffin",
+    "publisher": "Sweetwater Springs Press",
+    "year": 2000,
+    "page": null,
+    "url": "https://advancement.marin.edu/sites/default/files/Saving-The-Marin-Sonoma-Coast-Chapter5.pdf",
+    "rights": "copyright",
+    "type": "book",
+    "capture": "parks-moc-p74-image"
+   }
+  ]
+ },
+ {
+  "id": "parks-bolinas-lagoon",
+  "name": "Bolinas Lagoon",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -122.68111,
+  "lat": 37.91826,
+  "precision": "area",
+  "locationBasis": "GNIS 219605",
+  "from": 1957,
+  "to": 1967,
+  "dateBasis": "The year 1957 spelled doom; by 1967 the freeway threat was fading",
+  "quotes": [
+   {
+    "text": "The year 1957 spelled doom for Bolinas Lagoon",
+    "source": "Saving the Marin-Sonoma Coast",
+    "author": "L. Martin Griffin",
+    "publisher": "Sweetwater Springs Press",
+    "year": 2000,
+    "page": null,
+    "url": "https://advancement.marin.edu/sites/default/files/Saving-The-Marin-Sonoma-Coast-Chapter2.pdf",
+    "rights": "copyright",
+    "type": "book",
+    "capture": "parks-moc-ch2"
+   },
+   {
+    "text": "The freeway threat was fading away.",
+    "source": "Saving the Marin-Sonoma Coast",
+    "author": "L. Martin Griffin",
+    "publisher": "Sweetwater Springs Press",
+    "year": 2000,
+    "page": null,
+    "url": "https://advancement.marin.edu/sites/default/files/Saving-The-Marin-Sonoma-Coast-Chapter5.pdf",
+    "rights": "copyright",
+    "type": "book",
+    "capture": "parks-moc-ch5"
+   }
+  ]
+ },
+ {
+  "id": "parks-richardson-bay-sanctuary",
+  "name": "Richardson Bay Sanctuary",
+  "altNames": [],
+  "kind": "botanical",
+  "lon": -122.49781,
+  "lat": 37.89446,
+  "precision": "exact",
+  "locationBasis": "OSM way 544259265",
+  "from": 1958,
+  "to": null,
+  "dateBasis": "In 1958",
+  "quotes": [
+   {
+    "text": "In 1958 … had the county purchase 900 acres of land surrounding Richardson Bay",
+    "source": "Managing a Land in Motion: An Administrative History of Point Reyes National Seashore",
+    "author": "Paul Sadin",
+    "publisher": "Historical Research Associates",
+    "year": 2007,
+    "page": null,
+    "url": "https://www.npshistory.com/publications/pore/adhi.pdf",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "parks-pore-admin"
+   }
+  ]
+ },
+ {
+  "id": "parks-marincello",
+  "name": "Marincello",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.51889,
+  "lat": 37.83428,
+  "precision": "area",
+  "locationBasis": "GNIS 1809080, Gerbode Valley",
+  "from": null,
+  "to": 1972,
+  "dateBasis": "December 1972, Gulf Oil sold the property",
+  "quotes": [
+   {
+    "text": "December - Gulf Oil Corporation sold Marincello property to The Nature Conservancy.",
+    "source": "Golden Gate National Recreation Area Agency Timeline",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/agency-timeline.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-goga-timeline"
+   },
+   {
+    "text": "In 1970, Martha Gerbode learned that a 2,100+ acre parcel of land near the Golden Gate Bridge was being considered for new development. She loaned millions of dollars to help environmentalists and local groups including the Nature Conservancy to fund lawsuits to stop the development.",
+    "source": "Martha Gerbode",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/people/martha-gerbode.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-nps-gerbode-person"
+   }
+  ]
+ },
+ {
+  "id": "parks-gerbode-valley",
+  "name": "Gerbode Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -122.51889,
+  "lat": 37.83428,
+  "precision": "area",
+  "locationBasis": "GNIS 1809080",
+  "from": 1972,
+  "to": null,
+  "dateBasis": "In 1972",
+  "quotes": [
+   {
+    "text": "In 1972, the Nature Conservancy was able to purchase the land for 6.5 million and hold it in trust until it became part of the National Parks. It was known as the Gerbode Preserve and later became Gerbode Valley",
+    "source": "Martha Gerbode",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/people/martha-gerbode.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-nps-gerbode-person"
+   }
+  ]
+ },
+ {
+  "id": "parks-golden-gate-recreation-area",
+  "name": "Golden Gate National Recreation Area",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.5017,
+  "lat": 37.83098,
+  "precision": "area",
+  "locationBasis": "NPS boundary, Golden Gate National Recreation Area, Marin Headlands",
+  "from": 1972,
+  "to": null,
+  "dateBasis": "October 27, 1972",
+  "quotes": [
+   {
+    "text": "In order to preserve for public use and enjoyment certain areas of Marin and San Francisco Counties, California, possessing outstanding natural, historic, scenic, and recreational values",
+    "source": "Public Law 92-589",
+    "author": null,
+    "publisher": "U.S. Government Printing Office",
+    "year": 1972,
+    "page": null,
+    "url": "https://www.govinfo.gov/content/pkg/STATUTE-86/pdf/STATUTE-86-Pg1299.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-pl1972"
+   },
+   {
+    "text": "Bill allocated $61,610,000 for land acquisition and $58,000,000 for development.",
+    "source": "Golden Gate National Recreation Area Agency Timeline",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/agency-timeline.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-goga-timeline"
+   }
+  ]
+ },
+ {
+  "id": "parks-olema-valley",
+  "name": "Olema Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -122.75176,
+  "lat": 37.98639,
+  "precision": "area",
+  "locationBasis": "OSM way 95402202, Olema Valley Trail",
+  "from": 1972,
+  "to": null,
+  "dateBasis": "1972: P.L. 92-589",
+  "quotes": [
+   {
+    "text": "Private land purchased from owners to preserve ranches and west Marin open space; owners retained option to maintain residences and work the land for 25 years or for the owner's lifetime with special use permits for cattle grazing.",
+    "source": "Parks for the People - Marin County",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/parks-for-the-people-marin-county-main-panel.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-goga-parksmain"
+   }
+  ]
+ },
+ {
+  "id": "parks-tennessee-valley",
+  "name": "Tennessee Valley",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -122.55179,
+  "lat": 37.8412,
+  "precision": "area",
+  "locationBasis": "GNIS 255127",
+  "from": 1972,
+  "to": null,
+  "dateBasis": "1972: P.L. 92-589",
+  "quotes": [
+   {
+    "text": "1972: P.L. 92-589 included areas of Tennessee Valley.",
+    "source": "Parks for the People - Marin County",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/parks-for-the-people-marin-county-main-panel.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-goga-parksmain"
+   },
+   {
+    "text": "1974: Boundary revisions drawn by the People for a Golden Gate National Recreation Area resulted in the addition of 400 Tennessee Valley acres to the GGNRA.",
+    "source": "Parks for the People - Marin County",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/learn/historyculture/parks-for-the-people-marin-county-main-panel.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "parks-goga-parksmain"
+   }
+  ]
+ },
+ {
+  "id": "parks-gary-giacomini-preserve",
+  "name": "Gary Giacomini Preserve",
+  "altNames": [],
+  "kind": "botanical",
+  "lon": -122.66589,
+  "lat": 37.99825,
+  "precision": "area",
+  "locationBasis": "OSM way 1232879791",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "local support for its open-space preservation, led by Marin County Supervisor Gary Giacomini",
+    "source": "Sunday Drive: Gary Giacomini Open Space",
+    "author": null,
+    "publisher": "SFGate",
+    "year": null,
+    "page": null,
+    "url": "https://www.sfgate.com/outdoors/sundaydrive/article/Sunday-Drive-Gary-Giacomini-Open-Space-3925894.php",
+    "rights": "copyright",
+    "type": "newspaper",
+    "capture": "parks-sfgate-giacomini"
+   }
+  ]
+ }
+]

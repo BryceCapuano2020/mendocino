@@ -27,16 +27,26 @@ const SHAPES: Record<string, string> = {
   peak: "M12 5L4 19h16z",
   tree: "M12 3L6 11h3l-4 6h14l-4-6h3zM12 17v4",
   cave: "M4 19c0-9 4-13 8-13s8 4 8 13h-5c0-4-1-6-3-6s-3 2-3 6z",
+  crack: "M13 3l-4 6 5 3-4 5 2 4M4 12h4M16 12h4",
+  waves: "M3 8c3-3 5 3 9 0s6 3 9 0M3 13c3-3 5 3 9 0s6 3 9 0M3 18c3-3 5 3 9 0s6 3 9 0",
+  ship: "M4 15h16l-3 5H7zM12 15V4M12 5l6 7h-6M12 7l-5 5h5",
+  beam: "M9 20l1-11h4l1 11zM10 9V5h4v4M7 7L3 5M17 7l4-2",
+  fort: "M4 20V8h4v3h2V8h4v3h2V8h4v12z",
+  mast: "M12 8v13M8 21h8M8 11a5 5 0 0 1 0-7M16 11a5 5 0 0 0 0-7",
+  bars: "M5 5h14v14H5zM9 5v14M12 5v14M15 5v14",
+  plus: "M9 4h6v5h5v6h-5v5H9v-5H4V9h5z",
+  pier: "M3 9h18M6 9v10M11 9v10M16 9v10",
   dot: "M12 8a4 4 0 1 0 .01 0z",
 };
 
 const KIND_SHAPE: Record<string, string> = {
   village: "dome", reservation: "dome", conflict: "swords", "trail-of-removal": "steps", trail: "steps",
-  settlement: "square", ranch: "house", homestead: "house", cabin: "house", resort: "drop", spring: "drop", lake: "drop", river: "drop",
+  settlement: "square", town: "square", ranch: "house", homestead: "house", cabin: "house", resort: "drop", spring: "drop", lake: "drop", river: "drop",
   "post-office": "letter", school: "school", cemetery: "cross", "ranger-station": "flag", "guard-station": "flag",
   lookout: "lookout", "ccc-camp": "tent", campground: "tent", mill: "saw", mine: "picks", dam: "dam", railroad: "rails",
   road: "shield", bridge: "bridge", airstrip: "plane", crash: "plane", fire: "flame", memorial: "obelisk", landmark: "obelisk",
   peak: "peak", valley: "dot", wilderness: "tree", botanical: "tree", tree: "tree", cave: "cave",
+  earthquake: "crack", flood: "waves", shipwreck: "ship", lighthouse: "beam", fort: "fort", radio: "mast", prison: "bars", hospital: "plus", landing: "pier",
 };
 
 export const shapeOf = (kind: string) => SHAPES[KIND_SHAPE[kind] ?? "dot"];

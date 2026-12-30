@@ -27,7 +27,7 @@ function publish(map: LoadedMap, publicDir: string): Settings {
   writeFileSync(`${publicDir}/${places}`, text);
   const { title, area, firstYear, subjects, credits } = map.file;
   return {
-    id: map.id, title, area, firstYear, subjects, credits, tiles, places: `../${places}`, burns: map.burns, land: map.land,
+    id: map.id, title, area, firstYear, subjects, credits, tiles, places: `../${places}`, hide: map.file.hide ?? [], burns: map.burns, land: map.land,
     oldMaps: map.oldMaps.map(({ id, year, title, url, errorMeters, sheets }) => ({ id, year, title, url, errorMeters, sheets: sheets.map((s) => ({ year: s.year })) })),
     rules: map.rules.map(({ kind, name, state, dispersed, siteBuffer, rows, checked, quotes, links }) => ({ kind, name, state, dispersed, siteBuffer: siteBuffer && { miles: siteBuffer.miles }, rows, checked, quotes, links })),
   };
