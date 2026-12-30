@@ -1,0 +1,3311 @@
+[
+ {
+  "id": "towns-nicasio",
+  "name": "Nicasio",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.6985975,
+  "lat": 38.0615885,
+  "precision": "exact",
+  "locationBasis": "OSM node 150935902",
+  "from": 1852,
+  "to": null,
+  "dateBasis": "came into this valley in 1852, and each built a house",
+  "quotes": [
+   {
+    "text": "Two brothers named Hiram and Noah Corey came into this valley in 1852, and each built a house.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 285,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The one erected by Noah Corey was the first house built on the present town site of Nicasio, and was located where the hotel now stands.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 285,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "interests of the town of Nicasio are represented by one store, one blacksmith shop, one meat market, one livery stable, one hotel, and one boarding house.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 287,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The first blacksmith to work in the town of Nicasio was a man by the name of Thomas Ward. His forge and anvil were placed under the branches of an oak tree",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 286,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-nicasio-square",
+  "name": "Nicasio Square",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.6985975,
+  "lat": 38.0615885,
+  "precision": "area",
+  "locationBasis": "Nicasio, OSM node 150935902",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Tomales, Novato, Nicasio and Olema had been advocated as suitable locations by the people of those places.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 225,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "residents had great hopes for the town and lobbied for years",
+    "source": "Nicasio Church Loses Steeple in 1921 Storm",
+    "author": "Scott Fletcher",
+    "publisher": "Marin History Museum",
+    "year": null,
+    "page": null,
+    "url": "https://marinhistory.org/?p=2257",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "towns-mhm-nicasio-church"
+   },
+   {
+    "text": "The town square consists of Rancho Nicasio, St. Mary’s Church",
+    "source": "A Brief history of Nicasio",
+    "author": null,
+    "publisher": "Rancho Nicasio",
+    "year": null,
+    "page": null,
+    "url": "https://ranchonicasio.com/history/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "towns-rancho-nicasio"
+   }
+  ]
+ },
+ {
+  "id": "towns-nicasio-church",
+  "name": "St. Mary's Church",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.69745,
+  "lat": 38.06156,
+  "precision": "exact",
+  "locationBasis": "OSM way 1182816733",
+  "from": 1867,
+  "to": null,
+  "dateBasis": "In the Spring of 1867",
+  "quotes": [
+   {
+    "text": "In the Spring of 1867 a subscription was circulated and enough secured to proceed with the building. The body of the church is twenty-four by fifty, with a chancel at the rear which is twenty by twenty-four.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 287,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The work around the altar is of curled redwood nicely varnished, giving to it a very handsome appearance.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 287,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "St. Mary’s Church in Nicasio is without its steeple, torn from the building",
+    "source": "Nicasio Church Loses Steeple in 1921 Storm",
+    "author": "Scott Fletcher",
+    "publisher": "Marin History Museum",
+    "year": null,
+    "page": null,
+    "url": "https://marinhistory.org/?p=2257",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "towns-mhm-nicasio-church"
+   },
+   {
+    "text": "St. Mary's Catholic Church (established in 1867)",
+    "source": "Nicasio, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Nicasio,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-nicasio"
+   }
+  ]
+ },
+ {
+  "id": "towns-nicasio-hotel",
+  "name": "Nicasio Hotel",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.69832,
+  "lat": 38.06225,
+  "precision": "exact",
+  "locationBasis": "OSM node 8329546039, Rancho Nicasio on the hotel site",
+  "from": 1867,
+  "to": 1940,
+  "dateBasis": "erected at this place in June, 1867; burned down December 15, 1940",
+  "quotes": [
+   {
+    "text": "A large and well furnished hotel was erected at this place in June, 1867, by Wm. J. Miller. … three stories high",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 287,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "It contains twenty-two rooms, beside bar, dining room, kitchen and parlor. It was completed and furnished at an expense of eleven thousand dollars.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 287,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "the hotel burned down shortly before WWII on December 15, 1940",
+    "source": "A Brief history of Nicasio",
+    "author": null,
+    "publisher": "Rancho Nicasio",
+    "year": null,
+    "page": null,
+    "url": "https://ranchonicasio.com/history/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "towns-rancho-nicasio"
+   }
+  ]
+ },
+ {
+  "id": "towns-nicasio-school",
+  "name": "Nicasio School",
+  "altNames": [],
+  "kind": "school",
+  "lon": -122.6985975,
+  "lat": 38.0615885,
+  "precision": "area",
+  "locationBasis": "Nicasio, OSM node 150935902",
+  "from": 1866,
+  "to": null,
+  "dateBasis": "built in 1866",
+  "quotes": [
+   {
+    "text": "The first school-house erected in the former was built in 1866, and was quite a small building.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 287,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "in 1871 a second and much larger structure was erected, being thirty-five by forty-five. This is probably the most substantial and handsome district school building in Marin county.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 287,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-nicasio-post-office",
+  "name": "Nicasio post-office",
+  "altNames": [],
+  "kind": "post-office",
+  "lon": -122.6985975,
+  "lat": 38.0615885,
+  "precision": "area",
+  "locationBasis": "Nicasio, OSM node 150935902",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "established April 13, 1870",
+  "quotes": [
+   {
+    "text": "H. F. Taft is postmaster and Wells, Fargo & Co.'s agent. The post-office was established April 13, 1870, with Mr. Taft as postmaster.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 287,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-san-geronimo",
+  "name": "San Geronimo",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.6638731,
+  "lat": 38.0132562,
+  "precision": "exact",
+  "locationBasis": "OSM node 150968646",
+  "from": 1880,
+  "to": null,
+  "dateBasis": "1880 account",
+  "quotes": [
+   {
+    "text": "It is a small village containing some half score houses, of which most are dwellings. The only business conducted at the place is a blacksmith shop.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 288,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "ownership of Adolph Mailliard, whose family owned Rancho San Geronimo until the early 1910s",
+    "source": "Brief History of the San Geronimo Valley",
+    "author": null,
+    "publisher": "San Geronimo Valley Historical Society",
+    "year": null,
+    "page": null,
+    "url": "https://www.sgvhistoricalsociety.org/brief-history-of-the-san-geronimo-valley",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "towns-sgv-history"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-woodacre",
+  "name": "Woodacre",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.645261,
+  "lat": 38.0127006,
+  "precision": "exact",
+  "locationBasis": "OSM node 150939400",
+  "from": 1912,
+  "to": null,
+  "dateBasis": "promoters subdivided the place in 1912",
+  "quotes": [
+   {
+    "text": "They created the names Woodacre and Forest Knolls in the process of subdividing",
+    "source": "Brief History of the San Geronimo Valley",
+    "author": null,
+    "publisher": "San Geronimo Valley Historical Society",
+    "year": null,
+    "page": null,
+    "url": "https://www.sgvhistoricalsociety.org/brief-history-of-the-san-geronimo-valley",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "towns-sgv-history"
+   },
+   {
+    "text": "The community began when promoters subdivided the place in 1912. In 1923, wildfires burned 35 of the 40 homes in Woodacre. The first post office opened in 1925.",
+    "source": "Woodacre, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Woodacre,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-woodacre"
+   }
+  ]
+ },
+ {
+  "id": "towns-forest-knolls",
+  "name": "Forest Knolls",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.6885967,
+  "lat": 38.0152007,
+  "precision": "exact",
+  "locationBasis": "OSM node 150946868",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The area grew slowly and mostly consisted of summer homes",
+    "source": "Brief History of the San Geronimo Valley",
+    "author": null,
+    "publisher": "San Geronimo Valley Historical Society",
+    "year": null,
+    "page": null,
+    "url": "https://www.sgvhistoricalsociety.org/brief-history-of-the-san-geronimo-valley",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "towns-sgv-history"
+   },
+   {
+    "text": "each has its own small commercial center. Both towns are primarily residential.",
+    "source": "Lagunitas-Forest Knolls, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lagunitas-Forest_Knolls,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-lagunitas-forest-knolls"
+   }
+  ]
+ },
+ {
+  "id": "towns-lagunitas",
+  "name": "Lagunitas",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.7022085,
+  "lat": 38.011312,
+  "precision": "exact",
+  "locationBasis": "OSM node 150938038",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "the Lagunitas Development Company then purchased from the Mailliard heirs",
+    "source": "Brief History of the San Geronimo Valley",
+    "author": null,
+    "publisher": "San Geronimo Valley Historical Society",
+    "year": null,
+    "page": null,
+    "url": "https://www.sgvhistoricalsociety.org/brief-history-of-the-san-geronimo-valley",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "towns-sgv-history"
+   },
+   {
+    "text": "The two towns are locally seen as separate. Geographically divided by narrow points in the San Geronimo Valley, each has its own small commercial center.",
+    "source": "Lagunitas-Forest Knolls, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lagunitas-Forest_Knolls,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-lagunitas-forest-knolls"
+   }
+  ]
+ },
+ {
+  "id": "towns-olema",
+  "name": "Olema",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.7880459,
+  "lat": 38.0407566,
+  "precision": "exact",
+  "locationBasis": "OSM node 150938399",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "first house in the present town of Olema in 1857",
+  "quotes": [
+   {
+    "text": "in the present town of Olema in 1857, which was a store, bar, and hotel combined, and was known as the \"Olema House.\"",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 278,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "Olema is a pretty little village, lying in a very pleasant valley of the same name, and contains about one hundred souls.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 279,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "became the dominant town in the Point Reyes area",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 242,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   },
+   {
+    "text": "Olema was once thought to be the epicenter of the 1906 San Francisco earthquake because the San Andreas Fault runs in very close proximity to the town",
+    "source": "Olema, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Olema,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-olema-house",
+  "name": "Olema House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.78845,
+  "lat": 38.04078,
+  "precision": "approximate",
+  "locationBasis": "OSM way 293431033, present Olema House",
+  "from": 1857,
+  "to": 1876,
+  "dateBasis": "built 1857, burned June 27, 1876",
+  "quotes": [
+   {
+    "text": "which was a store, bar, and hotel combined, and was known as the \"Olema House.\"",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 278,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "and the Olema House June 27, 1876, just two months later.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 279,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "Winslow built a combination hotel, store and saloon, called the Olema House",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 242,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-olema-post-office",
+  "name": "Olema post-office",
+  "altNames": [],
+  "kind": "post-office",
+  "lon": -122.7880459,
+  "lat": 38.0407566,
+  "precision": "area",
+  "locationBasis": "Olema, OSM node 150938399",
+  "from": 1859,
+  "to": null,
+  "dateBasis": "established there February 28, 1859",
+  "quotes": [
+   {
+    "text": "The post-office was established there February 28, 1859, with Benjamin T. Winslow postmaster.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 279,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-olema-druids-hall",
+  "name": "Druid's Hall",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.7880459,
+  "lat": 38.0407566,
+  "precision": "area",
+  "locationBasis": "Olema, OSM node 150938399",
+  "from": 1885,
+  "to": null,
+  "dateBasis": "a landmark building in 1885",
+  "quotes": [
+   {
+    "text": "The Druids order built a landmark building in 1885",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 249,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-olema-cemetery",
+  "name": "Olema Cemetery",
+  "altNames": [],
+  "kind": "cemetery",
+  "lon": -122.78003,
+  "lat": 38.03131,
+  "precision": "exact",
+  "locationBasis": "OSM way 825117609",
+  "from": 1882,
+  "to": null,
+  "dateBasis": "cemetery in 1882",
+  "quotes": [
+   {
+    "text": "deeding a lot on his ranch for use as a cemetery in 1882",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 249,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-garcia-school",
+  "name": "Garcia school",
+  "altNames": [
+   "Olema School"
+  ],
+  "kind": "school",
+  "lon": -122.7880459,
+  "lat": 38.0407566,
+  "precision": "area",
+  "locationBasis": "Olema, OSM node 150938399",
+  "from": 1866,
+  "to": null,
+  "dateBasis": "erected in 1866",
+  "quotes": [
+   {
+    "text": "The school-house in the Garcia district was erected in 1866, and is a two-story building, thirty by forty in size. … the upper as a public hall.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 279,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "A schoolhouse in the town of Olema was called Garcia School",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 200,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-five-brooks-school",
+  "name": "Olema School",
+  "altNames": [
+   "Five Brooks School"
+  ],
+  "kind": "school",
+  "lon": -122.7577669,
+  "lat": 38.0010348,
+  "precision": "approximate",
+  "locationBasis": "OSM node 150969364, Five Brooks",
+  "from": 1860,
+  "to": 1927,
+  "dateBasis": "Spring of 1860; closed 1927",
+  "quotes": [
+   {
+    "text": "The first school-house built in the Olema district was erected in the Spring of 1860. … much work was done on it by the citizens",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 278,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "Marin County Department of Education closed Five Brooks School in 1927",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 200,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-point-reyes-station",
+  "name": "Point Reyes Station",
+  "altNames": [
+   "Olema Station",
+   "Marin"
+  ],
+  "kind": "village",
+  "lon": -122.8069356,
+  "lat": 38.0690895,
+  "precision": "exact",
+  "locationBasis": "OSM node 150938552",
+  "from": 1875,
+  "to": null,
+  "dateBasis": "the first train to stop at the new depot in Olema Station on January 7, 1875",
+  "quotes": [
+   {
+    "text": "Located in the middle of Mary Burdell's cow pasture, there were no hotels or saloons. Within five years, the town had a hotel, saloons, a blacksmith shop, a livery stable, and a butcher.",
+    "source": "Then & Now: Tomales Bay Communities",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/photosmultimedia/photogallery_thenandnow_tomalesbay.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-thenandnow"
+   },
+   {
+    "text": "The place was called \"Olema Station\" when the railroad arrived in 1875. The Point Reyes post office opened in 1882. Its name changed thrice in 1891: first to Marin, then back to Point Reyes, and finally to the modern Point Reyes Station.",
+    "source": "Point Reyes Station, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Point_Reyes_Station,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-point-reyes-station"
+   },
+   {
+    "text": "provided Galen Burdell the opportunity to build a new town",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 44,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-point-reyes-depot",
+  "name": "Point Reyes Station Train Depot",
+  "altNames": [],
+  "kind": "railroad",
+  "lon": -122.80565,
+  "lat": 38.06801,
+  "precision": "approximate",
+  "locationBasis": "NPS: depot now the post office, hotel across the street; OSM node 358832689",
+  "from": 1875,
+  "to": 1933,
+  "dateBasis": "January 7, 1875; tracks abandoned in 1933",
+  "quotes": [
+   {
+    "text": "\"The depot is in a wilderness!\" exclaimed a passenger on the first train to stop at the new depot in Olema Station on January 7, 1875.",
+    "source": "Then & Now: Tomales Bay Communities",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/photosmultimedia/photogallery_thenandnow_tomalesbay.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-thenandnow"
+   },
+   {
+    "text": "The U.S. Postal Service would later convert the train depot into the town's post office.",
+    "source": "Then & Now: Tomales Bay Communities",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/photosmultimedia/photogallery_thenandnow_tomalesbay.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-thenandnow"
+   }
+  ]
+ },
+ {
+  "id": "towns-hotel-point-reyes",
+  "name": "Hotel Point Reyes",
+  "altNames": [
+   "Grandi Building"
+  ],
+  "kind": "landmark",
+  "lon": -122.8069356,
+  "lat": 38.0690895,
+  "precision": "area",
+  "locationBasis": "Point Reyes Station, OSM node 150938552",
+  "from": 1915,
+  "to": null,
+  "dateBasis": "built in 1915",
+  "quotes": [
+   {
+    "text": "The Hotel Point Reyes was built in 1915 on the site of its predecessor, the A.P. Whitney store, which was destroyed in the 1906 earthquake.",
+    "source": "Then & Now: Tomales Bay Communities",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/photosmultimedia/photogallery_thenandnow_tomalesbay.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-thenandnow"
+   },
+   {
+    "text": "Among the hotel's guests is Lieutenant-Colonel Dwight Eisenhower, who stayed in the hotel in 1940.",
+    "source": "Then & Now: Tomales Bay Communities",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/photosmultimedia/photogallery_thenandnow_tomalesbay.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-thenandnow"
+   }
+  ]
+ },
+ {
+  "id": "towns-inverness",
+  "name": "Inverness",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.8569377,
+  "lat": 38.1010337,
+  "precision": "exact",
+  "locationBasis": "OSM node 150973394",
+  "from": 1889,
+  "to": null,
+  "dateBasis": "into small lots in 1889",
+  "quotes": [
+   {
+    "text": "Inverness was envisioned by attorney James Shafter as a large resort community—the Brighton of the Pacific Coast. He converted 640 acres of his land into small lots in 1889",
+    "source": "Then & Now: Tomales Bay Communities",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/photosmultimedia/photogallery_thenandnow_tomalesbay.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-thenandnow"
+   },
+   {
+    "text": "Fourth of July races have been an Inverness tradition since 1904.",
+    "source": "Then & Now: Tomales Bay Communities",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/photosmultimedia/photogallery_thenandnow_tomalesbay.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-thenandnow"
+   },
+   {
+    "text": "Later promoters of the Inverness resort community boasted that it was \"fully restricted\"—meaning it was open only to white, Christian buyers.",
+    "source": "Then & Now: Tomales Bay Communities",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/photosmultimedia/photogallery_thenandnow_tomalesbay.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-thenandnow"
+   },
+   {
+    "text": "It became a summer resort where people from San Francisco and Oakland came to camp, hike and swim in Tomales Bay. Many built small summer cabins that still exist today.",
+    "source": "Inverness, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Inverness,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-inverness"
+   }
+  ]
+ },
+ {
+  "id": "towns-inverness-gables",
+  "name": "The Gables",
+  "altNames": [
+   "Alexander Bailey House"
+  ],
+  "kind": "landmark",
+  "lon": -122.8569377,
+  "lat": 38.1010337,
+  "precision": "area",
+  "locationBasis": "Inverness, OSM node 150973394",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "ALEXANDER BAILEY HOUSE \"THE GABLES\"",
+    "source": "California Historical Resources: Marin",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/listedresources/?view=county&criteria=21",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-ohp-marin"
+   }
+  ]
+ },
+ {
+  "id": "towns-bolinas",
+  "name": "Bolinas",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.6863733,
+  "lat": 37.9093702,
+  "precision": "exact",
+  "locationBasis": "OSM node 150969386",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "the harbor is not of as much importance now as it has been in days gone by when the major portion of the wood and lumber supply of San Francisco passed over its bar",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 261,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "George Brittian and William Haskell opened the first store at the point in 1862. … The first dwelling house erected at the point was built by Captain Almy and the Johnson brothers.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 269,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "When a U.S. post office was assigned to the community on the west side of the lagoon, the spelling “Bolinas” was used and has been used since.",
+    "source": "Place Names, Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-placenames"
+   },
+   {
+    "text": "In 1927, a 300 acres (121 ha) former dairy farm on the Big Mesa was subdivided into a grid of streets and 5,336 lots",
+    "source": "Bolinas, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Bolinas,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-bolinas"
+   }
+  ]
+ },
+ {
+  "id": "towns-bolinas-wharf",
+  "name": "Lighter Wharf",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.6994768,
+  "lat": 37.9353722,
+  "precision": "approximate",
+  "locationBasis": "state landmark 221: junction of Hwy 1 and Olema-Bolinas Road, OSM",
+  "from": null,
+  "to": null,
+  "dateBasis": "built in the early 1850s",
+  "quotes": [
+   {
+    "text": "This wharf was built in the early 1850s to load lumber on lighters",
+    "source": "Site of the Lighter Wharf at Bolinas",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/listedresources/Detail/221",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-ohp-221"
+   },
+   {
+    "text": "The remnants of the old lighter wharves are all that is now left to mark the site of these busy operations",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 269,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-woodville",
+  "name": "Woodville",
+  "altNames": [
+   "Dogtown"
+  ],
+  "kind": "settlement",
+  "lon": -122.7063748,
+  "lat": 37.9446471,
+  "precision": "exact",
+  "locationBasis": "OSM node 150972885",
+  "from": 1851,
+  "to": null,
+  "dateBasis": "first saw-mill 1851 on the present site of Woodville",
+  "quotes": [
+   {
+    "text": "In 1851 Captain Hammond built the first saw-mill in this section, which was located on the present site of Woodville.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 269,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser-p269-image"
+   },
+   {
+    "text": "this community a couple miles north of Bolinas was changed to Woodville in 1871, although many locals called it Dogtown",
+    "source": "Place Names, Point Reyes",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "towns-nps-placenames"
+   },
+   {
+    "text": "This division is now in its fourth year, and owns its own hall in Woodville",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 275,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The town was originally known as Woodville due to its timber industry, although the sawmills closed by the 1870s.",
+    "source": "Dogtown, Marin County, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Dogtown,_Marin_County,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-dogtown-marin-county"
+   }
+  ]
+ },
+ {
+  "id": "towns-bolinas-methodist",
+  "name": "Methodist Church",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.6863733,
+  "lat": 37.9093702,
+  "precision": "area",
+  "locationBasis": "Bolinas, OSM node 150969386",
+  "from": 1877,
+  "to": null,
+  "dateBasis": "1877",
+  "quotes": [
+   {
+    "text": "This was the year the Methodist Church was built at Bolinas, costing about two thousand dollars exclusive of the lot, which was donated by S. McCurdy",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 274,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-bolinas-catholic-church",
+  "name": "Catholic Church",
+  "altNames": [
+   "St. Mary Magdalene"
+  ],
+  "kind": "landmark",
+  "lon": -122.69345,
+  "lat": 37.92055,
+  "precision": "approximate",
+  "locationBasis": "OSM way 966246492, St. Mary Magdalene, present church",
+  "from": 1877,
+  "to": null,
+  "dateBasis": "1877 they erected their church edifice",
+  "quotes": [
+   {
+    "text": "it was not till 1877 that they erected their church edifice. The building is not yet completed, however, but when it is it will be a very handsome structure.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 275,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-bolinas-cemetery",
+  "name": "Bolinas Cemetery",
+  "altNames": [],
+  "kind": "cemetery",
+  "lon": -122.69388,
+  "lat": 37.92111,
+  "precision": "exact",
+  "locationBasis": "OSM way 1595922989",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "from the intersection adjacent to Bolinas Cemetery",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 45,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-stinson-beach",
+  "name": "Stinson Beach",
+  "altNames": [
+   "Willow Camp"
+  ],
+  "kind": "village",
+  "lon": -122.6450801,
+  "lat": 37.9008084,
+  "precision": "exact",
+  "locationBasis": "OSM node 150960330",
+  "from": 1870,
+  "to": null,
+  "dateBasis": "In 1870 a tent settlement sprang up",
+  "quotes": [
+   {
+    "text": "In 1870, the first road was built along the Pacific coast from Sausalito, and a tent settlement sprang up amongst the willow trees at the beach, which gave rise to the town's original name, Willow Camp.",
+    "source": "Stinson Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Stinson_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-stinson-beach"
+   },
+   {
+    "text": "In 1906, refugees from the San Francisco earthquake came to the area and built some of the area's first businesses. Stinson Beach became the official town name in 1916",
+    "source": "Stinson Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Stinson_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-stinson-beach"
+   }
+  ]
+ },
+ {
+  "id": "towns-marshall",
+  "name": "Marshall",
+  "altNames": [
+   "Marshalls"
+  ],
+  "kind": "village",
+  "lon": -122.8941619,
+  "lat": 38.1604766,
+  "precision": "exact",
+  "locationBasis": "OSM node 150973503",
+  "from": 1876,
+  "to": null,
+  "dateBasis": "at Marshalls in 1876",
+  "quotes": [
+   {
+    "text": "On May 17, 1877, he established his business in Marshalls, where he is now one of the leading merchants.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 497,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "till he came to Marshalls in 1876, to take charge of the railroad office as its station agent.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 490,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The town is named after the Marshalls, four brothers who set up a dairying industry there in the 1850s. Starting in the 1870s, Marshall was a stop on the North Pacific Coast Railroad",
+    "source": "Marshall, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marshall,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-marshall"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-tomales",
+  "name": "Tomales",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.9054026,
+  "lat": 38.2467271,
+  "precision": "exact",
+  "locationBasis": "OSM node 150941426",
+  "from": 1850,
+  "to": null,
+  "dateBasis": "first settled by John Keys and Alexander Noble in 1850",
+  "quotes": [
+   {
+    "text": "This town was first settled by John Keys and Alexander Noble in 1850, who both took up tracts of land",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 406,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "the first store in Tomales township opened in the Spring of 1854",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 406,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "Before it could be stopped it had devoured the hotel, together with the Bank of Tomales, Dr. G. W. Dutton's store, a watchmaker's store, and a warehouse",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 408,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The \"Tomalles\" post office opened in 1854, and changed its spelling to \"Tomales\" before 1879.",
+    "source": "Tomales, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tomales,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-tomales"
+   }
+  ]
+ },
+ {
+  "id": "towns-tomales-presbyterian",
+  "name": "Presbyterian Church",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.90807,
+  "lat": 38.24558,
+  "precision": "area",
+  "locationBasis": "Tomales Cemetery, OSM way 825345735; state landmark N381 pairs church and cemetery",
+  "from": 1871,
+  "to": null,
+  "dateBasis": "completed in 1871",
+  "quotes": [
+   {
+    "text": "Unfortunately the building took fire and was totally destroyed two days before the time appointed for its dedication.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 408,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The second building was erected upon the foundation of the former one, and was completed in 1871 at a cost of three thousand five hundred dollars.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 408,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-tomales-cemetery",
+  "name": "Tomales Cemetery",
+  "altNames": [],
+  "kind": "cemetery",
+  "lon": -122.90807,
+  "lat": 38.24558,
+  "precision": "exact",
+  "locationBasis": "OSM way 825345735",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "TOMALES PRESBYTERIAN CHURCH AND CEMETERY",
+    "source": "California Historical Resources: Marin",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/listedresources/?view=county&criteria=21",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-ohp-marin"
+   }
+  ]
+ },
+ {
+  "id": "towns-tomales-school",
+  "name": "Tomales school",
+  "altNames": [],
+  "kind": "school",
+  "lon": -122.90416,
+  "lat": 38.2452,
+  "precision": "area",
+  "locationBasis": "OSM node 358777863, Union School; 1880 building site not given",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "first school was taught in 1857",
+  "quotes": [
+   {
+    "text": "It is possessed of a beautiful school building which stands on an eminence overlooking the town",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 408,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The first school was taught in 1857 by Henry Ashley",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 408,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-tomales-post-office",
+  "name": "Tomales post-office",
+  "altNames": [],
+  "kind": "post-office",
+  "lon": -122.9054026,
+  "lat": 38.2467271,
+  "precision": "area",
+  "locationBasis": "Tomales, OSM node 150941426",
+  "from": 1854,
+  "to": null,
+  "dateBasis": "established April 12, 1854",
+  "quotes": [
+   {
+    "text": "the first post-office was established as long ago as April 12, 1854, the incumbent being Valentine Bennett.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 408,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-tomales-bank",
+  "name": "Bank of Tomales",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.9054026,
+  "lat": 38.2467271,
+  "precision": "area",
+  "locationBasis": "Tomales, OSM node 150941426",
+  "from": 1875,
+  "to": null,
+  "dateBasis": "opened September 27, 1875",
+  "quotes": [
+   {
+    "text": "At 3 A. M. of August 17, 1877, the Metropolitan Hotel, the bank and three other buildings were totally destroyed by fire",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 411,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "the bank was opened for business on September 27, 1875.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 410,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-hamlet",
+  "name": "Hamlet",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.9255524,
+  "lat": 38.2076974,
+  "precision": "exact",
+  "locationBasis": "OSM node 150944368",
+  "from": 1869,
+  "to": null,
+  "dateBasis": "came to his present ranch at Hamlet in October, 1869",
+  "quotes": [
+   {
+    "text": "In October, 1869, he came to his present ranch at Hamlet, where he is station agent for the North Pacific Coast Railroad and Wells, Fargo & Co.'s express; he is also engaged in merchandising.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 498,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-keys-creek-landing",
+  "name": "Keys warehouse",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.9054026,
+  "lat": 38.2467271,
+  "precision": "area",
+  "locationBasis": "Tomales, OSM node 150941426",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "He erected a small warehouse at the confluence of Dutton's and Keys' creeks, on what is now known as Stony Point.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 407,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser-p407-image"
+   },
+   {
+    "text": "From this point did the \"Spray\" take on board passengers and whatever produce there was to be shipped to San Francisco by the settlers",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 407,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser-p407-image"
+   },
+   {
+    "text": "naught but tradition will remain to point out the shipping, the harbor or Keys creek.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 408,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-tocaloma",
+  "name": "Tocaloma",
+  "altNames": [
+   "Tokoloma"
+  ],
+  "kind": "settlement",
+  "lon": -122.75945,
+  "lat": 38.05021,
+  "precision": "exact",
+  "locationBasis": "GNIS 252816",
+  "from": 1880,
+  "to": null,
+  "dateBasis": "1880 account",
+  "quotes": [
+   {
+    "text": "Bertrand was appointed Tocaloma's first postmaster on April 17, 1891",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 351,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   },
+   {
+    "text": "Tokoloma is also about the same distance away.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 279,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "Tocaloma (Miwok: Tokoloma, meaning \"salamander\") was an unincorporated community in Marin County, California, United States.",
+    "source": "Tocaloma, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tocaloma,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-tocaloma"
+   },
+   {
+    "text": "A post office operated at Tocaloma from 1891 to 1919.",
+    "source": "Tocaloma, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tocaloma,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-tocaloma"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-tocaloma-house",
+  "name": "Tocaloma House",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.75945,
+  "lat": 38.05021,
+  "precision": "area",
+  "locationBasis": "GNIS 252816",
+  "from": 1879,
+  "to": 1885,
+  "dateBasis": "built 1879; Tocaloma House burned down in 1885",
+  "quotes": [
+   {
+    "text": "built a two-story hotel, the Tocaloma House, next to the tracks in 1879",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 350,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-jewell",
+  "name": "Jewell",
+  "altNames": [
+   "Jewell's"
+  ],
+  "kind": "settlement",
+  "lon": -122.74584,
+  "lat": 38.03659,
+  "precision": "exact",
+  "locationBasis": "GNIS 1658861",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "A flagstop was established soon after and named Jewell's",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 381,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-taylorville",
+  "name": "Taylorville",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.74083,
+  "lat": 38.02909,
+  "precision": "approximate",
+  "locationBasis": "GNIS 1702866",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "stops along the line including Camp Taylor, Taylorville (Pioneer Paper Mill)",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 49,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-fairfax",
+  "name": "Fairfax",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.587967,
+  "lat": 37.9872935,
+  "precision": "exact",
+  "locationBasis": "OSM node 150949805",
+  "from": 1879,
+  "to": null,
+  "dateBasis": "report dated December 22, 1879 names Fairfax station",
+  "quotes": [
+   {
+    "text": "which can be plainly seen to extend from near Fairfax station, on the above mentioned road, for about four miles",
+    "source": "History of Marin County, California",
+    "author": "Chas. H. Swain",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 378,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The first post office opened in 1910. Fairfax became an incorporated town in 1931.",
+    "source": "Fairfax, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Fairfax,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-fairfax"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-fairfax-home",
+  "name": "Fairfax's home",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.587967,
+  "lat": 37.9872935,
+  "precision": "area",
+  "locationBasis": "Fairfax, OSM node 150949805",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Fairfax was involved in the last of California's historic political duels as host",
+    "source": "Home of Lord Charles Snowden Fairfax",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/listedresources/Detail/679",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-ohp-679"
+   },
+   {
+    "text": "Daniel Showalter and Charles W. Piercy, both former assemblymen in the state legislature, decided to settle a political dispute at the home of Lord Fairfax, a mutual friend.",
+    "source": "Fairfax, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Fairfax,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-fairfax"
+   }
+  ]
+ },
+ {
+  "id": "towns-ross",
+  "name": "Ross",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.554977,
+  "lat": 37.9624239,
+  "precision": "exact",
+  "locationBasis": "OSM node 150943407",
+  "from": 1887,
+  "to": null,
+  "dateBasis": "The first post office opened in 1887",
+  "quotes": [
+   {
+    "text": "The first post office opened in 1887, and Ross incorporated in 1908.",
+    "source": "Ross, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Ross,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-ross"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-kentfield",
+  "name": "Kentfield",
+  "altNames": [
+   "Kent",
+   "Tamalpais",
+   "Ross Landing"
+  ],
+  "kind": "village",
+  "lon": -122.5572116,
+  "lat": 37.9519958,
+  "precision": "exact",
+  "locationBasis": "OSM node 150934810",
+  "from": 1857,
+  "to": null,
+  "dateBasis": "1857 trading post",
+  "quotes": [
+   {
+    "text": "In 1857, James Ross (1812–1862) bought Rancho Punta de Quentin. Ross, a Scot who had arrived in San Francisco from Australia in 1848 and made his fortune in the wholesale liquor business, set up a trading post called \"Ross Landing\".",
+    "source": "Kentfield, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Kentfield,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-kentfield"
+   },
+   {
+    "text": "The name of the railroad station was changed to Kent in the 1890s, and finally to Kentfield with the opening of the first post office in 1905.",
+    "source": "Kentfield, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Kentfield,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-kentfield"
+   },
+   {
+    "text": "Ross Landing. — This is the point from which is … the greater portion of cord-wood cut in this vicinity.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 347,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The town contains some thirty or forty houses, the several industries peculiar to interior villages being found. It is situated about three miles from San Rafael",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 347,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-mill-valley",
+  "name": "Mill Valley",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.5449763,
+  "lat": 37.9060368,
+  "precision": "exact",
+  "locationBasis": "OSM node 150934874",
+  "from": 1890,
+  "to": null,
+  "dateBasis": "land auction May 31, 1890",
+  "quotes": [
+   {
+    "text": "On May 31, 1890, nearly 3,000 people attended The Tamalpais Land & Water Co. land auction near the now-crumbling sawmill.",
+    "source": "Mill Valley, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mill_Valley,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-mill-valley"
+   }
+  ]
+ },
+ {
+  "id": "towns-old-mill",
+  "name": "Old Mill",
+  "altNames": [],
+  "kind": "mill",
+  "lon": -122.55333,
+  "lat": 37.90506,
+  "precision": "approximate",
+  "locationBasis": "OSM way 44421422, Old Mill Park",
+  "from": 1834,
+  "to": null,
+  "dateBasis": "about 1833-34",
+  "quotes": [
+   {
+    "text": "This mill was erected by John Reed about 1833-34",
+    "source": "First Sawmill in Marin County",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/listedresources/Detail/207",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-ohp-207"
+   },
+   {
+    "text": "He built the first sawmill in the county on the Cascade Creek (now Old Mill Park) in the mid-1830s on Richardson's rancho",
+    "source": "Mill Valley, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mill_Valley,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-mill-valley"
+   }
+  ]
+ },
+ {
+  "id": "towns-outdoor-art-club",
+  "name": "Outdoor Art Club",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.54701,
+  "lat": 37.90692,
+  "precision": "exact",
+  "locationBasis": "OSM way 629747134",
+  "from": 1904,
+  "to": null,
+  "dateBasis": "designed in 1904",
+  "quotes": [
+   {
+    "text": "The Outdoor Art Club was designed in 1904 by Bernard Maybeck",
+    "source": "Outdoor Art Club",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/listedresources/Detail/922",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-ohp-922"
+   }
+  ]
+ },
+ {
+  "id": "towns-sausalito",
+  "name": "Sausalito",
+  "altNames": [
+   "Saucelito"
+  ],
+  "kind": "village",
+  "lon": -122.485469,
+  "lat": 37.8590272,
+  "precision": "exact",
+  "locationBasis": "OSM node 150948838",
+  "from": 1849,
+  "to": null,
+  "dateBasis": "1849",
+  "quotes": [
+   {
+    "text": "The first building erected in the new town was the \"Saucelito\" Hotel, and was built by Daniel … and Joseph Coster in 1869.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 391,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser-p391-image"
+   },
+   {
+    "text": "The first man to locate in the old town of Saucelito with a family was … Leonard Story, who came to the State February 28, 1849, and to this place on Christmas day of the same year.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 387,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The post-office was established at this place December 12, 1870, with John Schnell, postmaster.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 391,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-sausalito-hotel",
+  "name": "Saucelito Hotel",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.485469,
+  "lat": 37.8590272,
+  "precision": "area",
+  "locationBasis": "Sausalito, OSM node 150948838",
+  "from": 1869,
+  "to": null,
+  "dateBasis": "1869",
+  "quotes": [
+   {
+    "text": "The first building erected in the new town was the \"Saucelito\" Hotel, and was built by Daniel … and Joseph Coster in 1869.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 391,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser-p391-image"
+   }
+  ]
+ },
+ {
+  "id": "towns-sausalito-yacht-club",
+  "name": "Yacht Club Houses",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.485469,
+  "lat": 37.8590272,
+  "precision": "area",
+  "locationBasis": "Sausalito, OSM node 150948838",
+  "from": 1878,
+  "to": null,
+  "dateBasis": "1878",
+  "quotes": [
+   {
+    "text": "have each a fine building and wharf here",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 391,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The building of the Pacific club was erected in 1878 and opened July 4th of that year",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 391,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser-p391-image"
+   }
+  ]
+ },
+ {
+  "id": "towns-tiburon",
+  "name": "Tiburon",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.460808,
+  "lat": 37.8775332,
+  "precision": "exact",
+  "locationBasis": "OSM node 150957262",
+  "from": 1882,
+  "to": null,
+  "dateBasis": "arrival of Peter Donahue in 1882",
+  "quotes": [
+   {
+    "text": "Life changed little in the 40 years between the death of John Reed in 1842 and the arrival of Peter Donahue in 1882. Donahue brought with him the San Francisco and North Pacific Railroad",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-tiburon"
+   },
+   {
+    "text": "In 1884, the first post office in Tiburon opened. In 1964, Tiburon incorporated.",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-tiburon"
+   }
+  ]
+ },
+ {
+  "id": "towns-old-st-hilarys",
+  "name": "Old St. Hilary's",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.45612,
+  "lat": 37.87867,
+  "precision": "exact",
+  "locationBasis": "OSM way 970672380",
+  "from": 1888,
+  "to": null,
+  "dateBasis": "built the church ... in 1888",
+  "quotes": [
+   {
+    "text": "deeded the one-quarter-acre site for $2.00 to the Archdiocese of San Francisco, which built the church as a place of worship for local railroad workers in 1888.",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-tiburon"
+   }
+  ]
+ },
+ {
+  "id": "towns-lyford-tower",
+  "name": "Lyford's Stone Tower",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.44921,
+  "lat": 37.87339,
+  "precision": "exact",
+  "locationBasis": "OSM node 368166668",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "LYFORD'S STONE TOWER",
+    "source": "California Historical Resources: Marin",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/listedresources/?view=county&criteria=21",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-ohp-marin"
+   }
+  ]
+ },
+ {
+  "id": "towns-nicasio-druids-hall",
+  "name": "Druid's Hall",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.6985975,
+  "lat": 38.0615885,
+  "precision": "area",
+  "locationBasis": "Nicasio, OSM node 150935902",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "a baseball field located in the town square, the Rancho Nicasio Bar & Restaurant, a Druid's Hall",
+    "source": "Nicasio, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Nicasio,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-nicasio"
+   }
+  ]
+ },
+ {
+  "id": "towns-inverness-boathouse",
+  "name": "Brock Schreiber's boathouse",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.85073,
+  "lat": 38.09783,
+  "precision": "area",
+  "locationBasis": "Inverness shore beside S.S. Point Reyes, OSM node 6534579072",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Small steamboats took day trippers down the bay to secluded beaches. They left from Brock Schreiber's boathouse, which has been preserved",
+    "source": "Inverness, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Inverness,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-inverness"
+   }
+  ]
+ },
+ {
+  "id": "towns-inverness-post-office",
+  "name": "Inverness post office",
+  "altNames": [],
+  "kind": "post-office",
+  "lon": -122.8569377,
+  "lat": 38.1010337,
+  "precision": "area",
+  "locationBasis": "Inverness, OSM node 150973394",
+  "from": 1897,
+  "to": null,
+  "dateBasis": "first post office opened in 1897",
+  "quotes": [
+   {
+    "text": "The first post office opened in 1897.",
+    "source": "Inverness, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Inverness,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-inverness"
+   }
+  ]
+ },
+ {
+  "id": "towns-muir-beach",
+  "name": "Muir Beach",
+  "altNames": [
+   "Bello Beach",
+   "Big Lagoon"
+  ],
+  "kind": "village",
+  "lon": -122.5813667,
+  "lat": 37.8621493,
+  "precision": "exact",
+  "locationBasis": "OSM node 150954734",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The subdivision of homes was formerly called Bello Beach, and the beach itself was formerly called Big Lagoon after a freshwater lagoon that was located where the parking lot is now.",
+    "source": "Muir Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Muir_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-muir-beach"
+   },
+   {
+    "text": "it was named after Muir Woods National Monument to capitalize on the latter's popularity.",
+    "source": "Muir Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Muir_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-muir-beach"
+   }
+  ]
+ },
+ {
+  "id": "towns-dillon-beach",
+  "name": "Dillon Beach",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.9652768,
+  "lat": 38.2507515,
+  "precision": "exact",
+  "locationBasis": "OSM node 150936524",
+  "from": 1888,
+  "to": null,
+  "dateBasis": "in 1888, he built an 11 bedroom hotel, restaurant, and general store",
+  "quotes": [
+   {
+    "text": "In 1856 Mr. Dillon crossed the plains to California and settled near his present farm, but did not take up his residence on the land he now owns until 1859.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 490,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "He resides on a beautiful ranch of nine hundred and six acres, which fringes the shores of the Pacific ocean.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 490,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "in 1888, he built an 11 bedroom hotel, restaurant, and general store. This is the Dillon Beach Resort in operation today.",
+    "source": "Dillon Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Dillon_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-dillon-beach"
+   },
+   {
+    "text": "In 1903, Dillon sold out to John Keegan with the agreement that the beach would always be named Dillon Beach.",
+    "source": "Dillon Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Dillon_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-dillon-beach"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-larkspur",
+  "name": "Larkspur",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.5352539,
+  "lat": 37.9340915,
+  "precision": "exact",
+  "locationBasis": "OSM node 150964342",
+  "from": 1887,
+  "to": null,
+  "dateBasis": "laid out the town in 1887",
+  "quotes": [
+   {
+    "text": "Charles W. Wright laid out the town in 1887. The first post office opened in 1891. Larkspur incorporated in 1908.",
+    "source": "Larkspur, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Larkspur,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-larkspur"
+   }
+  ]
+ },
+ {
+  "id": "towns-blue-rock",
+  "name": "Blue Rock building",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.53538,
+  "lat": 37.93435,
+  "precision": "area",
+  "locationBasis": "Larkspur downtown, OSM node 368171921",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The historic Blue Rock building, originally opened in the 1890's, is currently home to popular restaurant The Left Bank.",
+    "source": "Larkspur, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Larkspur,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-larkspur"
+   }
+  ]
+ },
+ {
+  "id": "towns-escalle",
+  "name": "Escalle",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.54499,
+  "lat": 37.94326,
+  "precision": "exact",
+  "locationBasis": "GNIS 253368",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Escalle is named after a 19th-century French immigrant.",
+    "source": "Larkspur, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Larkspur,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-larkspur"
+   }
+  ]
+ },
+ {
+  "id": "towns-corte-madera",
+  "name": "Corte Madera",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.527475,
+  "lat": 37.9254806,
+  "precision": "exact",
+  "locationBasis": "OSM node 150959473",
+  "from": 1875,
+  "to": null,
+  "dateBasis": "By 1875, the North Pacific Coast Railroad set its tracks through Corte Madera",
+  "quotes": [
+   {
+    "text": "The first post office in Corte Madera opened in 1878, and closed in 1880. The Adams post office opened in 1902, and changed its name later that year to Corte Madera.",
+    "source": "Corte Madera, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Corte_Madera,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-corte-madera"
+   },
+   {
+    "text": "By 1875, the North Pacific Coast Railroad set its tracks through Corte Madera, allowing flatcars to haul lumber",
+    "source": "Corte Madera, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Corte_Madera,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-corte-madera"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-adams-hotel",
+  "name": "Adams's hotel",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.527475,
+  "lat": 37.9254806,
+  "precision": "area",
+  "locationBasis": "Corte Madera, OSM node 150959473",
+  "from": 1898,
+  "to": null,
+  "dateBasis": "built in 1898",
+  "quotes": [
+   {
+    "text": "The first business structure in Corte Madera was a hotel and tavern just south of the train station, built by Jerry Adams of Switzerland in 1898.",
+    "source": "Corte Madera, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Corte_Madera,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-corte-madera"
+   }
+  ]
+ },
+ {
+  "id": "towns-holy-innocents",
+  "name": "Holy Innocents church",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.527475,
+  "lat": 37.9254806,
+  "precision": "area",
+  "locationBasis": "Corte Madera, OSM node 150959473",
+  "from": 1901,
+  "to": null,
+  "dateBasis": "built in 1901",
+  "quotes": [
+   {
+    "text": "the dramatic triangular-peaked Holy Innocents church built in 1901 at the northeastern corner of Old Corte Madera Square still stands",
+    "source": "Corte Madera, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Corte_Madera,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-corte-madera"
+   }
+  ]
+ },
+ {
+  "id": "towns-san-anselmo",
+  "name": "San Anselmo",
+  "altNames": [
+   "Junction"
+  ],
+  "kind": "village",
+  "lon": -122.561503,
+  "lat": 37.9744323,
+  "precision": "exact",
+  "locationBasis": "OSM node 150980690",
+  "from": 1874,
+  "to": null,
+  "dateBasis": "in 1874 the newly built San Anselmo station",
+  "quotes": [
+   {
+    "text": "until 1874, when the North Pacific Coast Railroad (NPC) added to its line a spur track from the newly built San Anselmo station to San Rafael.",
+    "source": "San Anselmo, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Anselmo,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-san-anselmo"
+   },
+   {
+    "text": "For a few years, the town was listed on railroad maps as \"Junction\", but in 1883 the name San Anselmo came back into use. The San Anselmo post office opened in 1892.",
+    "source": "San Anselmo, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Anselmo,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-san-anselmo"
+   },
+   {
+    "text": "Wealthy individuals displaced from San Francisco moved to their summer homes in San Anselmo, making them their permanent residences.",
+    "source": "San Anselmo, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/San_Anselmo,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-san-anselmo"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-belvedere",
+  "name": "Belvedere",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.462699,
+  "lat": 37.8663951,
+  "precision": "exact",
+  "locationBasis": "OSM node 150973759",
+  "from": 1896,
+  "to": null,
+  "dateBasis": "incorporated as a city in 1896",
+  "quotes": [
+   {
+    "text": "Belvedere incorporated as a city in 1896. Its first post office was opened in 1897. It was formerly home to a fish cannery.",
+    "source": "Belvedere, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Belvedere,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-belvedere"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-belvedere-church",
+  "name": "Presbyterian Church",
+  "altNames": [
+   "Belvedere City Hall"
+  ],
+  "kind": "landmark",
+  "lon": -122.46525,
+  "lat": 37.87409,
+  "precision": "exact",
+  "locationBasis": "now Belvedere City Hall, OSM node 368171881",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Belvedere's City Hall was originally a Presbyterian Church. It was moved to its present location on San Rafael Avenue in 1949.",
+    "source": "Belvedere, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Belvedere,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-belvedere"
+   }
+  ]
+ },
+ {
+  "id": "towns-rey-house",
+  "name": "Valentine Rey House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.46028,
+  "lat": 37.865,
+  "precision": "exact",
+  "locationBasis": "OSM way 968601102",
+  "from": 1893,
+  "to": null,
+  "dateBasis": "built in 1893",
+  "quotes": [
+   {
+    "text": "The Valentine Rey House, designed by Willis Polk and built in 1893, is listed on the National Register of Historic Places.",
+    "source": "Belvedere, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Belvedere,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-belvedere"
+   }
+  ]
+ },
+ {
+  "id": "towns-lyford-house",
+  "name": "Lyford House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.49723,
+  "lat": 37.89417,
+  "precision": "exact",
+  "locationBasis": "OSM way 123978409",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Benjamin and Hilarita Lyford House, formerly located on their dairy farm on Strawberry Point",
+    "source": "Tiburon, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tiburon,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-tiburon"
+   }
+  ]
+ },
+ {
+  "id": "towns-marin-city",
+  "name": "Marin City",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.5091404,
+  "lat": 37.868538,
+  "precision": "exact",
+  "locationBasis": "OSM node 150956383",
+  "from": 1942,
+  "to": null,
+  "dateBasis": "rapidly built during 1942",
+  "quotes": [
+   {
+    "text": "The thousands of laborers who worked here were largely housed in a nearby community constructed for them called Marin City.",
+    "source": "Sausalito, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Sausalito,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-sausalito"
+   },
+   {
+    "text": "Prior to World War II, this area was occupied by a dairy farm and a handful of families.",
+    "source": "Marin City, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marin_City,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-marin-city"
+   },
+   {
+    "text": "Marin City was rapidly built during 1942 in order to house 6,000 of the 20,000 workers who migrated from all over the United States, attracted by the defense jobs at Marinship",
+    "source": "Marin City, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Marin_City,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-marin-city"
+   }
+  ]
+ },
+ {
+  "id": "towns-sausalito-fountain-house",
+  "name": "Fountain House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.485469,
+  "lat": 37.8590272,
+  "precision": "area",
+  "locationBasis": "Sausalito, OSM node 150948838",
+  "from": 1850,
+  "to": null,
+  "dateBasis": "erected during this year; the same passage: also built in 1850",
+  "quotes": [
+   {
+    "text": "A man by the name of McCormack erected the first hotel of the place during this year, and called it the \"Fountain House,\"",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 387,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser-p387-image"
+   },
+   {
+    "text": "he was also the builder of the first government store at this place, which was also built in 1850.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 387,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-sausalito-methodist",
+  "name": "Methodist church",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.485469,
+  "lat": 37.8590272,
+  "precision": "area",
+  "locationBasis": "Sausalito, OSM node 150948838",
+  "from": 1872,
+  "to": null,
+  "dateBasis": "erected in 1872",
+  "quotes": [
+   {
+    "text": "The only church building in the township is one erected by the Methodists in 1872 at Saucelito. It is small, and services are not held in it regularly.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 398,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ },
+ {
+  "id": "towns-black-point",
+  "name": "Black Point",
+  "altNames": [],
+  "kind": "settlement",
+  "lon": -122.5058259,
+  "lat": 38.1104021,
+  "precision": "exact",
+  "locationBasis": "OSM node 150978148",
+  "from": 1853,
+  "to": null,
+  "dateBasis": "In 1851 ... settlers began to settle on Black Point two years later",
+  "quotes": [
+   {
+    "text": "In 1851 a man by the name of Day located on what is known as Day's Island, and the settlers began to settle on Black Point two years later",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 295,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "A few schooners were built at this place, but it is not known now by whom, and the knees for the man-of-war \"Saginaw,\"",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 295,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser-p295-image"
+   }
+  ]
+ },
+ {
+  "id": "towns-our-house",
+  "name": "Our House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.5058259,
+  "lat": 38.1104021,
+  "precision": "area",
+  "locationBasis": "Black Point, OSM node 150978148",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Henry Jones and Peter Smith kept the first public house in the township, giving it the name \"Our House,\" and they had a store and saloon in connection with it.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 295,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser-p295-image"
+   }
+  ]
+ },
+ {
+  "id": "towns-novato-hamlet",
+  "name": "Novato",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.5681191,
+  "lat": 38.1061979,
+  "precision": "exact",
+  "locationBasis": "OSM node 150973078",
+  "from": 1856,
+  "to": null,
+  "dateBasis": "post-office was established here February 2, 1856",
+  "quotes": [
+   {
+    "text": "This hamlet consists of a few houses bordering the roadside, of which one is used as a store, two as saloons, one as a blacksmith shop, one as a meat market.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 295,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "The post-office was established here February 2, 1856, with Henry F. Jones as postmaster, and was discontinued January 14, 1860. It was re-established as Black Point, January 11, 1865",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 295,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "towns-st-vincents",
+  "name": "St. Vincent's School",
+  "altNames": [],
+  "kind": "school",
+  "lon": -122.52438,
+  "lat": 38.03485,
+  "precision": "exact",
+  "locationBasis": "OSM way 116926232",
+  "from": 1855,
+  "to": null,
+  "dateBasis": "in 1855 founded a school",
+  "quotes": [
+   {
+    "text": "the Sisters of Charity in 1855 founded a school",
+    "source": "St. Vincent's School for Boys",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/listedresources/Detail/630",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-ohp-630"
+   }
+  ]
+ },
+ {
+  "id": "towns-dixie-schoolhouse",
+  "name": "Dixie Schoolhouse",
+  "altNames": [],
+  "kind": "school",
+  "lon": -122.54623,
+  "lat": 38.02933,
+  "precision": "exact",
+  "locationBasis": "OSM way 255397616",
+  "from": 1864,
+  "to": null,
+  "dateBasis": "in 1864 he donated a site to have the Dixie School built",
+  "quotes": [
+   {
+    "text": "DIXIE SCHOOLHOUSE",
+    "source": "California Historical Resources: Marin",
+    "author": null,
+    "publisher": "California Office of Historic Preservation",
+    "year": null,
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/listedresources/?view=county&criteria=21",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-ohp-marin"
+   },
+   {
+    "text": "in 1864 he donated a 3⁄4-acre site next to Miller Creek to have the Dixie School built upon it. The building still stands but has been relocated in front of Miller Creek Middle school",
+    "source": "Lucas Valley-Marinwood, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lucas_Valley-Marinwood,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-lucas-valley-marinwood"
+   }
+  ]
+ },
+ {
+  "id": "towns-marinwood",
+  "name": "Marinwood",
+  "altNames": [],
+  "kind": "village",
+  "lon": -122.5445937,
+  "lat": 38.0328458,
+  "precision": "exact",
+  "locationBasis": "OSM node 150933325",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "James Miller, of Irish descent, … In 1846 he purchased 680 acres (2.8 km2) of land from Timothy Murphy",
+    "source": "Lucas Valley-Marinwood, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lucas_Valley-Marinwood,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-lucas-valley-marinwood"
+   },
+   {
+    "text": "The land encompassed present-day Marinwood and a creek which was later named Miller Creek.",
+    "source": "Lucas Valley-Marinwood, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lucas_Valley-Marinwood,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-lucas-valley-marinwood"
+   },
+   {
+    "text": "In the 1950s and 1960s, suburbia came to Marinwood. It was brought partly on the shoulders of modernist builder/developer Joseph Eichler.",
+    "source": "Lucas Valley-Marinwood, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lucas_Valley-Marinwood,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-lucas-valley-marinwood"
+   }
+  ]
+ },
+ {
+  "id": "towns-miller-hall",
+  "name": "Miller Hall",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.5445937,
+  "lat": 38.0328458,
+  "precision": "area",
+  "locationBasis": "Marinwood, OSM node 150933325",
+  "from": null,
+  "to": 1935,
+  "dateBasis": "sold 1935, tore down Miller Hall later that year",
+  "quotes": [
+   {
+    "text": "He rebuilt an old adobe on a hill where the Miller Creek condominiums are located and called it Miller Hall.",
+    "source": "Lucas Valley-Marinwood, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lucas_Valley-Marinwood,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-lucas-valley-marinwood"
+   },
+   {
+    "text": "The family tore down Miller Hall later that year.",
+    "source": "Lucas Valley-Marinwood, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Lucas_Valley-Marinwood,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-lucas-valley-marinwood"
+   }
+  ]
+ },
+ {
+  "id": "towns-dillon-beach-hotel",
+  "name": "Dillon's hotel",
+  "altNames": [
+   "Dillon Beach Resort"
+  ],
+  "kind": "resort",
+  "lon": -122.9652,
+  "lat": 38.24997,
+  "precision": "approximate",
+  "locationBasis": "OSM way 843627670, Dillon Beach Resort",
+  "from": 1888,
+  "to": null,
+  "dateBasis": "in 1888, he built",
+  "quotes": [
+   {
+    "text": "in 1888, he built an 11 bedroom hotel, restaurant, and general store.",
+    "source": "Dillon Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Dillon_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-dillon-beach"
+   }
+  ]
+ },
+ {
+  "id": "towns-dillon-beach-college",
+  "name": "College of the Pacific",
+  "altNames": [],
+  "kind": "school",
+  "lon": -122.96627,
+  "lat": 38.24657,
+  "precision": "exact",
+  "locationBasis": "OSM node 358777900, marine station",
+  "from": 1933,
+  "to": null,
+  "dateBasis": "operated from 1933",
+  "quotes": [
+   {
+    "text": "The College of the Pacific operated from 1933 until some time in the 1980s. It stood between Portola Beach and Lawsons Landing",
+    "source": "Dillon Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Dillon_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-dillon-beach"
+   }
+  ]
+ },
+ {
+  "id": "towns-bertrands-hotel",
+  "name": "Bertrand's Hotel",
+  "altNames": [],
+  "kind": "resort",
+  "lon": -122.75945,
+  "lat": 38.05021,
+  "precision": "area",
+  "locationBasis": "GNIS 252816",
+  "from": 1886,
+  "to": 1916,
+  "dateBasis": "replaced the next year after 1885; hotel burned down in 1916",
+  "quotes": [
+   {
+    "text": "Bertrand's Hotel became a favorite of city-dwellers who traveled to the country",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 351,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   },
+   {
+    "text": "It was the location of a 42 room resort hotel catering to fishermen and hunters. The hotel burned down in 1916.",
+    "source": "Tocaloma, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tocaloma,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "towns-wiki-tocaloma"
+   }
+  ]
+ },
+ {
+  "id": "towns-sacred-heart-church",
+  "name": "Sacred Heart Church",
+  "altNames": [
+   "Sacred Heart Catholic Church"
+  ],
+  "kind": "landmark",
+  "lon": -122.79085,
+  "lat": 38.04449,
+  "precision": "exact",
+  "locationBasis": "OSM way 1160308322",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "directly across Highway 1 from the Sacred Heart Catholic Church",
+    "source": "A Good Life: Dairy Farming in the Olema Valley",
+    "author": "D. S. (Dewey) Livingston",
+    "publisher": "National Park Service",
+    "year": 1995,
+    "page": 287,
+    "url": "https://npshistory.com/publications/pore/hrs-dairy-beef-ranches.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "towns-livingston-olema"
+   }
+  ]
+ },
+ {
+  "id": "towns-point-reyes-house",
+  "name": "Point Reyes House",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.7880459,
+  "lat": 38.0407566,
+  "precision": "area",
+  "locationBasis": "Olema, OSM node 150938399",
+  "from": 1859,
+  "to": 1876,
+  "dateBasis": "erected 1859, burned April 27, 1876",
+  "quotes": [
+   {
+    "text": "erected a hotel, which he called the \"Point Reyes House,\"",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 278,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   },
+   {
+    "text": "Both the former hotels were destroyed by fire",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": 279,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "towns-munro-fraser"
+   }
+  ]
+ }
+]

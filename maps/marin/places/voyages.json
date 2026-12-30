@@ -1,0 +1,1389 @@
+[
+ {
+  "id": "voyages-drake-landing",
+  "name": "Drakes Bay theory",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.9422,
+  "lat": 38.0474,
+  "precision": "area",
+  "locationBasis": "GNIS 222588 Drakes Estero",
+  "from": 1579,
+  "to": 1579,
+  "dateBasis": "Francis Drake's California Landing in 1579",
+  "quotes": [
+   {
+    "text": "The location has been debated since federal surveys of the coast began in the 1850s, and historians have not reached a consensus.",
+    "source": "Drake in California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "rights": "open",
+    "type": "wikipedia",
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Drake_in_California",
+    "capture": "voyages-wiki-drake.txt"
+   },
+   {
+    "text": "identifying Drakes Bay as the most likely site of Francis Drake's California Landing in 1579",
+    "source": "Drakes Bay National Historic Landmark Dedication",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2016,
+    "rights": "public-domain",
+    "type": "agency",
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/news/newsreleases_20161012_drakes_nhl_dedication.htm",
+    "capture": "voyages-nps-nhl.txt"
+   },
+   {
+    "text": "Darby also points to geographical details in the narratives, including white cliffs and a group of islands where seals were hunted, which she says fit the Oregon coast as well as Drakes Bay and the Farallon Islands.",
+    "source": "Drake in California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "rights": "open",
+    "type": "wikipedia",
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Drake_in_California",
+    "capture": "voyages-wiki-drake.txt"
+   },
+   {
+    "text": "Able men like Burney, Davidson, Tuthill, and Stillman have maintained that Drake anchored within the Golden Gate, against the contrary opinions of other able men like Humboldt, … and Hittell.",
+    "source": "History of California, Vol. 1",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1884,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 90,
+    "url": "https://archive.org/details/bancrofthistcal01bancroft",
+    "capture": "voyages-bancroft1-drake.txt"
+   },
+   {
+    "text": "This country our Generall named Albion, and that for two causes ; the one in respect of the white bancks and cliffes, which lie toward the sea",
+    "source": "The World Encompassed by Sir Francis Drake",
+    "author": null,
+    "publisher": "Hakluyt Society",
+    "year": 1854,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 132,
+    "url": "https://archive.org/details/worldencompassed16drak",
+    "capture": "voyages-we-albion.txt"
+   },
+   {
+    "text": "In 38 deg. 30 min. we fell with a conuenient and fit harborough",
+    "source": "The World Encompassed by Sir Francis Drake",
+    "author": null,
+    "publisher": "Hakluyt Society",
+    "year": 1854,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 115,
+    "url": "https://archive.org/details/worldencompassed16drak",
+    "capture": "voyages-we-albion.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-drake-bolinas",
+  "name": "Bolinas Lagoon theory",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.6811,
+  "lat": 37.9183,
+  "precision": "area",
+  "locationBasis": "GNIS 219605",
+  "from": 1579,
+  "to": 1579,
+  "dateBasis": "Drake's landing site",
+  "quotes": [
+   {
+    "text": "In 1974, Aubrey Neasham and William Pritchard wrote in support of Bolinas Lagoon … as Drake's landing site.",
+    "source": "Fringe theories on the location of New Albion",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "rights": "open",
+    "type": "wikipedia",
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Fringe_theories_on_the_location_of_New_Albion",
+    "capture": "voyages-wiki-fringe.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-drake-quentin",
+  "name": "Point San Quentin theory",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.4794,
+  "lat": 37.9435,
+  "precision": "area",
+  "locationBasis": "GNIS 230876",
+  "from": 1579,
+  "to": 1579,
+  "dateBasis": "Drake's New Albion",
+  "quotes": [
+   {
+    "text": "Robert H. Power (1926–1991), co-owner of the Nut Tree in Vacaville, CA, promoted the idea that Drake's New Albion was inside San Francisco Bay near Point San Quentin.",
+    "source": "Fringe theories on the location of New Albion",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "rights": "open",
+    "type": "wikipedia",
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Fringe_theories_on_the_location_of_New_Albion",
+    "capture": "voyages-wiki-fringe.txt"
+   },
+   {
+    "text": "Among the problems with Power's idea is the difficulty of sailors finding San Francisco Bay from the ocean",
+    "source": "Fringe theories on the location of New Albion",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": 2026,
+    "rights": "open",
+    "type": "wikipedia",
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Fringe_theories_on_the_location_of_New_Albion",
+    "capture": "voyages-wiki-fringe.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-cermeno-wreck",
+  "name": "San Agustin wreck",
+  "altNames": [
+   "San Agustín"
+  ],
+  "kind": "shipwreck",
+  "lon": -122.8986,
+  "lat": 38.0283,
+  "precision": "area",
+  "locationBasis": "GNIS 1723225 Limantour Beach; wreck site not located",
+  "from": 1595,
+  "to": 1595,
+  "dateBasis": "wrecked in tamál-húye in November 1595",
+  "quotes": [
+   {
+    "text": "Of Cermeñon's adventures we know only that his vessel ran aground on a lee shore behind what was later called Point Reyes, leaving on the land a large quantity of wax and silk in boxes.",
+    "source": "History of California, Vol. 1",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1884,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 96,
+    "url": "https://archive.org/details/bancrofthistcal01bancroft",
+    "capture": "voyages-bancroft1-p96-image.txt"
+   },
+   {
+    "text": "At Drake's Bay his vessel, the San Agustin, was driven on the coast and wrecked, the crew escaping to Mexico in two barks built from the planks of the ship.",
+    "source": "Spanish Exploration in the Southwest, 1542-1706",
+    "author": "Herbert Eugene Bolton",
+    "publisher": "Charles Scribner's Sons",
+    "year": 1916,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 44,
+    "url": "https://archive.org/details/spanishexplorat00bolt",
+    "capture": "voyages-bolton-vizcaino.txt"
+   },
+   {
+    "text": "wrecked in tamál-húye in November 1595 while en route from the Philippines",
+    "source": "Cross-Cultural Encounters in Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2023,
+    "rights": "copyright",
+    "type": "agency",
+    "page": null,
+    "url": "https://home.nps.gov/articles/cross-cultural-encounters-in-point-reyes-national-seashore.htm",
+    "capture": "voyages-nps-cross.txt"
+   },
+   {
+    "text": "The fully-loaded Spanish Galleon, San Agustin, headed for Acapulco was shipwrecked in Drakes Bay, Califonia in 1595. A large cargo of porcelain was aboard.",
+    "source": "16th Century Contact Materials Collection",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": 2023,
+    "rights": "public-domain",
+    "type": "agency",
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/collections-museum-cultural-archeology-contact.htm",
+    "capture": "voyages-nps-contact.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-vizcaino-reyes",
+  "name": "Point Reyes",
+  "altNames": [
+   "Punta de los Reyes"
+  ],
+  "kind": "landmark",
+  "lon": -123.0028,
+  "lat": 37.9952,
+  "precision": "exact",
+  "locationBasis": "GNIS 230867",
+  "from": 1603,
+  "to": null,
+  "dateBasis": "She anchored, January 7, 1603, behind a point of land called Punta de los Reyes",
+  "quotes": [
+   {
+    "text": "El Morro de los Reyes is of course Point Reyes, and Puerto de Don Gaspar is Reyes Bay, or Drake's Bay.",
+    "source": "Spanish Exploration in the Southwest, 1542-1706",
+    "author": "Herbert Eugene Bolton",
+    "publisher": "Charles Scribner's Sons",
+    "year": 1916,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 94,
+    "url": "https://archive.org/details/spanishexplorat00bolt",
+    "capture": "voyages-bolton-vizcaino.txt"
+   },
+   {
+    "text": "This name was conferred upon the point by General Sebastian Viscaiño in 1602",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 100,
+    "capture": "voyages-mf-p100-image.txt"
+   },
+   {
+    "text": "Its name literally translated is the \" Point of the King.\"",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 100,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-drake.txt"
+   }
+  ],
+  "fromIs": "first-mention"
+ },
+ {
+  "id": "voyages-vizcaino-anchorage",
+  "name": "Puerto de Don Gaspar",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.9617,
+  "lat": 38.0274,
+  "precision": "area",
+  "locationBasis": "GNIS 222587 Drakes Beach",
+  "from": 1603,
+  "to": 1603,
+  "dateBasis": "January 1603 anchorage",
+  "quotes": [
+   {
+    "text": "As we were sailing, two canoes, with an Indian in each, came out from the bay calling to us to come to the port",
+    "source": "Spanish Exploration in the Southwest, 1542-1706",
+    "author": "Herbert Eugene Bolton",
+    "publisher": "Charles Scribner's Sons",
+    "year": 1916,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 95,
+    "url": "https://archive.org/details/spanishexplorat00bolt",
+    "capture": "voyages-bolton-vizcaino.txt"
+   },
+   {
+    "text": "the chief pilot, with the San Diego, was Francisco de Bolanos, who had been wrecked with Cermeno at Drake's Bay in 1595.",
+    "source": "Spanish Exploration in the Southwest, 1542-1706",
+    "author": "Herbert Eugene Bolton",
+    "publisher": "Charles Scribner's Sons",
+    "year": 1916,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 45,
+    "url": "https://archive.org/details/spanishexplorat00bolt",
+    "capture": "voyages-bolton-vizcaino.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-ayala-sausalito",
+  "name": "Ayala anchorage",
+  "altNames": [
+   "San Carlos"
+  ],
+  "kind": "landing",
+  "lon": -122.4792,
+  "lat": 37.8566,
+  "precision": "approximate",
+  "locationBasis": "Source: off what is now Sausalito; GNIS 232604",
+  "from": 1775,
+  "to": 1775,
+  "dateBasis": "August 5, 1775",
+  "quotes": [
+   {
+    "text": "Skirting the northern shore, the first ship cast anchor in the waters of San Francisco bay … off what is now Sausalito.",
+    "source": "The Beginnings of San Francisco",
+    "author": "Zoeth Skinner Eldredge",
+    "publisher": "Zoeth S. Eldredge",
+    "year": 1912,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 45,
+    "url": "https://archive.org/details/beginningsofsanf01eldr",
+    "capture": "voyages-beginnings-ayala.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-ayala-carmelita",
+  "name": "Ensenada del Carmelita",
+  "altNames": [
+   "Richardson's Bay"
+  ],
+  "kind": "landing",
+  "lon": -122.4975,
+  "lat": 37.878,
+  "precision": "area",
+  "locationBasis": "Source: Richardson's bay; GNIS 235587 Strawberry Point",
+  "from": 1775,
+  "to": 1775,
+  "dateBasis": "Log of the San Carlos, August 1775",
+  "quotes": [
+   {
+    "text": "He called this harbor “Carmelita,” because in it was a rock resembling a friar of that order. There was in its vicinity an Indian village",
+    "source": "The March of Portola and the Log of the San Carlos",
+    "author": "Zoeth S. Eldredge and E. J. Molera",
+    "publisher": "California Promotion Committee",
+    "year": 1909,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 56,
+    "url": "https://archive.org/details/marchofportolalo0000zoet",
+    "capture": "voyages-eldredge-p56-image.txt"
+   },
+   {
+    "text": "Ayala named it Ensenada del Carmelita because of a rock in it that resembled a friar of that order.",
+    "source": "The Beginnings of San Francisco",
+    "author": "Zoeth Skinner Eldredge",
+    "publisher": "Zoeth S. Eldredge",
+    "year": 1912,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 46,
+    "url": "https://archive.org/details/beginningsofsanf01eldr",
+    "capture": "voyages-beginnings-ayala.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-bodega-tomales",
+  "name": "Tomales Bay",
+  "altNames": [
+   "Puerto de la Bodega"
+  ],
+  "kind": "landing",
+  "lon": -122.9875,
+  "lat": 38.2327,
+  "precision": "approximate",
+  "locationBasis": "GNIS 236443 Tomales Point",
+  "from": 1775,
+  "to": 1775,
+  "dateBasis": "They anchored October 3d",
+  "quotes": [
+   {
+    "text": "They anchored October 3d, and without landing held friendly intercourse with the natives, who came out to them on rafts.",
+    "source": "History of California, Vol. 1",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1884,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 243,
+    "url": "https://archive.org/details/bancrofthistcal01bancroft",
+    "capture": "voyages-bancroft1-bodega.txt"
+   },
+   {
+    "text": "On the 4th of October, at two in the morning, on the first flow of the tide, in a contrary direction to that of the currents, the sea ran so high that our whole ship was entirely covered by it",
+    "source": "Voyage of the Sonora",
+    "author": "Francisco Antonio Mourelle",
+    "publisher": "Thomas C. Russell",
+    "year": 1920,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 56,
+    "url": "https://archive.org/details/bcbooks-1.0225974",
+    "capture": "voyages-mourelle-bodega.txt"
+   },
+   {
+    "text": "De la Bodega regarded Tomales Bay as the mouth of a large river",
+    "source": "Voyage of the Sonora",
+    "author": "Thomas C. Russell",
+    "publisher": "Thomas C. Russell",
+    "year": 1920,
+    "rights": "public-domain",
+    "type": "book",
+    "page": null,
+    "url": "https://archive.org/details/bcbooks-1.0225974",
+    "capture": "voyages-mourelle-bodega.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-name-tamalpais",
+  "name": "Mount Tamalpais",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.5912,
+  "lat": 37.9262,
+  "precision": "exact",
+  "locationBasis": "GNIS 235989",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The name is said to have originated in the fact that this region was formerly the residence of the Tamal Indians",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 91,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-tamalpais.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-name-quentin",
+  "name": "Marin and Quintin",
+  "altNames": [],
+  "kind": "landmark",
+  "lon": -122.485,
+  "lat": 37.9413,
+  "precision": "area",
+  "locationBasis": "GNIS 232465 San Quentin",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "two gentile chieftains who were destined to give their names to the county and one of its best known points. I have been unable to find any contemporary evidence of these events, or of the existence of any such chieftains.",
+    "source": "History of California, Vol. 2",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1885,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 598,
+    "url": "https://archive.org/details/bancrofthistcal00bancroft",
+    "capture": "voyages-bancroft2-p598-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-russian-drake",
+  "name": "Albatross anchorage",
+  "altNames": [],
+  "kind": "landing",
+  "lon": -122.9617,
+  "lat": 38.0274,
+  "precision": "area",
+  "locationBasis": "Source: Drake Bay; GNIS 222587 Drakes Beach",
+  "from": 1810,
+  "to": 1811,
+  "dateBasis": "end of November 1810; 11th of May 1811",
+  "quotes": [
+   {
+    "text": "At Drake Bay at the end of November he found the O'Cain, the Isabella, and the Mercury.",
+    "source": "History of California, Vol. 2",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1885,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 93,
+    "url": "https://archive.org/details/bancrofthistcal00bancroft",
+    "capture": "voyages-bancroft2-drakebay.txt"
+   },
+   {
+    "text": "Here the two vessels remained a month, often communicating with the different gangs of hunters by means of boats.",
+    "source": "History of California, Vol. 2",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1885,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 94,
+    "url": "https://archive.org/details/bancrofthistcal00bancroft",
+    "capture": "voyages-bancroft2-drakebay.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-russian-bonita",
+  "name": "Point Bonita canoes",
+  "altNames": [
+   "Pt Bonete"
+  ],
+  "kind": "other",
+  "lon": -122.5286,
+  "lat": 37.816,
+  "precision": "area",
+  "locationBasis": "GNIS 253767; canoes reported between Point Bonita and San Antonio",
+  "from": 1810,
+  "to": 1811,
+  "dateBasis": "Sept. 10, 1810; May 30, 1811",
+  "quotes": [
+   {
+    "text": "A big vessel at Bodega, and many canoes between Pt Bonete and San Antonio.",
+    "source": "History of California, Vol. 2",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1885,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 95,
+    "url": "https://archive.org/details/bancrofthistcal00bancroft",
+    "capture": "voyages-bancroft2-canoes.txt"
+   },
+   {
+    "text": "The Aleuts also were seen hunting on the bay of San Francisco, whither they had carried their bidarkas overland",
+    "source": "History of California, Vol. 2",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1885,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 81,
+    "url": "https://archive.org/details/bancrofthistcal00bancroft",
+    "capture": "voyages-bancroft2-canoes.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-mission-rafael",
+  "name": "Mission San Rafael",
+  "altNames": [
+   "San Rafael Arcángel"
+  ],
+  "kind": "settlement",
+  "lon": -122.528,
+  "lat": 37.9747,
+  "precision": "approximate",
+  "locationBasis": "OSM node 358838550",
+  "from": 1817,
+  "to": 1834,
+  "dateBasis": "It was in 1817; 'decree of secularization' in 1834",
+  "quotes": [
+   {
+    "text": "It was in 1817 that the Spaniards founded their first establishment north of San Francisco Bay.",
+    "source": "History of California, Vol. 2",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1885,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/bancrofthistcal00bancroft",
+    "page": 329,
+    "capture": "voyages-bancroft2-p329-image.txt"
+   },
+   {
+    "text": "founded the asistencia of San Rafael Arcangel, on the spot called by the natives Nanaguani.",
+    "source": "History of California, Vol. 2",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1885,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 330,
+    "url": "https://archive.org/details/bancrofthistcal00bancroft",
+    "capture": "voyages-bancroft2-rafael.txt"
+   },
+   {
+    "text": "By the end of 1820 the population had increased to 590.",
+    "source": "History of California, Vol. 2",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1885,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 330,
+    "url": "https://archive.org/details/bancrofthistcal00bancroft",
+    "capture": "voyages-bancroft2-rafael.txt"
+   },
+   {
+    "text": "After the 'decree of secularization' in 1834, the buildings gradually fell into ruin.",
+    "source": "Mission San Rafael Arcángel",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": 2026,
+    "rights": "copyright",
+    "type": "agency",
+    "page": null,
+    "url": "https://ohp.parks.ca.gov/ListedResources/Detail/220",
+    "capture": "voyages-chl220.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-olompali-fight",
+  "name": "Battle of Olompali",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -122.5799,
+  "lat": 38.1518,
+  "precision": "approximate",
+  "locationBasis": "OSM way 40183685 Olompali State Historic Park",
+  "from": 1846,
+  "to": 1846,
+  "dateBasis": "Bear Flag revolt, 1846",
+  "quotes": [
+   {
+    "text": "This fight at Olompali reflected no credit on Torre or his men, nor discredit on Ford and his little company",
+    "source": "History of California, Vol. 5",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1886,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 168,
+    "url": "https://archive.org/details/histofcaliforn05bancroft",
+    "capture": "voyages-bancroft5-olompali.txt"
+   },
+   {
+    "text": "we retreated to San Rafael, with one man killed and two wounded.",
+    "source": "History of California, Vol. 5",
+    "author": "Ramon Carrillo",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1886,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 166,
+    "url": "https://archive.org/details/histofcaliforn05bancroft",
+    "capture": "voyages-bancroft5-olompali.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-bear-rafael",
+  "name": "Point San Pedro",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -122.4469,
+  "lat": 37.9855,
+  "precision": "approximate",
+  "locationBasis": "GNIS 230875; landing at or near the point",
+  "from": 1846,
+  "to": 1846,
+  "dateBasis": "On Sunday, the 28th; Bear Flag revolt 1846",
+  "quotes": [
+   {
+    "text": "a landing at or near Point San Pedro, several miles from the mission.",
+    "source": "History of California, Vol. 5",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1886,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 171,
+    "url": "https://archive.org/details/histofcaliforn05bancroft",
+    "capture": "voyages-bancroft5-rafael.txt"
+   },
+   {
+    "text": "Kit Carson was sent with two or three companions to intercept them.",
+    "source": "History of California, Vol. 5",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1886,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 171,
+    "url": "https://archive.org/details/histofcaliforn05bancroft",
+    "capture": "voyages-bancroft5-rafael.txt"
+   },
+   {
+    "text": "Then they advanced, alighted from their horses, and from a distance of about fifty yards deliberately shot three of the strangers, who had landed and were approaching the mission.",
+    "source": "History of California, Vol. 5",
+    "author": "Hubert Howe Bancroft",
+    "publisher": "A. L. Bancroft & Co.",
+    "year": 1886,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 171,
+    "url": "https://archive.org/details/histofcaliforn05bancroft",
+    "capture": "voyages-bancroft5-rafael.txt"
+   },
+   {
+    "text": "who landed on what is now known as Point San Quentin.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 83,
+    "capture": "voyages-mf-bear.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-bear-sausalito",
+  "name": "Torre escape",
+  "altNames": [],
+  "kind": "conflict",
+  "lon": -122.4792,
+  "lat": 37.8566,
+  "precision": "approximate",
+  "locationBasis": "GNIS 232604 Sausalito Point",
+  "from": 1846,
+  "to": 1846,
+  "dateBasis": "Bear Flag revolt, 1846",
+  "quotes": [
+   {
+    "text": "When Fremont passed San Rafael in pursuit of Captain de la Torre's party, I had just left them, and he sent me word that he would drive them to Saucelito that night, when they could not escape unless they got my boats.",
+    "source": "History of Marin County, California",
+    "author": "William D. Phelps",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 84,
+    "capture": "voyages-mf-bear.txt"
+   },
+   {
+    "text": "Towards morning we heard them arrive, and to our surprise they were seen passing with a small boat from the shore to the launch",
+    "source": "History of Marin County, California",
+    "author": "William D. Phelps",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 84,
+    "capture": "voyages-mf-bear.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-olompali-adobe",
+  "name": "Olompali adobe",
+  "altNames": [],
+  "kind": "homestead",
+  "lon": -122.5799,
+  "lat": 38.1518,
+  "precision": "approximate",
+  "locationBasis": "OSM way 40183685 Olompali State Historic Park",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "About the time of the establishment of the mission in San Francisco, which we have already noted as having occurred in the year 1776, a party of Spaniards traveling northward in quest of discoveries by land arrived at Olompali",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 101,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-olompali.txt"
+   },
+   {
+    "text": "It was evidently built by the father of Camillo Ynitia, the last chief of the tribe.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 294,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-olompali.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-saucelito",
+  "name": "Rancho Saucelito",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.5025,
+  "lat": 37.8605,
+  "precision": "area",
+  "locationBasis": "GNIS 277597 Sausalito",
+  "from": 1835,
+  "to": null,
+  "dateBasis": "granted February 11, 1835; not granted to him until February 11, 1838",
+  "quotes": [
+   {
+    "text": "Guillermo Antonio Richardson, claimant for Saucelito, three square leagues in Marin county, granted February 11, 1835, by Juan B. Alvarado to José Antonio Galindo",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 192,
+    "capture": "voyages-mf-p192-image.txt"
+   },
+   {
+    "text": "in 1828, he made application for the Saucelito Ranch, which was not granted to him until February 11, 1838",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 111,
+    "capture": "voyages-mf-p111-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-reyes",
+  "name": "Rancho Punta de los Reyes",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.8686,
+  "lat": 38.0797,
+  "precision": "area",
+  "locationBasis": "GNIS 253775 Point Reyes Hill",
+  "from": 1836,
+  "to": null,
+  "dateBasis": "granted 1836",
+  "quotes": [
+   {
+    "text": "Bethuel Phelps, claimant for Punta Reyes, eight square leagues, in Marin county, granted March 17, 1836, by Nicolas Guiterrez to James Richard Berry",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 194,
+    "capture": "voyages-mf-p194-image.txt"
+   },
+   {
+    "text": "A. Randall, claimant for Punta de los Reyes, eleven square leagues, in Marin county, granted November 30, 1843, by Manuel Micheltorena to Antonio M. Osio",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 194,
+    "capture": "voyages-mf-p194-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-garcia",
+  "name": "Tomales and Baulinas",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.7881,
+  "lat": 38.0408,
+  "precision": "area",
+  "locationBasis": "GNIS 1659297 Olema",
+  "from": 1836,
+  "to": null,
+  "dateBasis": "granted 1836",
+  "quotes": [
+   {
+    "text": "Rafael Garcia, claimant for Tomales and Baulinas, two square leagues, in Marin County, granted March 19, 1836, by Nicolas Guiterrez to Rafael Garcia",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 192,
+    "capture": "voyages-mf-p192-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-baulines",
+  "name": "Rancho Las Baulines",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.6864,
+  "lat": 37.9094,
+  "precision": "area",
+  "locationBasis": "GNIS 277476 Bolinas",
+  "from": 1846,
+  "to": null,
+  "dateBasis": "granted 1846",
+  "quotes": [
+   {
+    "text": "Gregorio Briones, claimant for Las Baulines, two square leagues, in Marin county, granted February 11, 1846, by Pio Pico to G. Briones",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 194,
+    "capture": "voyages-mf-p194-image.txt"
+   },
+   {
+    "text": "As far back as the year 1834, we find that Rafael Garcia had located on the Baulinas rancho.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 112,
+    "capture": "voyages-mf-p112-image.txt"
+   },
+   {
+    "text": "His house was only partially adobe, the lumber for the wooden portion having been \"whip-sawed\" in the adjacent forests.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 264,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-briones.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-nicasio",
+  "name": "Rancho Nicasio",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.6986,
+  "lat": 38.0616,
+  "precision": "area",
+  "locationBasis": "GNIS 1659226 Nicasio",
+  "from": 1835,
+  "to": null,
+  "dateBasis": "granted 1835",
+  "quotes": [
+   {
+    "text": "Juan B. Alvarado, claimant for Nicasio, twenty square leagues, in Marin county, granted March 13, 1835, by José Figueroa to Teodocio Quilajuequi et al., Indians; claim filed March 1, 1853, rejected by the Commission September 25, 1855",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 194,
+    "capture": "voyages-mf-p194-image.txt"
+   },
+   {
+    "text": "claimants for Nicasio, ten square leagues, in Marin county, granted August 18, 1844, by Manuel Micheltorena to Pablo de la Guerra and Juan Cooper",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 193,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-grants.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-geronimo",
+  "name": "Rancho San Geronimo",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.6639,
+  "lat": 38.0133,
+  "precision": "area",
+  "locationBasis": "GNIS 232399 San Geronimo",
+  "from": 1844,
+  "to": null,
+  "dateBasis": "granted 1844",
+  "quotes": [
+   {
+    "text": "José M. Revere, claimant for San Geronimo, two square leagues, in Marin county, granted February 12, 1844, by Manuel Micheltorena to Rafael Cacho",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 194,
+    "capture": "voyages-mf-p194-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-herrera",
+  "name": "Rancho Cañada de Herrera",
+  "altNames": [
+   "Canada de Herrera"
+  ],
+  "kind": "ranch",
+  "lon": -122.5889,
+  "lat": 37.9872,
+  "precision": "area",
+  "locationBasis": "GNIS 277511 Fairfax",
+  "from": 1839,
+  "to": null,
+  "dateBasis": "granted 1839",
+  "quotes": [
+   {
+    "text": "Domingo Sais, claimant for Cañada de Herrera, one-half square league, in Marin county, granted August 10, 1839, by Manuel Jemino to D. Sais",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 192,
+    "capture": "voyages-mf-p192-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-cortemadera",
+  "name": "Rancho Corte Madera del Presidio",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.545,
+  "lat": 37.9061,
+  "precision": "area",
+  "locationBasis": "GNIS 1659128 Mill Valley",
+  "from": 1834,
+  "to": null,
+  "dateBasis": "granted 1834",
+  "quotes": [
+   {
+    "text": "claimants for Corte de Madera del Presidio, 1 square league, in Marin county, granted October 2d, 1834, by Jose Figueroa to Juan Reid",
+    "source": "Reports of Land Cases",
+    "author": "Ogden Hoffman",
+    "publisher": "Numa Hubert",
+    "year": 1862,
+    "rights": "public-domain",
+    "type": "book",
+    "page": null,
+    "url": "https://archive.org/details/reportsoflandcas01hoff",
+    "capture": "voyages-hof-grants.txt"
+   },
+   {
+    "text": "In 1834 he received a grant of the rancho \" Corte Madera del Presidio,\" where he erected a saw mill — the first in the county",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 110,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-saucelito.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-olompali",
+  "name": "Rancho Olompali",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.5799,
+  "lat": 38.1518,
+  "precision": "area",
+  "locationBasis": "OSM way 40183685 Olompali State Historic Park",
+  "from": 1843,
+  "to": null,
+  "dateBasis": "granted 1843",
+  "quotes": [
+   {
+    "text": "Camilo Ynitia, claimant for Olompali, two square leagues in Marin county, granted October 22, 1843, by Manuel Micheltorena",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 191,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-grants.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-gallinas",
+  "name": "San Pedro, Santa Margarita and Las Gallinas",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.5386,
+  "lat": 38.0205,
+  "precision": "area",
+  "locationBasis": "GNIS 252718 Las Gallinas",
+  "from": 1844,
+  "to": null,
+  "dateBasis": "granted 1844",
+  "quotes": [
+   {
+    "text": "claimant for San Pedro, Santa Margarita and Las Gallinas, 5 square leagues, in Marin county, granted February 14th, 1844, by Manuel Micheltorena to T. Murphy",
+    "source": "Reports of Land Cases",
+    "author": "Ogden Hoffman",
+    "publisher": "Numa Hubert",
+    "year": 1862,
+    "rights": "public-domain",
+    "type": "book",
+    "page": null,
+    "url": "https://archive.org/details/reportsoflandcas01hoff",
+    "capture": "voyages-hof-grants.txt"
+   },
+   {
+    "text": "Don Timoteo Murphy died in the year 1853, having devised his estate to his nephews",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 112,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-saucelito.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-quentin",
+  "name": "Rancho Punta de Quentin",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.5572,
+  "lat": 37.9522,
+  "precision": "area",
+  "locationBasis": "GNIS 1658892 Kentfield",
+  "from": 1840,
+  "to": null,
+  "dateBasis": "granted 1840",
+  "quotes": [
+   {
+    "text": "claimant for Punta de Quentin, 2 square leagues, in Marin county, granted September 24th, 1840, by Juan B. Alvarado to Juan B. R. Cooper",
+    "source": "Reports of Land Cases",
+    "author": "Ogden Hoffman",
+    "publisher": "Numa Hubert",
+    "year": 1862,
+    "rights": "public-domain",
+    "type": "book",
+    "page": null,
+    "url": "https://archive.org/details/reportsoflandcas01hoff",
+    "capture": "voyages-hof-grants.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-novato",
+  "name": "Rancho Novato",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.5886,
+  "lat": 38.1255,
+  "precision": "area",
+  "locationBasis": "GNIS 277612 Novato",
+  "from": 1839,
+  "to": null,
+  "dateBasis": "granted 1839",
+  "quotes": [
+   {
+    "text": "claimant for Novato, two square leagues in Marin county, granted April 16, 1839, by Juan B. Alvarado to Fernando Feliz",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 191,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-grants.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-madera-novato",
+  "name": "Rancho Corte de Madera de Novato",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.6254,
+  "lat": 38.1224,
+  "precision": "area",
+  "locationBasis": "GNIS 229805 Novato Valley",
+  "from": 1839,
+  "to": null,
+  "dateBasis": "granted 1839",
+  "quotes": [
+   {
+    "text": "Juan Martin, claimant for Corte de Madera de Novato, two square leagues, in Marin county, granted October 16, 1839, by Juan B. Alvarado to J. Martin",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 192,
+    "capture": "voyages-mf-p192-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-san-jose",
+  "name": "Rancho San Jose",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.5386,
+  "lat": 38.0702,
+  "precision": "area",
+  "locationBasis": "GNIS 252696 Ignacio",
+  "from": 1840,
+  "to": null,
+  "dateBasis": "granted 1840",
+  "quotes": [
+   {
+    "text": "Ygnacio Pacheco, claimant for San José, one and one-half square leagues, in Marin county, granted October 3, 1840, by Juan B. Alvarado to Y. Pacheco",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 192,
+    "capture": "voyages-mf-p192-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-soulajule",
+  "name": "Rancho Soulajule",
+  "altNames": [
+   "Soulajulle"
+  ],
+  "kind": "ranch",
+  "lon": -122.7433,
+  "lat": 38.1816,
+  "precision": "area",
+  "locationBasis": "Grant west of Novato, placed at GNIS 253817 San Antonio Creek",
+  "from": 1844,
+  "to": null,
+  "dateBasis": "granted 1844",
+  "quotes": [
+   {
+    "text": "claimant for Soulajulle, three square leagues, in Marin county, granted March 29, 1844, by Manuel Micheltorena to Ramon Mesa",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "page": 193,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "capture": "voyages-mf-grants.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-laguna-antonio",
+  "name": "Rancho Laguna de San Antonio",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.7433,
+  "lat": 38.1816,
+  "precision": "area",
+  "locationBasis": "Near county line, GNIS 253817 San Antonio Creek",
+  "from": 1845,
+  "to": null,
+  "dateBasis": "granted 1845",
+  "quotes": [
+   {
+    "text": "Bartolomi Bojorquez, claimant for Laguna de San Antonio, six square leagues in Marin county, granted November 5, 1845, by Pio Pico to B. Bojorquez",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 191,
+    "capture": "voyages-mf-p191-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-arroyo-antonio",
+  "name": "Rancho Arroyo de San Antonio",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.5914,
+  "lat": 38.1838,
+  "precision": "area",
+  "locationBasis": "GNIS 255983 San Antonio",
+  "from": 1844,
+  "to": null,
+  "dateBasis": "granted 1844",
+  "quotes": [
+   {
+    "text": "Thomas B. Valentine, claimant for Arroyo de San Antonio, three square leagues in Marin county, granted October 8, 1844, by Manuel Micheltorena to Juan Miranda",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 191,
+    "capture": "voyages-mf-p191-image.txt"
+   }
+  ]
+ },
+ {
+  "id": "voyages-rancho-bolsa",
+  "name": "Rancho Bolsa de Tomales",
+  "altNames": [],
+  "kind": "ranch",
+  "lon": -122.9042,
+  "lat": 38.2516,
+  "precision": "area",
+  "locationBasis": "GNIS 236439 Tomales",
+  "from": 1845,
+  "to": null,
+  "dateBasis": "granted 1845",
+  "quotes": [
+   {
+    "text": "James D. Galbraith, claimant for Bolsa de Tomales, five square leagues, in Marin county, granted June 12, 1845, by Pio Pico to Juan N. Padilla",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "rights": "public-domain",
+    "type": "book",
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "page": 192,
+    "capture": "voyages-mf-p192-image.txt"
+   }
+  ]
+ }
+]

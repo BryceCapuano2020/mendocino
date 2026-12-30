@@ -29,7 +29,7 @@ One JSON array per research subject in `maps/<map>/places/<subject>.json`. Each 
 }
 ```
 
-Kinds: village, reservation, conflict, trail-of-removal, settlement, ranch, homestead, resort, spring, post-office, school, cemetery, ranger-station, guard-station, lookout, ccc-camp, mill, mine, dam, railroad, road, trail, bridge, airstrip, fire, crash, memorial, landmark, peak, lake, river, valley, wilderness, botanical, campground, cave, tree, other.
+Kinds: village, reservation, conflict, trail-of-removal, settlement, ranch, homestead, resort, spring, post-office, school, cemetery, ranger-station, guard-station, lookout, ccc-camp, mill, mine, dam, railroad, road, trail, bridge, airstrip, fire, crash, memorial, landmark, peak, lake, river, valley, wilderness, botanical, campground, cave, tree, shipwreck, lighthouse, fort, landing, radio, prison, hospital, other.
 
 `from` and `to` are the years the thing existed or the event happened. Unknown is null. Never guess one. When the earliest year is only the first source that mentions the place, add `"fromIs": "first-mention"`; the map then reads "by 1923". Leave the field out when a source gives the real start.
 

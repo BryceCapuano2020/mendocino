@@ -167,7 +167,7 @@ function buildLegend(): void {
     const box = h("input", { type: "checkbox", checked: !offSubjects.has(s.id), onchange: () => { box.checked ? offSubjects.delete(s.id) : offSubjects.add(s.id); refresh(); } });
     return h("label", { style: `--ink:${s.ink}` }, box, h("span", {}, s.label), h("small", {}, String(count)));
   }));
-  el("layers").replaceChildren(...TOGGLES.filter((t) => t.layers.some((id) => map.getLayer(id))).map((t) => {
+  el("layers").replaceChildren(...TOGGLES.filter((t) => !settings.hide.includes(t.id) && t.layers.some((id) => map.getLayer(id))).map((t) => {
     const box = h("input", { type: "checkbox", checked: t.on, onchange: () => showLayers(t.layers, box.checked) });
     return h("label", {}, box, h("span", {}, t.label));
   }), settings.tiles.dem ? (() => {
@@ -224,7 +224,7 @@ map.once("style.load", async () => {
   clickable = CLICKABLE.filter((id) => map.getLayer(id));
   buildLegend();
   timeline.load(places, oldMaps);
-  TOGGLES.filter((t) => !t.on).forEach((t) => showLayers(t.layers, false));
+  TOGGLES.filter((t) => !t.on || settings.hide.includes(t.id)).forEach((t) => showLayers(t.layers, false));
   timeline.set(Number(hash.get("year")) || ALL_YEARS);
   const wanted = places.find((p) => p.id === hash.get("place"));
   if (wanted) choose(wanted);

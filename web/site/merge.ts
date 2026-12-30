@@ -31,6 +31,7 @@ export function mergePlaces({ subjects, same, cuts, peaks }: Sources, middle: nu
     if (groupOf.get(place.id) === place.id) Object.assign(twin, { name: place.name, kind: place.kind, id: place.id });
     if (SHARPNESS[place.precision] < SHARPNESS[twin.precision]) Object.assign(twin, { lon: place.lon, lat: place.lat, precision: place.precision, locationBasis: place.locationBasis });
     if (!twin.subjects.includes(subject)) twin.subjects.push(subject);
+    if (twin.kind === "other" && place.kind !== "other" && place.quotes.length >= twin.quotes.length) Object.assign(twin, { kind: place.kind, subjects: [subject, ...twin.subjects.filter((s) => s !== subject)] });
     twin.altNames = [...new Set([...twin.altNames, ...place.altNames])];
     if (twin.from === null && twin.to === null) Object.assign(twin, { from: place.from, to: place.to, fromIs: place.fromIs });
     const said = new Set(twin.quotes.map((q) => plain(q.text)));

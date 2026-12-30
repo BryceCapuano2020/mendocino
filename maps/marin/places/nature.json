@@ -1,0 +1,1984 @@
+[
+ {
+  "id": "nature-tamalpais",
+  "name": "Mount Tamalpais",
+  "altNames": [
+   "Tamalpais",
+   "Mount Tam"
+  ],
+  "kind": "peak",
+  "lon": -122.5969,
+  "lat": 37.92404,
+  "precision": "exact",
+  "locationBasis": "GNIS 235989",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Tamalpais (bay mountain), is in Marin County, five miles southwest of San Rafael",
+    "source": "Spanish and Indian Place Names of California",
+    "author": "Nellie Van de Grift Sanchez",
+    "publisher": "A. M. Robertson",
+    "year": 1914,
+    "page": null,
+    "url": "https://gutenberg.org/cache/epub/59251/pg59251-images.html",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "nature-sanchez.txt"
+   },
+   {
+    "text": "Tamalpais Mountain, in Marin County, does not contain Spanish pais, \"country.\" It is Coast Miwok Tamal-pais, \"bay mountain.\"",
+    "source": "California Place Names of Indian Origin",
+    "author": "A. L. Kroeber",
+    "publisher": "University of California Press",
+    "year": 1916,
+    "page": null,
+    "url": "https://archive.org/details/californiaplacen00kroerich",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "nature-californiaplacen00kroerich.txt"
+   },
+   {
+    "text": "It comes from the Coast Miwok name for this mountain, támal pájiṣ, meaning \"west hill\".",
+    "source": "Mount Tamalpais",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Mount_Tamalpais",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-tam.txt"
+   },
+   {
+    "text": "The whole slope of Tamalpais in early days was more or less wooded",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "nature-historyofmarinco00munr.txt"
+   },
+   {
+    "text": "a wilderness of redwood, cedar and chaparral, in which are frequently found the blanched antlers of the elk, an animal now extinct, or hardly ever met with in these glades.",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "nature-historyofmarinco00munr.txt"
+   },
+   {
+    "text": "They appear as sparsely vegetated patches of rocky soil known as serpentine barrens.",
+    "source": "Crews Survey Serpentine Barrens on Mount Tam",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/articles/crews-survey-serpentine-barrens-on-mount-tam.htm",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "nature-serp.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-wittenberg",
+  "name": "Mount Wittenberg",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.82168,
+  "lat": 38.03935,
+  "precision": "exact",
+  "locationBasis": "GNIS 255243",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Mount Wittenberg: Named after the family that leased the Z Ranch in the 1860s.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "An 1899 map made for the Country Club at what is now called Divide Meadow labels this peak as Whittenberg Hill.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "Mount Wittenberg, at 1,407 feet in elevation, is the highest location within Point Reyes National Seashore.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-barnabe",
+  "name": "Barnabe Mountain",
+  "altNames": [
+   "Barnabe Peak"
+  ],
+  "kind": "peak",
+  "lon": -122.71618,
+  "lat": 38.02682,
+  "precision": "exact",
+  "locationBasis": "GNIS 218682",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "the top of Barnabe Peak, one of the best viewpoints in Marin County.",
+    "source": "Samuel P. Taylor State Park",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": null,
+    "page": null,
+    "url": "https://www.parks.ca.gov/?page_id=469",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "nature-sp-spt.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-bolinas-ridge",
+  "name": "Bolinas Ridge",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.61775,
+  "lat": 37.90804,
+  "precision": "area",
+  "locationBasis": "GNIS 219608",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The ridge parallels a section of the San Andreas Fault, and features panoramic vistas with trees, meadows, rounded hillsides, Bolinas Lagoon, Tomales Bay, the Olema Valley and the Pacific Ocean.",
+    "source": "Bolinas Ridge",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Bolinas_Ridge",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-bolr.txt"
+   },
+   {
+    "text": "Much of the original old-growth Coast redwoods were logged off in the late 1800s and shipped out by way of Bolinas Lagoon",
+    "source": "Bolinas Ridge",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Bolinas_Ridge",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-bolr.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-mount-vision",
+  "name": "Mount Vision",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.87386,
+  "lat": 38.0888,
+  "precision": "exact",
+  "locationBasis": "GNIS 255199",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Mount Vision: Named after the James McMillan Shafter's Vision Ranch.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-reyes-hill",
+  "name": "Point Reyes Hill",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.8686,
+  "lat": 38.07965,
+  "precision": "exact",
+  "locationBasis": "GNIS 253775",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Point Reyes Hill: The second tallest hill on the Point Reyes Peninsula, measuring 1,336 feet in elevation.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-ring-mountain",
+  "name": "Ring Mountain",
+  "altNames": [],
+  "kind": "botanical",
+  "lon": -122.48574,
+  "lat": 37.90971,
+  "precision": "area",
+  "locationBasis": "GNIS 1808997",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Known from only one occurrence at Ring Mtn. Preserve on the Tiburon Peninsula.",
+    "source": "Calochortus tiburonensis, Rare Plant Inventory",
+    "author": null,
+    "publisher": "California Native Plant Society",
+    "year": 2026,
+    "page": null,
+    "url": "https://rareplants.cnps.org/Plants/Details/?taxon=Calochortus+tiburonensis",
+    "rights": "copyright",
+    "type": "survey",
+    "capture": "nature-cnps.txt"
+   },
+   {
+    "text": "The mountain's twin summits consist of serpentinite",
+    "source": "Ring Mountain (California)",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Ring_Mountain_%28California%29",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-ringw.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-hawk-hill",
+  "name": "Hawk Hill",
+  "altNames": [],
+  "kind": "peak",
+  "lon": -122.49965,
+  "lat": 37.82762,
+  "precision": "exact",
+  "locationBasis": "GNIS 1809026",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "an annual flight of tens of thousands of hawks, eagles, falcons, and vultures",
+    "source": "Golden Gate Raptor Observatory",
+    "author": null,
+    "publisher": "Golden Gate National Parks Conservancy",
+    "year": null,
+    "page": null,
+    "url": "https://www.parksconservancy.org/programs/golden-gate-raptor-observatory",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "nature-hawk.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-alamere-falls",
+  "name": "Alamere Falls",
+  "altNames": [],
+  "kind": "river",
+  "lon": -122.78342,
+  "lat": 37.95425,
+  "precision": "exact",
+  "locationBasis": "GNIS 233406",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "this spectacular spot is a popular—and a sometimes overcrowded—visitor draw.",
+    "source": "Alamere Falls - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://home.nps.gov/pore/planyourvisit/alamere_falls.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-alam.txt"
+   },
+   {
+    "text": "The \"Alamere Falls Trail\" is NOT a maintained trail",
+    "source": "Alamere Falls - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://home.nps.gov/pore/planyourvisit/alamere_falls.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-alam.txt"
+   },
+   {
+    "text": "Alamea and Alamere may be made-up names, or they might be misspellings of the Spanish word alameda",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "It is one of only two coastal waterfalls in California, the other being McWay Falls.",
+    "source": "Alamere Falls",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Alamere_Falls",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-alam.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-cataract-falls",
+  "name": "Cataract Falls",
+  "altNames": [],
+  "kind": "river",
+  "lon": -122.62944,
+  "lat": 37.92437,
+  "precision": "exact",
+  "locationBasis": "GNIS 1808931",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Cataract Creek, which originates on the slopes of Mount Tamalpais",
+    "source": "Cataract Falls Trail (Marin Municipal Water District, CA)",
+    "author": null,
+    "publisher": "Live and Let Hike",
+    "year": 2023,
+    "page": null,
+    "url": "https://liveandlethike.com/2023/04/29/cataract-falls-trail-marin-municipal-water-district-ca/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-b-cat.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-carson-falls",
+  "name": "Carson Falls",
+  "altNames": [],
+  "kind": "river",
+  "lon": -122.64425,
+  "lat": 37.97,
+  "precision": "approximate",
+  "locationBasis": "OSM way 101024306 Carson Falls Trail, end",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "a roster of volunteer docents protects the frogs at Little Carson Falls.",
+    "source": "Protecting Rare Frogs in Fairfax",
+    "author": "Sandy Guldman",
+    "publisher": "Friends of Corte Madera Creek",
+    "year": 2021,
+    "page": null,
+    "url": "https://friendsofcortemaderacreek.org/wp-content/uploads/2025/07/ProtectingRareFrogs.pdf",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "nature-frog.txt"
+   },
+   {
+    "text": "the terrain gets more slippery from the high serpentine presence.",
+    "source": "Field Trip to Carson Falls",
+    "author": null,
+    "publisher": "The Green Chronicles",
+    "year": 2018,
+    "page": null,
+    "url": "https://usfblogs.usfca.edu/dmhathorn/2018/04/19/field-trip-to-carson-falls/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-t-carson.txt"
+   },
+   {
+    "text": "The rain left the trails a muddy mess.",
+    "source": "Another Waterfall Hike",
+    "author": null,
+    "publisher": "The road ahead.",
+    "year": 2007,
+    "page": null,
+    "url": "https://marymaddux.blogspot.com/2007/03/another-waterfall-hike.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-t-carson3.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-cascade-falls",
+  "name": "Cascade Falls",
+  "altNames": [],
+  "kind": "river",
+  "lon": -122.56499,
+  "lat": 37.91215,
+  "precision": "approximate",
+  "locationBasis": "GNIS 220661 Cascade Creek",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Although Cascade Falls flows year round it is best seen after a heavy rain.",
+    "source": "Marin Waterfalls Hike - Cascade Falls in Mill Valley",
+    "author": null,
+    "publisher": "Cole's Trail Tales",
+    "year": 2011,
+    "page": null,
+    "url": "https://colestrailtales.blogspot.com/2011/03/marin-waterfalls-hike-cascade-falls-in.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-b-casc.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-stairstep-falls",
+  "name": "Stairstep Falls",
+  "altNames": [],
+  "kind": "river",
+  "lon": -122.72204,
+  "lat": 38.03498,
+  "precision": "exact",
+  "locationBasis": "OSM node 1025857438 Stairstep Falls",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "In the rainy season these falls can be quite impressive",
+    "source": "Day Hike - Devil's Gulch, Stairstep Falls",
+    "author": null,
+    "publisher": "Cole's Trail Tales",
+    "year": 2011,
+    "page": null,
+    "url": "https://colestrailtales.blogspot.com/2011/03/day-hike-devils-gulch-stairstep-falls.html",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-b-devil.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-bolinas-lagoon",
+  "name": "Bolinas Lagoon",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.68111,
+  "lat": 37.91826,
+  "precision": "area",
+  "locationBasis": "GNIS 219605",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The trough in which the lagoon sits was formed by the San Andreas Fault, which runs directly through it.",
+    "source": "Bolinas Lagoon",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Bolinas_Lagoon",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-bolag.txt"
+   },
+   {
+    "text": "Bolinas Lagoon attracts cormorants, pelicans, kingfishers, and a variety of waterfowl and shorebirds. Audubon Canyon Ranch's Bolinas Lagoon Preserve protects heron and egret rookeries.",
+    "source": "Viewing Birds - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/planyourvisit/wildlife_viewing_birds.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-bwatch.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-drakes-estero",
+  "name": "Drakes Estero",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.94223,
+  "lat": 38.04743,
+  "precision": "area",
+  "locationBasis": "GNIS 222588",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "On early U.S. Coast Survey charts from the 1860s and on the 1873 Official Map of Marin County, Drakes Estero is labelled \"Limantour.\"",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "Seen from the air, Drakes Estero resembles a human hand",
+    "source": "Drakes Estero",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Drakes_Estero",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-drakes.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-limantour-estero",
+  "name": "Estero de Limantour",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.91149,
+  "lat": 38.03447,
+  "precision": "area",
+  "locationBasis": "GNIS 223255",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Limantour: Named for Joseph Yves Limantour, a French merchant/trader.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-san-antonio",
+  "name": "Estero de San Antonio",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.97946,
+  "lat": 38.26992,
+  "precision": "area",
+  "locationBasis": "GNIS 253212",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The two other esteros are the Estero San Antonio and the Estero Americano",
+    "source": "History of Marin County, California",
+    "author": "J. P. Munro-Fraser",
+    "publisher": "Alley, Bowen & Co.",
+    "year": 1880,
+    "page": null,
+    "url": "https://archive.org/details/historyofmarinco00munr",
+    "rights": "public-domain",
+    "type": "book",
+    "capture": "nature-historyofmarinco00munr.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-abbotts-lagoon",
+  "name": "Abbotts Lagoon",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.95333,
+  "lat": 38.1175,
+  "precision": "area",
+  "locationBasis": "source gives coordinates, Wikipedia",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Carlisle S. Abbott was a pioneer dairyman at Point Reyes who built a dairy above today's Abbotts Lagoon",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "A birder’s rapture, especially in winter",
+    "source": "Hiking Guide - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/upload/sitebulletin_hikingguide.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-hikeguide.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-rodeo-lagoon",
+  "name": "Rodeo Lagoon",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.53139,
+  "lat": 37.83077,
+  "precision": "exact",
+  "locationBasis": "GNIS 231805",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Rodeo Lagoon provides habitat to a protected species, the tidewater goby.",
+    "source": "Rodeo Lagoon",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Rodeo_Lagoon",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-rodeo.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-bass-lake",
+  "name": "Bass Lake",
+  "altNames": [],
+  "kind": "lake",
+  "lon": -122.76419,
+  "lat": 37.9507,
+  "precision": "exact",
+  "locationBasis": "GNIS 233463",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Bass Lake: Named for the fish that were stocked in the lake.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-tomales-bay",
+  "name": "Tomales Bay",
+  "altNames": [],
+  "kind": "valley",
+  "lon": -122.89787,
+  "lat": 38.1486,
+  "precision": "area",
+  "locationBasis": "source gives coordinates, Wikipedia",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "formed along a submerged portion of the San Andreas Fault",
+    "source": "Tomales Bay",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Tomales_Bay",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-tb.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-mcclures-beach",
+  "name": "McClures Beach",
+  "altNames": [
+   "McClure's Beach"
+  ],
+  "kind": "other",
+  "lon": -122.96529,
+  "lat": 38.18743,
+  "precision": "exact",
+  "locationBasis": "GNIS 228309",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "McClures Beach: Named after a ranching family.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-kehoe-beach",
+  "name": "Kehoe Beach",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.9489,
+  "lat": 38.15493,
+  "precision": "exact",
+  "locationBasis": "GNIS 1723221",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Kehoe Beach: Named after a ranching family who has long lived at the J Ranch.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-drakes-beach",
+  "name": "Drakes Beach",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.96168,
+  "lat": 38.02743,
+  "precision": "area",
+  "locationBasis": "GNIS 222587",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Drakes Beach elephant seal colony as delineated by signs at the western-most end of Drakes Beach is closed to all entry due to seal activity at all times of the year.",
+    "source": "Viewing Elephant Seals - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/planyourvisit/wildlife_viewing_elephantseals.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-seal-view.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-limantour-beach",
+  "name": "Limantour Beach",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.89862,
+  "lat": 38.02826,
+  "precision": "area",
+  "locationBasis": "GNIS 1723225",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Limantour Beach: A four-mile-long beach along the northeast edge of Drakes Bay.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-sculptured-beach",
+  "name": "Sculptured Beach",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.84473,
+  "lat": 38.01021,
+  "precision": "exact",
+  "locationBasis": "GNIS 1800713",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Named for the \"sculpted\" (eroded) cliffs along this stretch of Drakes Bay.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-wildcat-beach",
+  "name": "Wildcat Beach",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.78834,
+  "lat": 37.96326,
+  "precision": "exact",
+  "locationBasis": "GNIS 237770",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Wildcat Beach and Wildcat Campground: Named after the Wildcat Ranch.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "Wildcat Ranch was likely given this descriptive name because of the mountain lions and bobcats found in the area.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-rodeo-beach",
+  "name": "Rodeo Beach",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.53693,
+  "lat": 37.82993,
+  "precision": "exact",
+  "locationBasis": "GNIS 1723238",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "This beach is unique among California beaches in that it is largely made up of coarse, pebbly chert grains, both red and green in color.",
+    "source": "Rodeo Beach",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Rodeo_Beach",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-rodbeach.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-muir-beach",
+  "name": "Muir Beach",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.57694,
+  "lat": 37.85965,
+  "precision": "exact",
+  "locationBasis": "GNIS 229285",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Redwood Creek Lagoon and surrounding riparian area provides critical habitat for coho salmon and red-legged frogs and is closed to all access.",
+    "source": "Muir Beach & Muir Beach Overlook",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/planyourvisit/muirbeach.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-muir.txt"
+   },
+   {
+    "text": "Every autumn thousands of monarch butterflies (Danaus plexippus) embark on a once-in-a-lifetime migration to the California coast.",
+    "source": "Muir Beach & Muir Beach Overlook",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/planyourvisit/muirbeach.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-muir.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-stinson-beach",
+  "name": "Stinson Beach",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.63861,
+  "lat": 37.89438,
+  "precision": "exact",
+  "locationBasis": "GNIS 1723235",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The beach is one of the cleanest in the state, and sandy, unlike the rockier neighboring beach in Bolinas.",
+    "source": "Stinson Beach, California",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Stinson_Beach,_California",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-stin.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-muir-redwoods",
+  "name": "Muir Woods",
+  "altNames": [],
+  "kind": "botanical",
+  "lon": -122.57083,
+  "lat": 37.89194,
+  "precision": "area",
+  "locationBasis": "source gives coordinates, Wikipedia",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Muir Woods is the only old-growth coastal redwood forest in the Bay Area and one of the last on the planet.",
+    "source": "What is an old-growth coast redwood forest? - Muir Woods",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/muwo/learn/nature/old-growth.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-oldg.txt"
+   },
+   {
+    "text": "The average age of the coastal redwoods at Muir Woods is between 600 to 800 years, with the oldest being at least 1,200 years old.",
+    "source": "What is an old-growth coast redwood forest? - Muir Woods",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/muwo/learn/nature/old-growth.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-oldg.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-bishop-pine",
+  "name": "Inverness Ridge",
+  "altNames": [],
+  "kind": "botanical",
+  "lon": -122.89403,
+  "lat": 38.10042,
+  "precision": "area",
+  "locationBasis": "GNIS 225956",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Bishop pine (Pinus muricata) forests are found primarily on the northern section of Inverness Ridge",
+    "source": "Fire Ecology - Vegetation Types: Bishop Pine Forests",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_fireecology_vegtypes_bishoppine.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-pine.txt"
+   },
+   {
+    "text": "Approximately 35% of this total forest area was burned in the 1995 Vision Fire.",
+    "source": "Fire Ecology - Vegetation Types: Bishop Pine Forests",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/nature/wildlandfire_fireecology_vegtypes_bishoppine.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-pine.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-tomales-elk",
+  "name": "Tomales Point",
+  "altNames": [
+   "Tule elk"
+  ],
+  "kind": "wilderness",
+  "lon": -122.98751,
+  "lat": 38.2327,
+  "precision": "area",
+  "locationBasis": "GNIS 236443",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "They were the dominant grazers on these lands until their local extirpation in the 1850s.",
+    "source": "Tule Elk - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/nature/tule_elk.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-elk.txt"
+   },
+   {
+    "text": "ten animals (eight females and two males) were transplanted from an existing reintroduced herd in the San Luis National Wildlife Refuge near Los Baños to a 2,600-acre fenced enclosure on Tomales Point in 1978.",
+    "source": "Tule Elk - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/nature/tule_elk.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-elk.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-seal-overlook",
+  "name": "Chimney Rock",
+  "altNames": [
+   "Elephant seals"
+  ],
+  "kind": "other",
+  "lon": -122.9639,
+  "lat": 37.98966,
+  "precision": "area",
+  "locationBasis": "GNIS 221003",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "In 1981, the first breeding pair was discovered near Chimney Rock.",
+    "source": "Elephant Seals - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/nature/elephant_seals.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-seal.txt"
+   },
+   {
+    "text": "the greatest number of seals haul out on beaches around the headlands from December through March",
+    "source": "Viewing Elephant Seals - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/planyourvisit/wildlife_viewing_elephantseals.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-seal-view.txt"
+   },
+   {
+    "text": "Chimney Rock: A descriptive name for a sea stack.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-palomarin",
+  "name": "Palomarin Field Station",
+  "altNames": [],
+  "kind": "other",
+  "lon": -122.74662,
+  "lat": 37.93418,
+  "precision": "area",
+  "locationBasis": "OSM node 4514811506 Palomarin Trailhead",
+  "from": 1966,
+  "to": null,
+  "dateBasis": "Established in 1966",
+  "quotes": [
+   {
+    "text": "Established in 1966, the Palomarin Field Station is one of the oldest field stations",
+    "source": "Palomarin Field Station Data Explorer",
+    "author": null,
+    "publisher": "Point Blue Conservation Science",
+    "year": null,
+    "page": null,
+    "url": "https://www.pointblue.org/palodataexplorer",
+    "rights": "copyright",
+    "type": "archive",
+    "capture": "nature-pblue.txt"
+   },
+   {
+    "text": "Palomarin: Name given in the 1950s to the area by the Church of the Golden Rule.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-earthquake-trail",
+  "name": "Earthquake Trail",
+  "altNames": [
+   "San Andreas Fault"
+  ],
+  "kind": "trail",
+  "lon": -122.79578,
+  "lat": 38.04022,
+  "precision": "exact",
+  "locationBasis": "OSM way 28917733",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "A fence along the trail illustrates the 16 feet (3 meters) of displacement that occurred during the 1906 earthquake.",
+    "source": "Hiking Guide - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://home.nps.gov/pore/learn/upload/sitebulletin_hikingguide.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-hikeguide.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-wildcat-camp",
+  "name": "Wildcat Campground",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.7905,
+  "lat": 37.9702,
+  "precision": "exact",
+  "locationBasis": "source gives coordinates, National Park Service",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Wildcat Campground is located in an open meadow on a bluff overlooking the ocean with a short walk to the beach.",
+    "source": "Backcountry Camping at Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/thingstodo/point-reyes-backcountry-camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-bc.txt"
+   },
+   {
+    "text": "Camping is by permit only.",
+    "source": "Backcountry Camping - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/planyourvisit/camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-camp.txt"
+   },
+   {
+    "text": "The National Park Service bought Wildcat Ranch in 1966 and developed the ranch site into Wildcat Campground.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "Wildcat is nestled in a bunch of dried up tall weeds.",
+    "source": "Point Reyes 4 day with Golite Ion pack",
+    "author": null,
+    "publisher": "Backpacking Light",
+    "year": 2007,
+    "page": null,
+    "url": "https://backpackinglight.com/forums/topic/10491/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-f-bpl1.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-coast-camp",
+  "name": "Coast Campground",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.8548,
+  "lat": 38.0179,
+  "precision": "exact",
+  "locationBasis": "source gives coordinates, National Park Service",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Coast Campground is nestled within a small coastal valley with easy access to the beach and tidepools.",
+    "source": "Backcountry Camping at Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/thingstodo/point-reyes-backcountry-camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-bc.txt"
+   },
+   {
+    "text": "Coast Campground is located on the coast of Drakes Bay at the site of a dairy ranch which was labeled U Ranch in the Shafter's alphabet naming system.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "Hike-in camping is allowed only in the four established campgrounds; campers may only occupy the numbered site specified on their permit.",
+    "source": "Backcountry Camping - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/planyourvisit/camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-camp.txt"
+   },
+   {
+    "text": "Coast camp is an easy 2nd.",
+    "source": "Point Reyes 4 day with Golite Ion pack",
+    "author": null,
+    "publisher": "Backpacking Light",
+    "year": 2007,
+    "page": null,
+    "url": "https://backpackinglight.com/forums/topic/10491/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-f-bpl1.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-glen-camp",
+  "name": "Glen Campground",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.78833,
+  "lat": 37.98939,
+  "precision": "exact",
+  "locationBasis": "source gives coordinates, National Park Service",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Glen Campground is located deep within a wooded valley protected from ocean breezes.",
+    "source": "Backcountry Camping at Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/thingstodo/point-reyes-backcountry-camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-bc.txt"
+   },
+   {
+    "text": "The Glen Ranch was likely given this descriptive name because it is located in a small, secluded valley, i.e., a glen.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "Camping is limited to four nights per visit, with a maximum of thirty nights per year.",
+    "source": "Backcountry Camping - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/planyourvisit/camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-camp.txt"
+   },
+   {
+    "text": "Glen is in a pretty area, but the sites are too open.",
+    "source": "Point Reyes 4 day with Golite Ion pack",
+    "author": null,
+    "publisher": "Backpacking Light",
+    "year": 2007,
+    "page": null,
+    "url": "https://backpackinglight.com/forums/topic/10491/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-f-bpl1.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-sky-camp",
+  "name": "Sky Campground",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.82867,
+  "lat": 38.04,
+  "precision": "exact",
+  "locationBasis": "source gives coordinates, National Park Service",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Sky Campground is located on the western side of Mount Wittenberg at an elevation of 1025 feet.",
+    "source": "Backcountry Camping at Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/thingstodo/point-reyes-backcountry-camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-bc.txt"
+   },
+   {
+    "text": "You must reserve a permit through Recreation.gov in advance of arrival.",
+    "source": "Backcountry Camping - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/planyourvisit/camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-nps-camp.txt"
+   },
+   {
+    "text": "The best campground is Sky camp.",
+    "source": "Point Reyes 4 day with Golite Ion pack",
+    "author": null,
+    "publisher": "Backpacking Light",
+    "year": 2007,
+    "page": null,
+    "url": "https://backpackinglight.com/forums/topic/10491/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-f-bpl1.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-kirby-cove",
+  "name": "Kirby Cove",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.49012,
+  "lat": 37.82806,
+  "precision": "exact",
+  "locationBasis": "OSM way 417405377",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Kirby Cove features a reservable day-use site and five overnight campsites.",
+    "source": "Kirby Cove - Golden Gate National Recreation Area",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/planyourvisit/kirby.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-kirby.txt"
+   },
+   {
+    "text": "No pets are allowed at Kirby Cove.",
+    "source": "Kirby Cove - Golden Gate National Recreation Area",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/planyourvisit/kirby.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-kirby.txt"
+   },
+   {
+    "text": "Scan the skies in autumn for migrating hawks, kestrels, harriers, falcons, and other raptors.",
+    "source": "Kirby Cove - Golden Gate National Recreation Area",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/planyourvisit/kirby.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-kirby.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-bicentennial-camp",
+  "name": "Bicentennial Campground",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.52658,
+  "lat": 37.82462,
+  "precision": "exact",
+  "locationBasis": "OSM way 417405382",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Bicentennial Campground has three campsites each accommodating up to three guests.",
+    "source": "Bicentennial Campground",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.recreation.gov/camping/campgrounds/272229",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-rec-bicentennial.txt"
+   },
+   {
+    "text": "Reservations are required for each of these campgrounds.",
+    "source": "Camping - Golden Gate National Recreation Area",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/planyourvisit/camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-camping.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-hawk-camp",
+  "name": "Hawk Camp",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.52054,
+  "lat": 37.85419,
+  "precision": "exact",
+  "locationBasis": "OSM way 886817186",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "This primitive campground has three overnight sites that accommodate up to four guests each.",
+    "source": "Hawk Campground",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.recreation.gov/camping/campgrounds/258815",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-rec-hawk.txt"
+   },
+   {
+    "text": "Reservations are required for each of these campgrounds.",
+    "source": "Camping - Golden Gate National Recreation Area",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/planyourvisit/camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-camping.txt"
+   },
+   {
+    "text": "that turned out to be one of the best camp sites on the trip.",
+    "source": "Marin County 100 mile loop, April 6-13, 2014",
+    "author": null,
+    "publisher": "Backpacking Light",
+    "year": 2014,
+    "page": null,
+    "url": "https://backpackinglight.com/forums/topic/90733/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-f-bpl2.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-haypress-camp",
+  "name": "Haypress Campground",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.54582,
+  "lat": 37.8608,
+  "precision": "exact",
+  "locationBasis": "OSM way 886817721",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "This primitive hike-in campground has five overnight sites that accommodate up to four guests, and one group overnight site that accommodates up to 25 guests.",
+    "source": "Haypress Campground",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.recreation.gov/camping/campgrounds/10067346",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-rec-haypress.txt"
+   },
+   {
+    "text": "Reservations are required for each of these campgrounds.",
+    "source": "Camping - Golden Gate National Recreation Area",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/goga/planyourvisit/camping.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-camping.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-pantoll-camp",
+  "name": "Pantoll Campground",
+  "altNames": [],
+  "kind": "campground",
+  "lon": -122.60364,
+  "lat": 37.90382,
+  "precision": "exact",
+  "locationBasis": "OSM node 351892007",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Pantoll and Bootjack Campgrounds – 19 miles south of the Bear Valley Visitor Center, on Panoramic Highway.",
+    "source": "Campgrounds in Marin County and along the Sonoma Coast",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/upload/sitebulletin_campgroundsinmarin.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-bull.txt"
+   },
+   {
+    "text": "first-come, first-served sites about 100 yards from the parking area.",
+    "source": "Mount Tamalpais State Park Map and Park Information",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.parks.ca.gov/pages/471/files/MtTamalpais_Infosheet_11x17_FINAL.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "nature-sp-info.txt"
+   },
+   {
+    "text": "Pantoll camp is extremely popular and first-come, first-serve",
+    "source": "Marin County 100 mile loop, April 6-13, 2014",
+    "author": null,
+    "publisher": "Backpacking Light",
+    "year": 2014,
+    "page": null,
+    "url": "https://backpackinglight.com/forums/topic/90733/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-f-bpl2.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-steep-camp",
+  "name": "Steep Ravine Environmental Campground",
+  "altNames": [
+   "Steep Ravine Cabins"
+  ],
+  "kind": "campground",
+  "lon": -122.62648,
+  "lat": 37.88249,
+  "precision": "exact",
+  "locationBasis": "OSM way 721942617",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "There is a lottery-style system for the Steep Ravine cabins.",
+    "source": "Mount Tamalpais State Park Map and Park Information",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": 2026,
+    "page": null,
+    "url": "https://www.parks.ca.gov/pages/471/files/MtTamalpais_Infosheet_11x17_FINAL.pdf",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "nature-sp-info.txt"
+   },
+   {
+    "text": "Steep Ravine Cabins – One mile south of Stinson Beach.",
+    "source": "Campgrounds in Marin County and along the Sonoma Coast",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/upload/sitebulletin_campgroundsinmarin.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-bull.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-taylor-camp",
+  "name": "Samuel P. Taylor State Park",
+  "altNames": [
+   "Camp Taylor"
+  ],
+  "kind": "campground",
+  "lon": -122.73355,
+  "lat": 38.0203,
+  "precision": "exact",
+  "locationBasis": "OSM relation 17673400 Camp Taylor",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "61 family sites: $35 per night. 8 person maximum per site.",
+    "source": "Campgrounds in Marin County and along the Sonoma Coast",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/upload/sitebulletin_campgroundsinmarin.pdf",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-goga-bull.txt"
+   },
+   {
+    "text": "Creek access is closed from December 1st thru June 15th each year.",
+    "source": "Samuel P. Taylor State Park",
+    "author": null,
+    "publisher": "California State Parks",
+    "year": null,
+    "page": null,
+    "url": "https://www.parks.ca.gov/?page_id=469",
+    "rights": "copyright",
+    "type": "agency",
+    "capture": "nature-sp-spt.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-dipsea-trail",
+  "name": "Dipsea Trail",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.61858,
+  "lat": 37.8919,
+  "precision": "area",
+  "locationBasis": "OSM way 12171354",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "The Dipsea Trail, in Marin County, California, is the route of the annual Dipsea Race.",
+    "source": "Dipsea Trail",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Dipsea_Trail",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-dipsea.txt"
+   },
+   {
+    "text": "The trail begins with a climb of approximately 688 stairs.",
+    "source": "Dipsea Trail",
+    "author": null,
+    "publisher": "Wikipedia",
+    "year": null,
+    "page": null,
+    "url": "https://en.wikipedia.org/wiki/Dipsea_Trail",
+    "rights": "open",
+    "type": "wikipedia",
+    "capture": "nature-w-dipsea.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-steep-trail",
+  "name": "Steep Ravine",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.62869,
+  "lat": 37.88527,
+  "precision": "approximate",
+  "locationBasis": "GNIS 235432",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "a 15-rung wooden structure that abuts one of the most beautiful cascades",
+    "source": "Steep Ravine – Matt Davis Trail Loop",
+    "author": null,
+    "publisher": "Live and Let Hike",
+    "year": 2020,
+    "page": null,
+    "url": "https://liveandlethike.com/2020/05/18/steep-ravine-matt-davis-trail-loop-mount-tamalpais-state-park-ca/",
+    "rights": "copyright",
+    "type": "forum",
+    "capture": "nature-t-steep.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-tomales-trail",
+  "name": "Tomales Point Trail",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.95405,
+  "lat": 38.18915,
+  "precision": "exact",
+  "locationBasis": "OSM way 28917810, trailhead end",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "It is also a prime wildlife viewing trail, as it traverses through an area where most hikers see tule elk.",
+    "source": "Hike the Tomales Point Trail",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/thingstodo/hike-the-tomales-point-trail.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-tpt.txt"
+   },
+   {
+    "text": "Please stay on the main trail and away from the cliff tops.",
+    "source": "Hike the Tomales Point Trail",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/thingstodo/hike-the-tomales-point-trail.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-tpt.txt"
+   }
+  ]
+ },
+ {
+  "id": "nature-bear-valley",
+  "name": "Bear Valley",
+  "altNames": [],
+  "kind": "trail",
+  "lon": -122.8018,
+  "lat": 37.99799,
+  "precision": "area",
+  "locationBasis": "OSM way 28917838 Bear Valley Trail",
+  "from": null,
+  "to": null,
+  "dateBasis": null,
+  "quotes": [
+   {
+    "text": "Bear Valley: A descriptive name due to the black and grizzly bears found in the area.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   },
+   {
+    "text": "The namesake bears, however, were extirpated by ranchers and hunters.",
+    "source": "Place Names - Point Reyes National Seashore",
+    "author": null,
+    "publisher": "National Park Service",
+    "year": null,
+    "page": null,
+    "url": "https://www.nps.gov/pore/learn/historyculture/places-names.htm",
+    "rights": "public-domain",
+    "type": "agency",
+    "capture": "nature-names.txt"
+   }
+  ]
+ }
+]

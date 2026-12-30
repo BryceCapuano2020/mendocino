@@ -14,13 +14,13 @@ ROOT = HERE.parent
 PYTHON = ROOT / ".venv/bin/python"
 
 STEPS = {
-    "base": dict(needs=[], reads=["firedata.py"], settings=["area", "forests", "fires", "peakFeet"],
-                 fetch=["usfs", "blm", "fires", "counties", "osm", "gnis"], run=["fetch_elevation", "build", "verify"],
+    "base": dict(needs=[], reads=["firedata.py", "sea.py"], settings=["area", "forests", "fires", "peakFeet", "holdings"],
+                 fetch=["usfs", "blm", "fires", "counties", "osm", "gnis", "parks"], run=["fetch_elevation", "build", "verify"],
                  makes=["base.pmtiles", "fires.pmtiles", "peaks.json"]),
     "terrain": dict(needs=[], reads=[], settings=["area"], fetch=["dem", "landcover"],
                     run=["dem", "mosaic", "relief", "contours", "forest", "verify"],
                     makes=["dem.pmtiles", "relief.pmtiles", "contours.pmtiles", "forest.pmtiles"]),
-    "land": dict(needs=["base"], reads=[], settings=["area", "rules"], fetch=[], run=["build"],
+    "land": dict(needs=["base"], reads=["sea.py"], settings=["area", "rules", "holdings"], fetch=[], run=["build"],
                  makes=["land.pmtiles", "land.json"]),
     "burn": dict(needs=["base"], reads=["firedata.py"], settings=["area", "fires"], fetch=[], run=["fetch", "build"],
                  makes=["burn-*.pmtiles", "burns.json"]),
@@ -30,8 +30,8 @@ STEPS = {
 LAYER_STEP = {"base": "base", "fires": "base", "land": "land", "burn": "burn", "contours": "terrain", "relief": "terrain",
               "dem": "terrain", "forest": "terrain", "oldmaps": "oldmaps"}
 ONLY_FOR_LAYER = {"landcover": "forest", "forest": "forest"}
-DOWNLOADED_FOR = {"base": ["area", "fires"]}
-PASSED_ON = ["blm_sma", "usfs_ownership", "usfs_recsite", "counties", "fires"]
+DOWNLOADED_FOR = {"base": ["area", "fires", "holdings"]}
+PASSED_ON = ["blm_sma", "usfs_ownership", "usfs_recsite", "counties", "fires", "holdings", "nps_boundary"]
 ONLY_IF_LISTED = {"fires.pmtiles": "fires", "dem.pmtiles": "dem", "relief.pmtiles": "relief", "contours.pmtiles": "contours",
                   "forest.pmtiles": "forest"}
 
@@ -140,7 +140,7 @@ def set_aside(folder):
 
 def keep_downloads_for(name, step, settings):
     folder = raw(name) / step
-    wanted = json.dumps({k: settings[k] for k in DOWNLOADED_FOR.get(step, ["area"])}, sort_keys=True)
+    wanted = json.dumps({k: settings[k] for k in DOWNLOADED_FOR.get(step, ["area"]) if k in settings}, sort_keys=True)
     note = folder / "downloaded-for.json"
     if folder.exists() and any(folder.iterdir()) and (not note.exists() or note.read_text() != wanted):
         print(f"{name} {step}: the area or source changed, downloading again", flush=True)
@@ -153,6 +153,7 @@ def data_stamp(name):
     digest = hashlib.sha256()
     for file in PASSED_ON:
         digest.update((raw(name) / "base" / f"{file}.geojson").read_bytes())
+    digest.update((raw(name) / "base/osm_coast.json").read_bytes())
     return digest.hexdigest()[:16]
 
 
