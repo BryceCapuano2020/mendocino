@@ -10,5 +10,5 @@ OUT = RAW / "out"
 SETTINGS = json.loads((HOME / "map.json").read_text())
 BBOX = WEST, SOUTH, EAST, NORTH = tuple(SETTINGS["area"])
 CENTER = (WEST + EAST) / 2, (SOUTH + NORTH) / 2
-METERS = SETTINGS.get("projection") or f"+proj=laea +lat_0={CENTER[1]} +lon_0={CENTER[0]} +units=m"
+METERS = f"+proj=laea +lat_0={CENTER[1]} +lon_0={CENTER[0]} +units=m"
 RULES = [json.loads((ROOT / "rules" / f"{name}.json").read_text()) for name in SETTINGS["rules"]]

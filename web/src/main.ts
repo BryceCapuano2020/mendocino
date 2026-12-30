@@ -145,7 +145,7 @@ function describe(f: MapGeoJSONFeature, ground: Ground | null, at: string): Node
 
 function groundAt(x: number, y: number): Ground | null {
   const [land] = landOn ? map.queryRenderedFeatures([x, y], { layers: ["land"] }) : [];
-  return land ? { kind: land.properties.kind, name: land.properties.name, nearSite: map.queryRenderedFeatures([x, y], { layers: ["nocamp"] }).length > 0 } : null;
+  return land ? { kind: land.properties.kind, name: land.properties.name, state: land.properties.state, nearSite: map.queryRenderedFeatures([x, y], { layers: ["nocamp"] }).length > 0 } : null;
 }
 
 function openGround(x: number, y: number): void {

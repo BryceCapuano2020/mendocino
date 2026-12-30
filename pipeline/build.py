@@ -14,13 +14,13 @@ ROOT = HERE.parent
 PYTHON = ROOT / ".venv/bin/python"
 
 STEPS = {
-    "base": dict(needs=[], reads=["firedata.py"], settings=["area", "projection", "forests", "fires", "peakFeet"],
+    "base": dict(needs=[], reads=["firedata.py"], settings=["area", "forests", "fires", "peakFeet"],
                  fetch=["usfs", "blm", "fires", "counties", "osm", "gnis"], run=["fetch_elevation", "build", "verify"],
                  makes=["base.pmtiles", "fires.pmtiles", "peaks.json"]),
     "terrain": dict(needs=[], reads=[], settings=["area"], fetch=["dem", "landcover"],
                     run=["dem", "mosaic", "relief", "contours", "forest", "verify"],
                     makes=["dem.pmtiles", "relief.pmtiles", "contours.pmtiles", "forest.pmtiles"]),
-    "land": dict(needs=["base"], reads=[], settings=["area", "projection", "rules"], fetch=[], run=["build"],
+    "land": dict(needs=["base"], reads=[], settings=["area", "rules"], fetch=[], run=["build"],
                  makes=["land.pmtiles", "land.json"]),
     "burn": dict(needs=["base"], reads=["firedata.py"], settings=["area", "fires"], fetch=[], run=["fetch", "build"],
                  makes=["burn-*.pmtiles", "burns.json"]),
@@ -29,6 +29,9 @@ STEPS = {
 }
 LAYER_STEP = {"base": "base", "fires": "base", "land": "land", "burn": "burn", "contours": "terrain", "relief": "terrain",
               "dem": "terrain", "forest": "terrain", "oldmaps": "oldmaps"}
+ONLY_FOR_LAYER = {"landcover": "forest", "forest": "forest"}
+DOWNLOADED_FOR = {"base": ["area", "fires"]}
+PASSED_ON = ["blm_sma", "usfs_ownership", "usfs_recsite", "counties", "fires"]
 ONLY_IF_LISTED = {"fires.pmtiles": "fires", "dem.pmtiles": "dem", "relief.pmtiles": "relief", "contours.pmtiles": "contours",
                   "forest.pmtiles": "forest"}
 
@@ -79,7 +82,7 @@ def inputs(name, step, settings):
     rule = STEPS[step]
     digest = hashlib.sha256()
     digest.update(json.dumps({k: settings.get(k) for k in rule["settings"]}, sort_keys=True).encode())
-    files = [HERE / "area.py", *(HERE / f for f in rule["reads"]), *(HERE / step).glob("*.py")]
+    files = [HERE / "area.py", *(HERE / f for f in rule["reads"]), *(HERE / step).glob("*.py"), *(HERE / step).glob("*.json")]
     if step == "land":
         files += [ROOT / "rules" / f"{r}.json" for r in settings["rules"]] + list((home(name) / "places").glob("*.json"))
     if step == "oldmaps":
@@ -87,7 +90,7 @@ def inputs(name, step, settings):
     for file in sorted(files):
         digest.update(file.name.encode() + file.read_bytes())
     for needed in rule["needs"]:
-        digest.update(stamp_of(name, needed).encode())
+        digest.update((stamp_of(name, needed) + stamp_of(name, f"{needed} data")).encode())
     return digest.hexdigest()[:16]
 
 
@@ -107,11 +110,12 @@ def publish(name, step, settings):
 
     out = raw(name) / "out"
     (home(name) / "tiles").mkdir(exist_ok=True)
-    for pattern in STEPS[step]["makes"]:
-        made = sorted(out.glob(pattern))
-        wanted = ONLY_IF_LISTED.get(pattern) is None or ONLY_IF_LISTED[pattern] in settings["layers"]
-        if not made and wanted and "*" not in pattern:
+    wanted_here = {p: ONLY_IF_LISTED.get(p) is None or ONLY_IF_LISTED[p] in settings["layers"] for p in STEPS[step]["makes"]}
+    for pattern, wanted in wanted_here.items():
+        if wanted and "*" not in pattern and not (out / pattern).exists():
             raise SystemExit(f"{name} {step} did not make {pattern}. If the area has none, take that layer out of map.json")
+    for pattern, wanted in wanted_here.items():
+        made = sorted(out.glob(pattern))
         for old in place_for(name, pattern).parent.glob(pattern):
             if not wanted or old.name not in {f.name for f in made}:
                 old.unlink()
@@ -123,10 +127,39 @@ def publish(name, step, settings):
                 shutil.move(file, place)
 
 
+def needed_by_others(name, settings):
+    return any("base" in STEPS[s]["needs"] and stamp_of(name, s) != inputs(name, s, settings) for s in chosen_steps(settings))
+
+
+def set_aside(folder):
+    number = 1
+    while (aside := folder.with_name(f"{folder.name}-before-{number}")).exists():
+        number += 1
+    folder.rename(aside)
+
+
+def keep_downloads_for(name, step, settings):
+    folder = raw(name) / step
+    wanted = json.dumps({k: settings[k] for k in DOWNLOADED_FOR.get(step, ["area"])}, sort_keys=True)
+    note = folder / "downloaded-for.json"
+    if folder.exists() and any(folder.iterdir()) and (not note.exists() or note.read_text() != wanted):
+        print(f"{name} {step}: the area or source changed, downloading again", flush=True)
+        set_aside(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    note.write_text(wanted)
+
+
+def data_stamp(name):
+    digest = hashlib.sha256()
+    for file in PASSED_ON:
+        digest.update((raw(name) / "base" / f"{file}.geojson").read_bytes())
+    return digest.hexdigest()[:16]
+
+
 def run(name, step, settings, again):
     stamp = inputs(name, step, settings)
     whole = [p for p in STEPS[step]["makes"] if ONLY_IF_LISTED.get(p) is None or ONLY_IF_LISTED[p] in settings["layers"]]
-    present = all(any(place_for(name, p).parent.glob(p)) for p in whole if "*" not in p)
+    present = all(place_for(name, p).exists() for p in whole if "*" not in p) and (step != "base" or (raw(name) / "base/blm_sma.geojson").exists() or not needed_by_others(name, settings))
     if stamp_of(name, step) == stamp and present and not again:
         print(f"{name} {step}: unchanged", flush=True)
         return
@@ -136,12 +169,15 @@ def run(name, step, settings, again):
     for pattern in STEPS[step]["makes"]:
         for old in out.glob(pattern):
             old.unlink()
-    (raw(name) / step).mkdir(exist_ok=True)
+    keep_downloads_for(name, step, settings)
+    fetches, scripts = ([s for s in STEPS[step][k] if ONLY_FOR_LAYER.get(s, "base") in settings["layers"]] for k in ("fetch", "run"))
     with ThreadPoolExecutor(6) as pool:
-        list(pool.map(lambda f: call(name, step, *(("fetch", f) if step == "terrain" else (f"fetch_{f}",))), STEPS[step]["fetch"]))
-    for script in STEPS[step]["run"]:
+        list(pool.map(lambda f: call(name, step, *(("fetch", f) if step == "terrain" else (f"fetch_{f}",))), fetches))
+    for script in scripts:
         call(name, step, script)
     publish(name, step, settings)
+    if step == "base":
+        record(name, "base data", data_stamp(name))
     record(name, step, stamp)
     print(f"{name} {step}: done", flush=True)
 
@@ -156,14 +192,16 @@ def main():
     if unknown := set(asked) - set(STEPS):
         raise SystemExit(f"no step {', '.join(unknown)}; steps are {', '.join(STEPS)}")
     settings = json.loads((home(name) / "map.json").read_text())
-    if bad := subprocess.run(["node", "--experimental-strip-types", "--no-warnings", ROOT / "web/site/check-map.ts", name], capture_output=True, text=True).stdout.strip():
-        raise SystemExit(bad)
+    checked = subprocess.run(["node", "--experimental-strip-types", "--no-warnings", ROOT / "web/site/check-map.ts", name], capture_output=True, text=True)
+    if checked.returncode or checked.stdout.strip():
+        raise SystemExit(checked.stdout.strip() or checked.stderr.strip())
     steps = [s for s in STEPS if s in asked] or chosen_steps(settings)
     if "--fresh" in sys.argv:
         for step in steps:
-            kept = raw(name) / step
-            if kept.exists():
-                kept.rename(raw(name) / f"{step}-before-{int(kept.stat().st_mtime)}")
+            if (raw(name) / step).exists():
+                set_aside(raw(name) / step)
+    if any("base" in STEPS[s]["needs"] for s in steps) and "base" not in steps and not (raw(name) / "base/blm_sma.geojson").exists():
+        steps.insert(0, "base")
     again = "--again" in sys.argv or "--fresh" in sys.argv
     for ready in ([s for s in steps if not STEPS[s]["needs"]], [s for s in steps if STEPS[s]["needs"]]):
         with ThreadPoolExecutor(2) as pool:
@@ -173,4 +211,5 @@ def main():
             raise SystemExit("\n\n".join(failed))
 
 
-main()
+if __name__ == "__main__":
+    main()

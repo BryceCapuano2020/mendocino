@@ -118,8 +118,18 @@ test("a site too large for its host is refused before release", () => {
 });
 
 test("folder names that clash with the site are refused", () => {
-  for (const id of ["assets", "tiles", "Two Words", "../up"]) assert.ok(mapFileErrors(id, file).length, id);
+  for (const id of ["assets", "tiles", "home", "Two Words", "../up"]) assert.ok(mapFileErrors(id, file).length, id);
   assert.deepEqual(mapFileErrors("two-words", file), []);
+});
+
+test("layers that stop at the lower 48 are refused elsewhere", () => {
+  const alaska = { ...file, area: [-150, 61, -149, 62] as MapFile["area"] };
+  assert.deepEqual(mapFileErrors("a", alaska), []);
+  assert.match(mapFileErrors("a", { ...alaska, layers: ["base", "forest", "burn"] }).join(), /forest only covers.*burn only covers/);
+});
+
+test("a BLM rule must say its state", () => {
+  assert.match(ruleErrors("x", { kind: "blm", dispersed: true, rows: [], checked: "2026-01-01", quotes: [], links: [] }).join(), /needs its state/);
 });
 
 test("a forest rule must name its forest", () => {

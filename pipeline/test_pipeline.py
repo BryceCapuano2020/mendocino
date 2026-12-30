@@ -1,5 +1,7 @@
+import json
 import os
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -9,6 +11,7 @@ sys.path[:0] = [str(HERE), str(HERE / "base")]
 
 from shapely.geometry import LineString, box, mapping
 
+import build
 from firedata import distinct, nifc
 from geo import Corridor
 from match import Index, split
@@ -31,6 +34,43 @@ class Areas(unittest.TestCase):
     def test_a_missing_name_or_year_stays_missing(self):
         read = nifc({"INCIDENT": "Unknown", "FIRE_YEAR_INT": 0, "GIS_ACRES": None})
         self.assertEqual((read["name"], read["year"]), (None, None))
+
+
+class Builds(unittest.TestCase):
+    def setUp(self):
+        self.folder = tempfile.TemporaryDirectory()
+        self.root, build.ROOT = build.ROOT, Path(self.folder.name)
+        (build.raw("a") / "out").mkdir(parents=True)
+        (build.home("a") / "tiles").mkdir(parents=True)
+        self.settings = {"area": [0, 0, 1, 1], "fires": "nifc", "forests": [], "rules": [], "layers": ["base", "fires", "land"]}
+
+    def tearDown(self):
+        build.ROOT = self.root
+        self.folder.cleanup()
+
+    def test_a_changed_area_never_reuses_old_downloads(self):
+        build.keep_downloads_for("a", "base", self.settings)
+        old = build.raw("a") / "base/old.json"
+        old.write_text("{}")
+        build.keep_downloads_for("a", "base", self.settings)
+        self.assertTrue(old.exists())
+        build.keep_downloads_for("a", "base", {**self.settings, "area": [0, 0, 2, 1]})
+        self.assertFalse(old.exists())
+        self.assertTrue((build.raw("a") / "base-before-1/old.json").exists())
+        build.keep_downloads_for("a", "base", {**self.settings, "area": [0, 0, 2, 1], "fires": "calfire"})
+        self.assertTrue((build.raw("a") / "base-before-2").exists())
+
+    def test_an_incomplete_step_publishes_nothing(self):
+        (build.raw("a") / "out/base.pmtiles").write_text("new")
+        (build.raw("a") / "out/peaks.json").write_text("{}")
+        with self.assertRaises(SystemExit):
+            build.publish("a", "base", self.settings)
+        self.assertFalse((build.home("a") / "tiles/base.pmtiles").exists())
+
+    def test_new_downloads_make_the_layers_built_on_them_stale(self):
+        before = build.inputs("a", "land", self.settings)
+        build.record("a", "base data", "changed")
+        self.assertNotEqual(build.inputs("a", "land", self.settings), before)
 
 
 if __name__ == "__main__":

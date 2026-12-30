@@ -37,7 +37,8 @@ def fetch(year):
         except requests.RequestException as error:
             problem = str(error)[:200]
         time.sleep(3 * (attempt + 1))
-    return year, None if year < THIS_YEAR - 2 else f"not out yet: {problem}"
+    print(year, problem, flush=True)
+    return year, None
 
 
 with ThreadPoolExecutor(4) as pool:

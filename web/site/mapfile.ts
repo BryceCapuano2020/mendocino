@@ -10,7 +10,6 @@ export type MapFile = {
   title: string[];
   published: boolean;
   area: Area;
-  projection?: number;
   firstYear: number;
   forests: string[];
   rules: string[];
@@ -24,8 +23,8 @@ export type MapFile = {
 export const LAYER_TILES: Record<string, string[]> = {
   base: ["base"], fires: ["fires"], land: ["land"], burn: [], contours: ["contours"], relief: ["relief"], dem: ["dem"], forest: ["forest"], oldmaps: [],
 };
-const RESERVED = new Set(["assets", "data", "tiles", "glyphs"]);
-const FIELDS = new Set(["title", "published", "area", "projection", "firstYear", "forests", "rules", "fires", "peakFeet", "layers", "subjects", "credits"]);
+const RESERVED = new Set(["assets", "data", "tiles", "glyphs", "home", "main", "index"]);
+const FIELDS = new Set(["title", "published", "area", "firstYear", "forests", "rules", "fires", "peakFeet", "layers", "subjects", "credits"]);
 const KINDS = new Set(LAND.map((l) => l.id));
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 const words = (text: string) => (text.match(/[A-Za-z][A-Za-z'’]+/g) ?? []).length;
@@ -48,7 +47,9 @@ export function mapFileErrors(id: string, file: MapFile): string[] {
   if (area) {
     const [w, s, e, n] = area;
     need(w >= -180 && e <= 180 && s >= -85 && n <= 85 && w < e && s < n, "area is not west, south, east, north in degrees");
-    need(e - w <= 4 && n - s <= 3, "area is larger than 4 by 3 degrees");
+    need(Math.max(e - w, n - s) <= 2.5 && (e - w) * (n - s) <= 3, "area is larger than 3 square degrees or 2.5 on a side");
+    const lower48 = w >= -125 && e <= -66 && s >= 24 && n <= 50;
+    for (const layer of ["forest", "burn"]) need(lower48 || !file.layers?.includes(layer), `${layer} only covers the lower 48 states`);
     need(e - w >= 0.05 && n - s >= 0.05, "area is smaller than 0.05 degrees");
   }
   need(Number.isInteger(file.firstYear) && file.firstYear >= 1500 && file.firstYear < new Date().getFullYear() - 20, "firstYear is a year");
@@ -75,6 +76,7 @@ export function ruleErrors(name: string, rule: Rule): string[] {
   const need = (ok: boolean, message: string) => { if (!ok) errors.push(`rules/${name}: ${message}`); };
   need(KINDS.has(rule.kind), `kind ${rule.kind}`);
   need(rule.kind === "blm" || !!rule.name, "names no unit, so it would cover every unit of its kind");
+  need(rule.kind !== "blm" || /^\d\d$/.test(rule.state ?? ""), "a BLM rule needs its state's two digit Census number");
   need(typeof rule.dispersed === "boolean", "dispersed is true or false");
   need(/^\d{4}-\d\d-\d\d$/.test(rule.checked ?? "") && Date.parse(rule.checked) <= Date.now(), "checked is the day it was read");
   need(!rule.siteBuffer || rule.siteBuffer.miles > 0, "siteBuffer needs miles");

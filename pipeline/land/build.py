@@ -9,10 +9,10 @@ from shapely.ops import transform, unary_union
 from area import BBOX, HOME, METERS, OUT, RAW, RULES
 
 BASE, WORK = RAW / "base", RAW / "land"
-MILE, ACRE = 1609.344, 4046.86
+MILE, ACRE, GAP = 1609.344, 4046.86, 15
 to_meters = Transformer.from_crs(4326, METERS, always_xy=True).transform
 to_degrees = Transformer.from_crs(METERS, 4326, always_xy=True).transform
-AREA = transform(to_meters, box(*BBOX))
+AREA = transform(to_meters, shapely.segmentize(box(*BBOX), 0.01))
 AGENCY = {
     "BLM": ("blm", None), "ST": ("state", None), "BIA": ("tribal", None), "NTVALL": ("tribal", None), "NTVPIC": ("tribal", None),
     "NPS": ("nps", None), "FWS": ("federal", "Fish and Wildlife Service"), "USBR": ("federal", "Bureau of Reclamation"),
@@ -46,10 +46,19 @@ def developed_sites(rule):
                 yield Point(to_meters(p["lon"], p["lat"]))
 
 
+def by_state(ground):
+    for state, g in sorted(grouped("counties", lambda p: p["STATE"]).items()):
+        yield state, ground.intersection(g)
+
+
 def ownership():
     nothing = shapely.Polygon()
+    country = unary_union(list(grouped("counties", lambda p: p["STATE"]).values()))
     forest = grouped("usfs_ownership", lambda p: (p["ownerclassification"] == "USDA FOREST SERVICE", p["forestname"]))
     survey = grouped("blm_sma", lambda p: p["ADMIN_AGENCY_CODE"])
+    covered = unary_union(list(survey.values()))
+    if covered.intersection(country).area < country.area * 0.9:
+        raise SystemExit("the ownership survey covers too little of this area")
     owned = {name: g for (mine, name), g in forest.items() if mine}
     all_forest, second_opinion = unary_union(list(owned.values())), survey.get(FOREST, nothing)
     land = [("nfs", name, g.intersection(second_opinion)) for name, g in owned.items()]
@@ -60,7 +69,10 @@ def ownership():
             kind, name = AGENCY.get(code, ("check", None))
             land.append((kind, name, survey[code].difference(taken)))
             taken = unary_union([taken, survey[code]])
-    land.append(("private", None, AREA.difference(taken)))
+    private = unary_union([survey[code] for code in PRIVATE if code in survey]).difference(taken)
+    land.append(("private", None, private))
+    gaps = country.difference(unary_union([taken, private]))
+    land.append(("check", None, gaps.buffer(-GAP).buffer(GAP).intersection(gaps)))
     return owned, [entry for entry in land if entry[2].area > ACRE]
 
 
@@ -68,7 +80,9 @@ def main():
     owned, land = ownership()
     circles = [unary_union([p.buffer(rule["siteBuffer"]["miles"] * MILE, 48) for p in developed_sites(rule["siteBuffer"])]).intersection(owned[rule["name"]])
                for rule in RULES if "siteBuffer" in rule and rule["name"] in owned]
-    write("land", [(g, {"kind": kind, **({"name": name} if name else {})}) for kind, name, g in land])
+    parts = [(g, {"kind": kind, **({"name": name} if name else {})}) for kind, name, g in land if kind != "blm"]
+    parts += [(g, {"kind": "blm", "state": state}) for kind, _, whole in land if kind == "blm" for state, g in by_state(whole)]
+    write("land", parts)
     write("nocamp", [(g, {"kind": "nocamp"}) for g in circles])
     for kind, name, g in land:
         print(kind, name, round(g.area / 4046.86))

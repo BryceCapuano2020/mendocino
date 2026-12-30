@@ -40,12 +40,17 @@ def elevation(point):
 
 cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
 todo = [p for p in gnis_peaks() + osm_peaks() if key(p) not in cache]
+failed = 0
 with ThreadPoolExecutor(10) as pool:
     for index, (k, value) in enumerate(pool.map(elevation, todo)):
         if value is not False:
             cache[k] = value
+        else:
+            failed += 1
         if index % 50 == 49:
             save(CACHE, cache)
 save(CACHE, cache)
+if failed > len(cache) * 0.05:
+    raise SystemExit(f"{failed} heights did not arrive, run it again")
 save(OUT / "peaks.json", cache)
 print("elevation", len(cache), flush=True)

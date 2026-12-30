@@ -2,7 +2,6 @@
   "title": ["Mendocino", "National Forest"],
   "published": true,
   "area": [-123.4, 38.9, -122.35, 40.32],
-  "projection": 3310,
   "firstYear": 1850,
   "forests": ["Mendocino National Forest"],
   "rules": ["usfs-mendocino", "blm-california", "blm-ukiah"],

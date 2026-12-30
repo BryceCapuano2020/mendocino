@@ -10,10 +10,11 @@ export const LAND = [
   { id: "check", label: "Unclear", color: "#e58f8f" },
 ];
 
-export type Ground = { kind: string; name?: string; nearSite: boolean };
+export type Ground = { kind: string; name?: string; state?: string; nearSite: boolean };
 export type Rule = {
   kind: string;
   name?: string;
+  state?: string;
   dispersed: boolean;
   siteBuffer?: { miles: number };
   rows: [string, string][];
@@ -25,7 +26,7 @@ export type Rule = {
 export const ownerOf = (ground: Ground) => ground.name ?? LAND.find((l) => l.id === ground.kind)?.label ?? "Unclear";
 
 export const rulesFor = (ground: Ground, all: Rule[]) => {
-  const fitting = all.filter((r) => r.kind === ground.kind && (r.name === undefined || r.name === ground.name));
+  const fitting = all.filter((r) => r.kind === ground.kind && (r.name ?? ground.name) === ground.name && (r.state ?? ground.state) === ground.state && (r.name ?? r.state) !== undefined);
   return fitting.some((r) => r.dispersed) ? fitting : [];
 };
 

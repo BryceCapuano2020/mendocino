@@ -28,13 +28,12 @@
 |---|---|
 | `title` | Lines of the title |
 | `published` | `false` keeps it out of releases |
-| `area` | West, south, east, north in degrees. At most 4 by 3 |
+| `area` | West, south, east, north in degrees. At most 2.5 on a side and 3 square degrees |
 | `firstYear` | Start of the year slider |
 | `forests` | National forests whose gates and fords are shown. Empty means the whole area |
 | `rules` | Files in `rules/`. Without one, land shows only its owner |
 | `fires` | `calfire` in California, `nifc` elsewhere |
 | `peakFeet` | Optional. Four falling heights that set how early peaks appear |
-| `projection` | Optional. EPSG number. The default is centered on the area |
 | `layers` | Any of `base fires land burn contours relief dem forest oldmaps`. `base` is required |
 | `subjects` | Legend order, labels and colors. One places file each |
 | `credits` | Data sources shown on the map |
@@ -49,8 +48,9 @@
 
 ## Rules
 
-- A camping rule names its forest. A BLM rule covers every BLM acre on the map, so list one only when that is true.
+- A camping rule names its forest. A BLM rule gives its state by Census number and shows only there.
 - Force a rebuild with `--again`. Download everything again with `--fresh`.
+- Changing the area or the fire source downloads again. The old downloads are set aside in `raw/<map>`.
 - Elevation and place names come from US sources. Tree cover and burn severity cover the lower 48 states.
 
 ## Release
