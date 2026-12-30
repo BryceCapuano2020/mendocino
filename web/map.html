@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>%TITLE%</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M12 3 22 21H2z' fill='%232d5a35'/></svg>" />
+    <link rel="preload" href="%PLACES%" as="fetch" crossorigin vite-ignore />
+    <script type="application/json" id="settings">%SETTINGS%</script>
+    <script type="module" src="/main.ts"></script>
+  </head>
+  <body>
+    <aside id="legend">
+      <header id="cartouche"><h1>%HEADING%</h1></header>
+      <div id="find"><input id="search" type="search" placeholder="Search" aria-label="Search" autocomplete="off" /></div>
+      <section id="subjects" aria-label="Subjects"></section>
+      <section id="ground" aria-label="Land"></section>
+      <section id="layers" aria-label="Layers"></section>
+      <section id="index" aria-label="Places"></section>
+    </aside>
+    <main>
+      <div id="frame"><div id="map"></div><svg id="neatline" aria-hidden="true"></svg></div>
+      <footer id="timeline"></footer>
+    </main>
+    <aside id="sheet" hidden></aside>
+  </body>
+</html>

@@ -1,8 +1,8 @@
-import { ownerOf, rules, verdict, type Ground } from "./camping.ts";
+import { details, ownerOf, verdict, type Ground, type Rule } from "./camping.ts";
 import { h, symbol } from "./dom.ts";
 import { shapeOf } from "./icons.ts";
 import { credit, nearest, otherNames, span, subheading, type Place, type Quote } from "./places.ts";
-import { inkOf, kindLabel, SUBJECTS } from "./subjects.ts";
+import { inkOf, kindLabel, labelOf } from "./subjects.ts";
 
 export type Row = [string, string | number | null | undefined];
 
@@ -32,7 +32,7 @@ export function placeSheet(place: Place, all: Place[], choose: (p: Place) => voi
       ["Altitude", place.ft && `${place.ft.toLocaleString("en-US")} ft`],
       ["Position", `${place.lat.toFixed(4)}, ${place.lon.toFixed(4)}`],
       [place.precision === "exact" ? "Exact" : place.precision === "area" ? "General area" : "Approximate", place.locationBasis],
-      ["Subject", place.subjects.map((s) => SUBJECTS.find((x) => x.id === s)?.label ?? s).join(", ")],
+      ["Subject", place.subjects.map(labelOf).join(", ")],
     ]),
     h("div", { className: "quotes", style: `--subject:${ink}` }, ...quotes.map(quote)),
     h("h3", {}, "Nearby"),
@@ -49,9 +49,9 @@ export function featureSheet(title: string, over: string, list: Row[], close: ()
   return shell(title, over, close, rows(list)).filter((n): n is Node => n !== null);
 }
 
-export function groundSheet(ground: Ground, at: string, close: () => void): Node[] {
-  const { rows: list, quotes, links } = rules(ground);
-  const status = verdict(ground);
+export function groundSheet(ground: Ground, all: Rule[], at: string, close: () => void): Node[] {
+  const { rows: list, quotes, links } = details(ground, all);
+  const status = verdict(ground, all);
   if (!status) return shell(ownerOf(ground), "", close).filter((n): n is Node => n !== null);
   return shell(status, ownerOf(ground), close,
     rows([...list, ["Position", at]]),

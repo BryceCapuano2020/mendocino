@@ -1,0 +1,62 @@
+{
+ "archive": [],
+ "files": {},
+ "images": {},
+ "eras": [
+  {
+   "year": 1920,
+   "title": "USGS Topographic Quadrangles",
+   "scale": "1:62,500 and 1:125,000",
+   "errorMeters": 80,
+   "usgs": {
+    "scales": [
+     62500,
+     125000
+    ],
+    "years": [
+     1890,
+     1936
+    ],
+    "near": 1920
+   },
+   "maker": "U.S. Geological Survey",
+   "url": "https://ngmdb.usgs.gov/topoview/"
+  },
+  {
+   "year": 1952,
+   "title": "USGS Topographic Quadrangles, 15 Minute Series",
+   "scale": "1:62,500",
+   "errorMeters": 30,
+   "usgs": {
+    "scales": [
+     62500
+    ],
+    "years": [
+     1938,
+     1965
+    ],
+    "near": 1952
+   },
+   "maker": "U.S. Geological Survey",
+   "url": "https://ngmdb.usgs.gov/topoview/"
+  },
+  {
+   "year": 1981,
+   "title": "USGS Topographic Maps, 30 x 60 Minute Series",
+   "scale": "1:100,000",
+   "errorMeters": 40,
+   "usgs": {
+    "scales": [
+     100000
+    ],
+    "years": [
+     1970,
+     1995
+    ],
+    "near": 1981
+   },
+   "maker": "U.S. Geological Survey",
+   "url": "https://ngmdb.usgs.gov/topoview/"
+  }
+ ]
+}

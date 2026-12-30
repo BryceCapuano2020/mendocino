@@ -10,43 +10,45 @@ import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url";
 import type { GeoJSONSource, MapGeoJSONFeature } from "maplibre-gl";
 import { Protocol } from "pmtiles";
 import { altitudeAt } from "./altitude.ts";
-import { burnTitle, LAND, ownerOf, SEVERITY, verdict, type Burn, type Ground } from "./camping.ts";
+import { burnTitle, LAND, ownerOf, SEVERITY, verdict, type Ground } from "./camping.ts";
 import { h } from "./dom.ts";
 import { drawPlaceIcons, iconId } from "./icons.ts";
 import { drawNeatline } from "./neatline.ts";
 import { ALL_YEARS, mapFor, search, season, span, standing, type Place, vehicles } from "./places.ts";
 import { addAltitude, featureSheet, groundSheet, listSheet, placeButton, placeSheet, type Row } from "./sheet.ts";
 import { LAND_LAYERS, mapStyle, TOGGLES } from "./style.ts";
-import { inkOf, SUBJECTS } from "./subjects.ts";
+import { readSettings, viewOf } from "./settings.ts";
+import { allSubjects, inkOf, setSubjects } from "./subjects.ts";
 import { tileUrl } from "./tiles.ts";
 import { Timeline, type OldMap } from "./timeline.ts";
 
 const el = <T extends Element = HTMLElement>(id: string) => document.getElementById(id) as unknown as T;
 const hash = new URLSearchParams(location.hash.slice(1));
+const settings = readSettings();
+const tiles = (file: string) => tileUrl(settings.tiles[file], document.baseURI);
 const STRENGTH = { present: 1, undated: 0.8, past: 0.38, future: 0 };
 
+setSubjects(settings.subjects);
 maplibre.setWorkerUrl(workerUrl);
 maplibre.addProtocol("pmtiles", new Protocol().tile);
 const map = new maplibre.Map({
-  container: "map", style: mapStyle(), hash: "map", center: [-122.875, 39.61], zoom: 9, minZoom: 7.5, maxZoom: 17,
-  maxBounds: [[-123.75, 38.86], [-122.0, 40.36]], attributionControl: false,
+  container: "map", style: mapStyle(settings, document.baseURI), hash: "map", ...viewOf(settings.area), maxZoom: 17, attributionControl: false,
 });
 map.addControl(new maplibre.ScaleControl({ unit: "imperial", maxWidth: 160 }), "bottom-left");
 map.addControl(new maplibre.NavigationControl({ visualizePitch: true }), "top-right");
-map.addControl(new maplibre.AttributionControl({ compact: false, customAttribution: "© OpenStreetMap contributors, USDA Forest Service, USGS 3DEP, NLCD, BLM, CAL FIRE, MTBS" }), "bottom-right");
+map.addControl(new maplibre.AttributionControl({ compact: false, customAttribution: `© ${settings.credits.join(", ")}` }), "bottom-right");
 drawNeatline(map, el<SVGSVGElement>("neatline"));
 drawPlaceIcons(map);
 
 let places: Place[] = [];
-let oldMaps: OldMap[] = [];
 let chosen: Place | null = null;
 let shownMap: OldMap | null = null;
 let fade = 0;
 let landOn = false;
-let burns: Burn[] = [];
+const { oldMaps, burns, rules } = settings;
 const offSubjects = new Set<string>();
 
-const timeline = new Timeline(el("timeline"), () => refresh(), (strength) => { fade = strength; refreshOldMap(); });
+const timeline = new Timeline(el("timeline"), settings.firstYear, () => refresh(), (strength) => { fade = strength; refreshOldMap(); });
 
 const visible = () => places.filter((p) => p.subjects.some((s) => !offSubjects.has(s)) && standing(p, timeline.value) !== "future");
 const source = (id: string) => map.getSource(id) as GeoJSONSource;
@@ -67,13 +69,17 @@ function refresh(): void {
       return point(p, { id: p.id, name: p.name, ink: inkOf(subject), icon: iconId(p.kind, subject, p.precision), strength: STRENGTH[standing(p, year)], order: -p.quotes.length });
     }),
   });
+  if (map.getLayer("fire-fill")) showFires(year);
+  remember("year", year >= ALL_YEARS ? null : String(year));
+  refreshOldMap();
+  refreshIndex();
+}
+
+function showFires(year: number): void {
   const burned = year >= ALL_YEARS ? true : ["<=", ["get", "year"], year];
   for (const id of ["fire-fill", "fire-line"]) map.setFilter(id, burned as never);
   map.setFilter("fire-label", ["all", burned, ["to-boolean", ["get", "name"]], [">=", ["get", "acres"], ["step", ["zoom"], 20000, 10, 4000, 11, 500, 12, 0]]] as never);
   map.setPaintProperty("fire-fill", "fill-opacity", year >= ALL_YEARS ? 0.1 : ["interpolate", ["linear"], ["-", year, ["get", "year"]], 0, 0.45, 3, 0.2, 15, 0.05]);
-  remember("year", year >= ALL_YEARS ? null : String(year));
-  refreshOldMap();
-  refreshIndex();
 }
 
 function refreshOldMap(): void {
@@ -83,7 +89,7 @@ function refreshOldMap(): void {
   timeline.showMap(next, fade > 0);
   if (!next) return;
   if (!map.getSource("old-map")) {
-    map.addSource("old-map", { type: "raster", tileSize: 256, url: tileUrl(next.id, document.baseURI, __RELEASE__) });
+    map.addSource("old-map", { type: "raster", tileSize: 256, url: tiles(next.id) });
     map.addLayer({ id: "old-map", type: "raster", source: "old-map", paint: { "raster-fade-duration": 0 } }, "edge");
   }
   map.setLayoutProperty("old-map", "visibility", fade > 0 ? "visible" : "none");
@@ -101,7 +107,7 @@ function refreshIndex(): void {
 
 function openSheet(nodes: Node[], at?: { lon: number; lat: number }): void {
   el("sheet").replaceChildren(...nodes);
-  if (at) altitudeAt(tileUrl("dem", document.baseURI, __RELEASE__), at.lon, at.lat).then((value) => {
+  if (at && settings.tiles.dem) altitudeAt(tiles("dem"), at.lon, at.lat).then((value) => {
     if (value && nodes[0].isConnected) addAltitude(el("sheet"), value);
   });
   el("sheet").hidden = false;
@@ -131,7 +137,7 @@ const ORIGIN: Record<string, string> = { osm: "OSM", usfs: "USFS", blm: "BLM", b
 function describe(f: MapGeoJSONFeature, ground: Ground | null, at: string): Node[] {
   const p = f.properties;
   const title = p.name ?? p.ref ?? "Unnamed";
-  const shared: Row[] = [["Land", ground && ownerOf(ground)], ["Camping", ground && verdict(ground)], ["Position", at], ["Source", ORIGIN[p.src] ?? p.src]];
+  const shared: Row[] = [["Land", ground && ownerOf(ground)], ["Camping", ground && verdict(ground, rules)], ["Position", at], ["Source", ORIGIN[p.src] ?? p.src]];
   if (f.sourceLayer === "road") return featureSheet(title, ROAD_CLASS[p.cls] ?? "Road", [["Number", p.ref], ["Surface", String(p.surface ?? "").replaceAll("_", " ").replace(/native|ground|earth/, "dirt")], ["Vehicles", vehicles(p.veh)], ["Open", p.veh === "closed" ? "" : season(p.season)], ...shared], close);
   if (f.sourceLayer === "trail") return featureSheet(title, "Trail", [["Number", p.ref], ["Use", p.use?.replaceAll(",", ", ")], ...shared], close);
   return featureSheet(title, "Fire", [["Year", p.year], ["Acres", p.acres && Number(p.acres).toLocaleString("en-US")], ["Cause", p.cause]], close);
@@ -149,25 +155,25 @@ function openGround(x: number, y: number): void {
   chosen = null;
   remember("place", null);
   source("chosen").setData({ type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: { type: "Point", coordinates: [lng, lat] } }] });
-  openSheet(groundSheet(ground, `${lat.toFixed(4)}, ${lng.toFixed(4)}`, close), { lon: lng, lat });
+  openSheet(groundSheet(ground, rules, `${lat.toFixed(4)}, ${lng.toFixed(4)}`, close), { lon: lng, lat });
 }
 
 const CLICKABLE = ["road-paved", "road-gravel", "road-dirt", "road-track", "road-closed", "trail", "fire-line"];
 const near = (x: number, y: number, r: number): [[number, number], [number, number]] => [[x - r, y - r], [x + r, y + r]];
 
 function buildLegend(): void {
-  el("subjects").replaceChildren(...SUBJECTS.map((s) => {
+  el("subjects").replaceChildren(...allSubjects().map((s) => {
     const count = places.filter((p) => p.subjects.includes(s.id)).length;
     const box = h("input", { type: "checkbox", checked: !offSubjects.has(s.id), onchange: () => { box.checked ? offSubjects.delete(s.id) : offSubjects.add(s.id); refresh(); } });
     return h("label", { style: `--ink:${s.ink}` }, box, h("span", {}, s.label), h("small", {}, String(count)));
   }));
-  el("layers").replaceChildren(...TOGGLES.map((t) => {
+  el("layers").replaceChildren(...TOGGLES.filter((t) => t.layers.some((id) => map.getLayer(id))).map((t) => {
     const box = h("input", { type: "checkbox", checked: t.on, onchange: () => showLayers(t.layers, box.checked) });
     return h("label", {}, box, h("span", {}, t.label));
-  }), (() => {
+  }), settings.tiles.dem ? (() => {
     const box = h("input", { type: "checkbox", onchange: () => { map.setTerrain(box.checked ? { source: "dem", exaggeration: 1.3 } : null); map.easeTo({ pitch: box.checked ? 58 : 0, bearing: 0 }); } });
     return h("label", {}, box, h("span", {}, "Tilted view"));
-  })());
+  })() : "");
   buildGround();
 }
 
@@ -175,8 +181,8 @@ const key = (items: { label: string; color: string }[]) => h("p", { className: "
 
 function buildGround(): void {
   const land = h("input", { type: "checkbox", checked: hash.has("land"), onchange: () => showLand(land.checked) });
-  const landKey = key(LAND);
-  landKey.append(h("span", { className: "hatch" }, "No camping"));
+  const landKey = key(LAND.filter((l) => settings.land.includes(l.id)));
+  if (rules.some((r) => r.siteBuffer)) landKey.append(h("span", { className: "hatch" }, "No camping"));
   const showLand = (on: boolean) => {
     landOn = on;
     landKey.hidden = !on;
@@ -191,28 +197,31 @@ function buildGround(): void {
   const showBurn = (which: string) => {
     if (map.getLayer("burn")) { map.removeLayer("burn"); map.removeSource("burn"); }
     if (which) {
-      map.addSource("burn", { type: "raster", tileSize: 256, url: tileUrl(`burn-${which}`, document.baseURI, __RELEASE__) });
-      map.addLayer({ id: "burn", type: "raster", source: "burn", paint: { "raster-opacity": 0.8, "raster-resampling": "nearest", "raster-fade-duration": 0 } }, "land-over");
+      map.addSource("burn", { type: "raster", tileSize: 256, url: tiles(`burn-${which}`) });
+      map.addLayer({ id: "burn", type: "raster", source: "burn", paint: { "raster-opacity": 0.8, "raster-resampling": "nearest", "raster-fade-duration": 0 } }, map.getLayer("land-over") ? "land-over" : "burn-slot");
     }
     const acres = burns.find((b) => String(b.year) === which)?.acres;
     burnKey.replaceChildren(...(which ? [key(SEVERITY.map((s, i) => ({ ...s, label: acres ? `${s.label}, ${acres[i].toLocaleString("en-US")} acres` : s.label })))] : []));
     showLayers(["land-over"], landOn && which !== "");
     remember("burn", which || null);
   };
-  el("ground").replaceChildren(
-    h("label", {}, land, h("span", {}, "Land ownership")), landKey,
-    h("label", {}, h("span", {}, "Burn severity"), burn), burnKey);
+  if (settings.tiles.land) el("ground").append(h("label", {}, land, h("span", {}, "Land ownership")), landKey);
+  if (burns.length) el("ground").append(h("label", {}, h("span", {}, "Burn severity"), burn), burnKey);
+  el("ground").hidden = !el("ground").childElementCount;
   burn.value = hash.get("burn") ?? "";
-  showLand(land.checked);
+  showLand(land.checked && !!settings.tiles.land);
   showBurn(burn.value);
 }
 
-const showLayers = (layers: string[], on: boolean) => layers.forEach((id) => map.setLayoutProperty(id, "visibility", on ? "visible" : "none"));
+const showLayers = (layers: string[], on: boolean) => layers.filter((id) => map.getLayer(id)).forEach((id) => map.setLayoutProperty(id, "visibility", on ? "visible" : "none"));
 
-const load = <T,>(file: string): Promise<T> => fetch(new URL(file, document.baseURI)).then((r) => r.json());
+let clickable: string[] = [];
 
 map.once("style.load", async () => {
-  [places, oldMaps, burns] = await Promise.all([load<Place[]>("places.json"), load<OldMap[]>("oldmaps.json"), load<Burn[]>("burns.json")]);
+  const reply = await fetch(new URL(settings.places, document.baseURI)).catch(() => null);
+  if (reply?.ok) places = await reply.json();
+  else el("find").append(h("p", { role: "alert" }, "Places unavailable"));
+  clickable = CLICKABLE.filter((id) => map.getLayer(id));
   buildLegend();
   timeline.load(places, oldMaps);
   TOGGLES.filter((t) => !t.on).forEach((t) => showLayers(t.layers, false));
@@ -222,14 +231,14 @@ map.once("style.load", async () => {
 
   map.on("moveend", () => refreshIndex());
   map.on("mousemove", ({ point: { x, y } }) => {
-    map.getCanvas().style.cursor = map.queryRenderedFeatures(near(x, y, 4), { layers: ["place", "place-dot", ...CLICKABLE] }).length ? "pointer" : "";
+    map.getCanvas().style.cursor = map.queryRenderedFeatures(near(x, y, 4), { layers: ["place", "place-dot", ...clickable] }).length ? "pointer" : "";
   });
   map.on("click", ({ point: { x, y } }) => {
     const ids = new Set(map.queryRenderedFeatures(near(x, y, 5), { layers: ["place", "place-dot"] }).map((f) => f.properties.id));
     const hits = places.filter((p) => ids.has(p.id));
     if (hits.length === 1) return choose(hits[0]);
     if (hits.length) return openSheet(listSheet(hits, choose, close));
-    const feature = [1, 3, 6].map((r) => map.queryRenderedFeatures(near(x, y, r), { layers: CLICKABLE })[0]).find(Boolean);
+    const feature = [1, 3, 6].map((r) => map.queryRenderedFeatures(near(x, y, r), { layers: clickable })[0]).find(Boolean);
     if (!feature && landOn) return openGround(x, y);
     if (!feature) return chosen || !el("sheet").hidden ? close() : undefined;
     chosen = null;

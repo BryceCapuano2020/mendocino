@@ -1,6 +1,7 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from "maplibre-gl";
 import { LAND } from "./camping.ts";
 import { INK, PAPER } from "./subjects.ts";
+import type { Area, Settings } from "./settings.ts";
 import { tileUrl } from "./tiles.ts";
 
 const REGULAR = ["Old Standard Regular"];
@@ -14,9 +15,6 @@ const zoom = (...stops: (number | ExpressionSpecification)[]): ExpressionSpecifi
   ["interpolate", ["linear"], ["zoom"], ...stops] as unknown as ExpressionSpecification;
 const is = (field: string, ...values: string[]): ExpressionSpecification => ["in", ["get", field], ["literal", values]];
 const halo = { "text-halo-color": PAPER, "text-halo-width": 1.6 };
-
-const vector = (file: string) => ({ type: "vector" as const, url: tileUrl(file, document.baseURI, __RELEASE__) });
-const raster = (file: string) => ({ type: "raster" as const, tileSize: 256, url: vector(file).url });
 
 const OPEN: ExpressionSpecification = ["!=", ["get", "veh"], "closed"];
 const MAIN_PAVED: ExpressionSpecification = ["all", is("cls", "paved", "highway"), ["any", ["has", "ref"], [">=", ["zoom"], 11]]];
@@ -40,6 +38,8 @@ export const TOGGLES: Toggle[] = [
   { id: "fires", label: "Fire perimeters", on: false, layers: ["fire-fill", "fire-line", "fire-label"] },
 ];
 
+const TILED = new Set(["base", "fires", "land", "contours", "forest", "relief", "dem"]);
+
 const roadWidth = (scale: number) => zoom(7, 0.5 * scale, 10, 1.1 * scale, 13, 2.6 * scale, 16, 6 * scale);
 
 const line = (id: string, source: string, layer: string, color: string, width: ExpressionSpecification | number, more: Record<string, unknown> = {}, filter?: ExpressionSpecification, minzoom = 0): LayerSpecification =>
@@ -50,18 +50,19 @@ const label = (id: string, layer: string, font: string[], size: ExpressionSpecif
 
 const ranked = (base: number): ExpressionSpecification => [">=", ["zoom"], ["+", base, ["coalesce", ["get", "rank"], 3]]];
 
-const [W, S, E, N] = [-123.4, 38.9, -122.35, 40.32];
-const sheet = [[W, S], [E, S], [E, N], [W, N], [W, S]];
-const around = [[-130, 30], [-115, 30], [-115, 48], [-130, 48], [-130, 30]];
-const edge = { type: "FeatureCollection", features: [
-  { type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates: [around, sheet] } },
-  { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: sheet } },
-] } as GeoJSON.FeatureCollection;
+const ring = ([w, s, e, n]: Area) => [[w, s], [e, s], [e, n], [w, n], [w, s]];
 
-export function mapStyle(): StyleSpecification {
-  return {
+const edge = ([w, s, e, n]: Area) => ({ type: "FeatureCollection", features: [
+  { type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates: [ring([w - 8, s - 8, e + 8, n + 8]), ring([w, s, e, n])] } },
+  { type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: ring([w, s, e, n]) } },
+] }) as GeoJSON.FeatureCollection;
+
+export function mapStyle({ area, tiles }: Pick<Settings, "area" | "tiles">, page: string): StyleSpecification {
+  const vector = (file: string) => ({ type: "vector" as const, url: tileUrl(tiles[file] ?? "", page) });
+  const raster = (file: string) => ({ type: "raster" as const, tileSize: 256, url: vector(file).url });
+  const style: StyleSpecification = {
     version: 8,
-    glyphs: new URL("glyphs/", document.baseURI).href + "{fontstack}/{range}.pbf",
+    glyphs: new URL("../glyphs/", page).href + "{fontstack}/{range}.pbf",
     sources: {
       base: vector("base"),
       fires: vector("fires"),
@@ -70,7 +71,7 @@ export function mapStyle(): StyleSpecification {
       forest: vector("forest"),
       relief: raster("relief"),
       dem: { type: "raster-dem", encoding: "terrarium", tileSize: 256, url: vector("dem").url },
-      edge: { type: "geojson", data: edge },
+      edge: { type: "geojson", data: edge(area) },
       places: { type: "geojson", data: { type: "FeatureCollection", features: [] } },
       chosen: { type: "geojson", data: { type: "FeatureCollection", features: [] } },
     },
@@ -125,5 +126,11 @@ export function mapStyle(): StyleSpecification {
       { id: "place-dot", type: "circle", source: "places", paint: { "circle-radius": zoom(7, 2, 12, 3.6), "circle-color": ["get", "ink"], "circle-opacity": ["get", "strength"], "circle-stroke-color": PAPER, "circle-stroke-width": 1, "circle-stroke-opacity": ["get", "strength"] } },
       { id: "place", type: "symbol", source: "places", layout: { "symbol-sort-key": ["get", "order"], "icon-image": ["get", "icon"], "icon-size": zoom(7, 0.62, 11, 0.85, 14, 1.05), "icon-padding": 1, "text-field": ["step", ["zoom"], "", 10.5, ["get", "name"]], "text-font": BOLD, "text-size": 12, "text-anchor": "left", "text-offset": [1.25, 0], "text-justify": "left", "text-max-width": 9, "text-optional": true }, paint: { "text-color": ["get", "ink"], "icon-opacity": ["get", "strength"], "text-opacity": ["get", "strength"], ...halo } },
     ],
+  };
+  const held = (source: string) => !TILED.has(source) || source in tiles;
+  return {
+    ...style,
+    sources: Object.fromEntries(Object.entries(style.sources).filter(([id]) => held(id))),
+    layers: style.layers.filter((l) => !("source" in l) || held(l.source as string)),
   };
 }
