@@ -1,0 +1,183 @@
+{
+ "meridian": "21",
+ "townships": [
+  12,
+  29
+ ],
+ "ranges": [
+  3,
+  15
+ ],
+ "archive": [
+  "CAT31437373",
+  "CAT31437457",
+  "CAT31437791"
+ ],
+ "files": {
+  "lake1892.jp2": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4363/g4363l/la000021.jp2",
+  "tehama1878.jp2": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4363/g4363t/la000047.jp2",
+  "colusa1885.jp2": "https://tile.loc.gov/storage-services/service/gmd/gmd436/g4363/g4363c/la000016.jp2"
+ },
+ "images": {
+  "f1915": [
+   "CAT31437373/CAT31437373_0003.jp2",
+   1
+  ],
+  "t1915": [
+   "CAT31437791/CAT31437791_0003.jp2",
+   1
+  ],
+  "f1951": [
+   "CAT31437457/CAT31437457_0011.jp2",
+   1
+  ],
+  "tehama1878": [
+   "tehama1878.jp2",
+   2
+  ],
+  "colusa1885": [
+   "colusa1885.jp2",
+   2
+  ],
+  "lake1892": [
+   "lake1892.jp2",
+   2
+  ]
+ },
+ "eras": [
+  {
+   "year": 1885,
+   "yearTo": 1892,
+   "title": "Official map of the County of Tehama / Official map of Colusa County / Official map of Lake County",
+   "maker": "H. B. Shackelford & F. J. Nugent; De Jarnatt & Crane; S. H. Rice",
+   "scale": "1:79,200 (Colusa)",
+   "url": "https://www.loc.gov/item/2012590107/",
+   "errorMeters": 340,
+   "images": [
+    "tehama1878",
+    "colusa1885s",
+    "lake1892n",
+    "lake1892s"
+   ],
+   "sheets": [
+    {
+     "name": "Official map of the County of Tehama, California",
+     "year": 1878,
+     "url": "https://www.loc.gov/item/2012592106/"
+    },
+    {
+     "name": "Official map of Colusa County, California",
+     "year": 1885,
+     "url": "https://www.loc.gov/item/2012590107/"
+    },
+    {
+     "name": "Official map of Lake County, California",
+     "year": 1892,
+     "url": "https://www.loc.gov/item/2004629222/"
+    }
+   ]
+  },
+  {
+   "year": 1915,
+   "yearTo": 1915,
+   "title": "California National Forest, California : 1915 / Trinity National Forest, California : 1915",
+   "maker": "U.S. Forest Service",
+   "scale": null,
+   "url": "https://archive.org/details/CAT31437373",
+   "errorMeters": 490,
+   "images": [
+    "t1915",
+    "f1915"
+   ],
+   "sheets": [
+    {
+     "name": "California National Forest, California : 1915",
+     "year": 1915,
+     "url": "https://archive.org/details/CAT31437373"
+    },
+    {
+     "name": "Trinity National Forest, California : 1915",
+     "year": 1915,
+     "url": "https://archive.org/details/CAT31437791"
+    }
+   ]
+  },
+  {
+   "year": 1920,
+   "yearTo": 1935,
+   "title": "USGS Topographic Quadrangles, California",
+   "maker": "U.S. Geological Survey",
+   "scale": "1:62,500 and 1:125,000",
+   "url": "https://ngmdb.usgs.gov/topoview/",
+   "errorMeters": 80,
+   "usgs": {
+    "scales": [
+     62500,
+     125000
+    ],
+    "years": [
+     1914,
+     1936
+    ],
+    "near": 1920
+   }
+  },
+  {
+   "year": 1951,
+   "yearTo": 1951,
+   "title": "Mendocino National Forest, California, 1951",
+   "maker": "U.S. Forest Service",
+   "scale": null,
+   "url": "https://archive.org/details/CAT31437457",
+   "errorMeters": 350,
+   "images": [
+    "f1951"
+   ],
+   "sheets": [
+    {
+     "name": "Mendocino National Forest, California, 1951",
+     "year": 1951,
+     "url": "https://archive.org/details/CAT31437457"
+    }
+   ]
+  },
+  {
+   "year": 1952,
+   "yearTo": 1961,
+   "title": "USGS Topographic Quadrangles, California, 15 Minute Series",
+   "maker": "U.S. Geological Survey",
+   "scale": "1:62,500",
+   "url": "https://ngmdb.usgs.gov/topoview/",
+   "errorMeters": 30,
+   "usgs": {
+    "scales": [
+     62500
+    ],
+    "years": [
+     1938,
+     1962
+    ],
+    "near": 1951
+   }
+  },
+  {
+   "year": 1981,
+   "yearTo": 1994,
+   "title": "USGS Topographic Maps, California, 30 x 60 Minute Series",
+   "maker": "U.S. Geological Survey",
+   "scale": "1:100,000",
+   "url": "https://ngmdb.usgs.gov/topoview/",
+   "errorMeters": 40,
+   "usgs": {
+    "scales": [
+     100000
+    ],
+    "years": [
+     1970,
+     1995
+    ],
+    "near": 1981
+   }
+  }
+ ]
+}

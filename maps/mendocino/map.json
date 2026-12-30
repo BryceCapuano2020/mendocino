@@ -1,0 +1,21 @@
+{
+  "title": ["Mendocino", "National Forest"],
+  "published": true,
+  "area": [-123.4, 38.9, -122.35, 40.32],
+  "firstYear": 1850,
+  "forests": ["Mendocino National Forest"],
+  "rules": ["usfs-mendocino", "blm-california", "blm-ukiah"],
+  "fires": "calfire",
+  "peakFeet": [7000, 6000, 5000, 4000],
+  "layers": ["base", "fires", "land", "burn", "contours", "relief", "dem", "forest", "oldmaps"],
+  "subjects": [
+    { "id": "native", "label": "Native history", "ink": "#6d2f63" },
+    { "id": "settlers", "label": "Settlers", "ink": "#4a3b2a" },
+    { "id": "forest-service", "label": "Forest Service", "ink": "#2a5c38" },
+    { "id": "industry", "label": "Industry", "ink": "#8a5b06" },
+    { "id": "fires-memorials", "label": "Fires, memorials", "ink": "#b12a1c" },
+    { "id": "nature", "label": "Nature, camps", "ink": "#17686b" },
+    { "id": "trip-reports", "label": "Trip reports", "ink": "#39498f" }
+  ],
+  "credits": ["OpenStreetMap contributors", "USDA Forest Service", "USGS 3DEP", "NLCD", "BLM", "CAL FIRE", "MTBS"]
+}

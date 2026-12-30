@@ -27,8 +27,7 @@ export type Place = {
   quotes: Quote[];
 };
 
-export const ALL_YEARS = 2027;
-export const FIRST_YEAR = 1850;
+export const ALL_YEARS = new Date().getFullYear() + 1;
 
 export type Standing = "present" | "past" | "future" | "undated";
 

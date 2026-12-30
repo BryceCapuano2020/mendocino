@@ -4,8 +4,7 @@ import { test } from "node:test";
 
 const LIMIT = 2;
 const PROPER = [
-  "Mendocino National Forest", "CC BY-SA 4.0", "Old Standard Regular", "Old Standard Italic", "Old Standard Bold",
-  "© OpenStreetMap contributors, USDA Forest Service, USGS 3DEP, NLCD, BLM, CAL FIRE, MTBS",
+  "CC BY-SA 4.0", "Old Standard Regular", "Old Standard Italic", "Old Standard Bold",
 ];
 const folder = new URL("./", import.meta.url);
 
@@ -27,10 +26,10 @@ test("no label in the map runs past two words", () => {
   assert.deepEqual(found, []);
 });
 
-test("the page itself holds no phrase past two words", () => {
-  const page = readFileSync(new URL("../index.html", folder), "utf8");
+for (const name of ["map", "home"]) test(`the ${name} page itself holds no phrase past two words`, () => {
+  const page = readFileSync(new URL(`../${name}.html`, folder), "utf8");
   const labels = [...page.matchAll(/(?:aria-label|placeholder|title)="([^"]*)"|>([^<>]+)</g)].map((m) => (m[1] ?? m[2]).trim());
-  assert.deepEqual(labels.filter((l) => !PROPER.includes(l) && wordCount(l) > LIMIT), []);
+  assert.deepEqual(labels.filter((l) => !/[{};]/.test(l) && !PROPER.includes(l) && wordCount(l) > LIMIT), []);
 });
 
 test("the check catches a padded label and allows a source quote", () => {

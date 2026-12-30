@@ -3,5 +3,7 @@ node_modules/
 raw/
 sources/
 web/dist/
-scripts/fonts/node_modules/
+web/.site/
+pipeline/fonts/node_modules/
 .DS_Store
+__pycache__/

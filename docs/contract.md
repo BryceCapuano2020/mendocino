@@ -1,10 +1,10 @@
 # Data contract
 
-Area: longitude -123.40 to -122.35, latitude 38.90 to 40.32 (the forest plus about 10 miles).
+Every map is one folder in `maps/`. Its area, subjects and layers are in `maps/<map>/map.json`.
 
 ## Places
 
-One JSON array per research subject in `data/places/<subject>.json`. Each entry:
+One JSON array per research subject in `maps/<map>/places/<subject>.json`. Each entry:
 
 ```json
 {
@@ -36,7 +36,7 @@ Kinds: village, reservation, conflict, trail-of-removal, settlement, ranch, home
 ## Rules
 
 1. Write no prose. The only text is names, verbatim quotes and source credits.
-2. Save the text of every page you quote to `sources/<capture>.txt`. `node scripts/check.mjs` fails a quote that is not in its capture word for word. Mark cuts with ` … `.
+2. Save the text of every page you quote to `sources/<map>/<capture>.txt`. `node pipeline/check.mjs <map>` fails a quote that is not in its capture word for word. Mark cuts with ` … `.
 3. Length per quote: public domain 120 words, open license (Wikipedia, CC) 60 words, copyright under 15 words and one quote per source per place. Forum posts and personal sites are copyright.
 4. Rights: works of the US government and works published before 1931 are public domain. When unsure, use copyright.
 5. Coordinates come from a named record, never from memory. A place set from an old map or a description is `approximate`. A tribal territory, battle district or a place known only by its valley is `area`.

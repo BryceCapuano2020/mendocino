@@ -1,6 +1,6 @@
-# Mendocino National Forest
+# Maps
 
-[Open map](https://brycecapuano2020.github.io/mendocino/)
+[Mendocino National Forest](https://brycecapuano2020.github.io/mendocino/)
 
 ```bash
 cd web
@@ -8,13 +8,22 @@ npm install
 npm run dev
 ```
 
+Map builds need Python 3.14 and tippecanoe.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r pipeline/requirements.txt
+```
+
 | Path | Contents |
 |---|---|
-| `data/places` | Places |
-| `docs/contract.md` | Rules |
-| `scripts/check.mjs` | Checks |
-| `scripts` | Map builds |
-| `web` | Page |
+| `maps/<map>` | One map |
+| `rules` | Camping rules |
+| `pipeline` | Map builds and checks |
+| `web/src` | Page |
+| `web/site` | Site build |
+| `docs/new-map.md` | Adding a map |
+| `docs/contract.md` | Data rules |
 
 ## Sources
 
@@ -23,6 +32,8 @@ npm run dev
 - USGS, GNIS, 3DEP, NLCD 2021
 - BLM
 - CAL FIRE
+- NIFC
 - MTBS
+- US Census Bureau
 - Wikipedia, CC BY-SA 4.0
 - Old Standard, Libre Franklin, OFL
