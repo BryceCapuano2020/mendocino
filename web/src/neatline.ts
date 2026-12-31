@@ -21,12 +21,12 @@ export function drawNeatline(map: Map, svg: SVGSVGElement): void {
       const b = map.getBounds();
       const step = STEPS.find((s) => (b.getEast() - b.getWest()) / s >= 3) ?? STEPS.at(-1)!;
       for (let i = Math.ceil(b.getWest() / step); i * step < b.getEast(); i++) {
-        const x = map.project([i * step, b.getNorth()]).x;
+        const x = map.project([i * step, b.getNorth()]).x + BAND;
         if (x < 60 || x > w - 60) continue;
         parts.push(`<path d="M${x} 7V${BAND}M${x} ${h - BAND}V${h - 7}"/><text x="${x + 4}" y="17">${degrees(i * step)}</text>`);
       }
       for (let i = Math.ceil(b.getSouth() / step); i * step < b.getNorth(); i++) {
-        const y = map.project([b.getWest(), i * step]).y;
+        const y = map.project([b.getWest(), i * step]).y + BAND;
         if (y < 60 || y > h - 60) continue;
         parts.push(`<path d="M7 ${y}H${BAND}M${w - BAND} ${y}H${w - 7}"/><text transform="translate(17 ${y - 4}) rotate(-90)">${degrees(i * step)}</text>`);
       }
