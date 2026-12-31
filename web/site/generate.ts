@@ -56,6 +56,7 @@ export function generate(root: string, out: string, drafts: boolean, most = MOST
     const settings = publish(map, publicDir);
     const filled: Record<string, string> = {
       TITLE: escape(settings.title.join(" ")), HEADING: settings.title.map(escape).join("<br />"),
+      HOME: maps.length > 1 ? `<a id="home" href="../">‹ ${escape(site.title)}</a>` : "",
       PLACES: settings.places, SETTINGS: inScript(settings),
     };
     mkdirSync(`${pagesDir}/${map.id}`);

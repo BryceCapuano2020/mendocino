@@ -15,6 +15,7 @@ import { h } from "./dom.ts";
 import { drawPlaceIcons, iconId } from "./icons.ts";
 import { drawNeatline } from "./neatline.ts";
 import { ALL_YEARS, mapFor, search, season, span, standing, type Place, vehicles } from "./places.ts";
+import { placement } from "./reveal.ts";
 import { addAltitude, featureSheet, groundSheet, listSheet, placeButton, placeSheet, type Row } from "./sheet.ts";
 import { LAND_LAYERS, mapStyle, TOGGLES } from "./style.ts";
 import { readSettings, viewOf } from "./settings.ts";
@@ -105,14 +106,20 @@ function refreshIndex(): void {
     h("ul", { className: "list" }, ...found.slice(0, 400).map((p) => h("li", {}, placeButton(p, choose, span(p))))));
 }
 
-function openSheet(nodes: Node[], at?: { lon: number; lat: number }): void {
+function openSheet(nodes: Node[], at: { lon: number; lat: number }, altitude = true): void {
   el("sheet").replaceChildren(...nodes);
-  if (at && settings.tiles.dem) altitudeAt(tiles("dem"), at.lon, at.lat).then((value) => {
+  if (altitude && settings.tiles.dem) altitudeAt(tiles("dem"), at.lon, at.lat).then((value) => {
     if (value && nodes[0].isConnected) addAltitude(el("sheet"), value);
   });
   el("sheet").hidden = false;
   el("sheet").scrollTop = 0;
-  map.resize();
+  reveal(at);
+}
+
+function reveal({ lon, lat }: { lon: number; lat: number }): void {
+  const { clientWidth: width, clientHeight: height } = map.getContainer();
+  const move = placement(map.project([lon, lat]), { width, height }, el("sheet").offsetWidth, map.getZoom());
+  if (move) map.easeTo({ center: [lon, lat], ...move, duration: 350 });
 }
 
 function close(): void {
@@ -120,14 +127,12 @@ function close(): void {
   el("sheet").hidden = true;
   source("chosen").setData({ type: "FeatureCollection", features: [] });
   remember("place", null);
-  map.resize();
 }
 
 function choose(place: Place): void {
   chosen = place;
-  openSheet(placeSheet(place, places, choose, close), place.precision === "area" || place.ft ? undefined : place);
+  openSheet(placeSheet(place, places, choose, close), place, place.precision !== "area" && !place.ft);
   source("chosen").setData({ type: "FeatureCollection", features: [point(place, {})] });
-  if (!map.getBounds().contains([place.lon, place.lat]) || map.getZoom() < 10.5) map.easeTo({ center: [place.lon, place.lat], zoom: Math.max(map.getZoom(), 11.5) });
   remember("place", place.id);
 }
 
@@ -237,7 +242,7 @@ map.once("style.load", async () => {
     const ids = new Set(map.queryRenderedFeatures(near(x, y, 5), { layers: ["place", "place-dot"] }).map((f) => f.properties.id));
     const hits = places.filter((p) => ids.has(p.id));
     if (hits.length === 1) return choose(hits[0]);
-    if (hits.length) return openSheet(listSheet(hits, choose, close));
+    if (hits.length) return openSheet(listSheet(hits, choose, close), hits[0], false);
     const feature = [1, 3, 6].map((r) => map.queryRenderedFeatures(near(x, y, r), { layers: clickable })[0]).find(Boolean);
     if (!feature && landOn) return openGround(x, y);
     if (!feature) return chosen || !el("sheet").hidden ? close() : undefined;

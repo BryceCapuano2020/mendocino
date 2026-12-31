@@ -81,6 +81,12 @@ test("old links to the front page still reach their map", () => {
   assert.match(many, /if \(.*test\(location\.hash\)\) location\.replace\("\.\/one\/"/);
 });
 
+test("a map links back to the index only when there is one", () => {
+  const link = /<a id="home" href="\.\.\/">.*Map Index<\/a>/;
+  assert.match(readFileSync(build(world({ one: {}, two: {} })).pages.two, "utf8"), link);
+  assert.ok(!readFileSync(build(world({ one: {} })).pages.one, "utf8").includes('id="home"'));
+});
+
 test("source text cannot break the page, and private notes stay private", () => {
   const root = world({ one: { title: ["<b>A</b>"] } });
   const { pages, publicDir } = build(root);
